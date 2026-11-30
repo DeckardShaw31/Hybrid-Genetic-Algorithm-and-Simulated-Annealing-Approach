@@ -22,6 +22,11 @@ Stages (default order):
   --phase improve: benchmark_enh, main_enh (enhanced SO-HGASA), summarize_enh (weekly plans and Phase-2
                    demand from the enhanced runs), then Phase 2 on that demand with baseline and enhanced
                    HGASA (ssp, ssp_enh, ssp_scaling, ssp_scaling_enh, ssp_sensitivity, ssp_summarize)
+  --phase extend: extension experiments (EXTENSIONS.md), ordered by priority with a result bundle after each block:
+                   ext_check, ext_ftonly, ext_seq_po, ext_seq_select, ext_seq_nurse, ext_ftonly_enum, ext_compare,
+                   ext_rosters, ext_report, bundle | ext_load, (report), bundle | ext_weights, (report), bundle |
+                   ext_load_enum, enumerate (re-ranks the older enumeration cases), ext_joint_enum, (report),
+                   bundle, where (report) = ext_compare, ext_rosters, ext_report. --ext-smoke: tiny settings.
   bundle       zip results + logs into results_bundle_<host>_<time>.zip in the repository root
 
 Finished optimization runs are skipped, so after an interruption simply start the same command again.
@@ -50,10 +55,26 @@ IMPROVE = ["check", "benchmark_enh", "main_enh", "summarize_enh", "ssp_check", "
 # Exact benchmark: physician-only SO-HGASA on the seven medium days (both variants), then complete
 # enumeration of all feasible physician-only plans for the 3 Wang problems and the 7 medium days.
 ENUMERATE = ["check", "po_medium", "po_medium_enh", "enumerate"]
-STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE)) + ["bundle"]
+# Extension experiments (extensions.py, enumerate_joint.py), ordered by priority. A result bundle is written after
+# each block, so the results of the first blocks can be collected while the later blocks still run.
+#   block 1: optimized full-time-only staffing (SO-HGASA and exact), sequential planning, comparison, rosters
+#   block 2: load sensitivity at fixed rooms and part-time menu
+#   block 3: cost-weight and triage-time sensitivity
+#   block 4: exact full-time-only optima of the load variants, re-ranking of the older enumeration cases,
+#            exact optimum of the joint problem with part-time shifts on the medium days
+EXT_REPORT = ["ext_compare", "ext_rosters", "ext_report", "bundle"]
+EXTEND = (["ext_check", "ext_ftonly", "ext_seq_po", "ext_seq_select", "ext_seq_nurse", "ext_ftonly_enum"] + EXT_REPORT
+          + ["ext_load"] + EXT_REPORT
+          + ["ext_weights"] + EXT_REPORT
+          + ["ext_load_enum", "enumerate", "ext_joint_enum"] + EXT_REPORT)
+STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND)) + ["bundle"]
 ENH1 = ["--set", "seed_fraction=0.2", "--set", "polish=1", "--tag", "enhanced"]
 ENH2 = ["--set", "eliminate=1", "--tag", "enhanced"]
-GATING = {"check", "validate", "ssp_check"}
+GATING = {"check", "validate", "ssp_check", "ext_check"}
+EXT_STAGES = {"ext_check": "check", "ext_ftonly": "ftonly", "ext_seq_po": "seq_po", "ext_seq_select": "seq_select",
+              "ext_seq_nurse": "seq_nurse", "ext_load": "load", "ext_weights": "weights", "ext_compare": "compare",
+              "ext_rosters": "rosters", "ext_report": "report"}
+EXT_ENUM = {"ext_ftonly_enum": "ftonly", "ext_load_enum": "ftonly_load", "ext_joint_enum": "joint"}
 SCALING = "large_x2,large_x4,large_x8"
 
 
@@ -65,6 +86,18 @@ def default_workers():
 def stage_commands(stage, a):
     r = os.path.join("Phase1_rerun", "run_phase1.py")
     w = ["--workers", str(a.workers)]
+    if stage in EXT_STAGES:
+        cmd = [PY, os.path.join("Phase1_rerun", "extensions.py"), EXT_STAGES[stage]] + w + ["--runs", str(a.runs)]
+        return [cmd + (["--smoke"] if a.ext_smoke else [])]
+    if stage in EXT_ENUM:
+        cmd = [PY, os.path.join("Phase1_rerun", "enumerate_joint.py"), "--cases", EXT_ENUM[stage]] + w
+        if a.ext_smoke:   # one small case with few replications
+            cmd = cmd[:3] + ["ftonly_medium_0"] + w + ["--root", os.path.join("Phase1_rerun", "results", "extensions_smoke"),
+                                                       "--reps", "5", "--final-reps", "20", "--top", "3"]
+            return [cmd] if stage == "ext_ftonly_enum" else []
+        return [cmd]
+    if stage == "enumerate" and a.ext_smoke:
+        return []
     if stage == "check":
         return [[PY, os.path.join("Phase1_rerun", "tests", "test_ed_model.py")]]
     if stage == "validate":
@@ -141,8 +174,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--workers", type=int, default=default_workers())
     ap.add_argument("--stages", default=None, help="comma-separated subset of: " + ", ".join(STAGES))
-    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate"], default="all",
+    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend"], default="all",
                     help="run the stages of one phase (plus bundle); ignored when --stages is given")
+    ap.add_argument("--ext-smoke", action="store_true",
+                    help="extension stages with tiny settings (results in results/extensions_smoke), for testing")
     ap.add_argument("--time-limit", type=float, default=3600.0,
                     help="seconds per exact Phase-2 model and staff category")
     ap.add_argument("--runs", type=int, default=10, help="runs per day and instance (main, benchmark)")
@@ -150,9 +185,9 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if a.stages is None:
-        a.stages = ",".join({"1": PHASE1, "2": PHASE2, "all": PHASE1 + PHASE2, "improve": IMPROVE,
-                             "enumerate": ENUMERATE}[a.phase]
-                            + ["bundle"])
+        seq = {"1": PHASE1, "2": PHASE2, "all": PHASE1 + PHASE2, "improve": IMPROVE, "enumerate": ENUMERATE,
+               "extend": EXTEND}[a.phase]
+        a.stages = ",".join(seq + ([] if seq[-1] == "bundle" else ["bundle"]))
     stages = [s.strip() for s in a.stages.split(",") if s.strip()]
     unknown = [s for s in stages if s not in STAGES]
     if unknown:

@@ -60,8 +60,10 @@ def staffing_cost(mode, chrom):
 
 def candidate_rows(inst, max_pt_each=2, max_pt_total=4):
     """All physician rows [day, evening, night, PT...] with 1..R per FT shift and a bounded number of PT shifts
-    that respect the room limit. PT bounds (at most 2 per start time and 4 in total) are generous: no plan of any
-    run uses more than 2 PT physicians at one start time."""
+    that respect the room limit. PT bounds (at most 2 per start time and 4 in total) are generous: the optimal
+    plans and the final plan of every enhanced SO-HGASA run use at most one PT physician. Some baseline runs end
+    outside the bounds (up to 7 PT physicians, 3 at one start time); run_case adds every SO-HGASA plan to the
+    evaluated set, so those plans are still compared with the optimum."""
     R, m = inst.rooms, inst.num_parttime_shifts
     ops_like = hgasa.Operators("physician_only", inst)
     for ft in itertools.product(range(1, R + 1), repeat=3):

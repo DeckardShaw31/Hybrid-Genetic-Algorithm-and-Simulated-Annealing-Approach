@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "delta": 6.0
+ },
+ "job_seed": 582241929134297664,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 312.0783729251559,
+ "best_elements_crn": [
+  133.0,
+  3.0,
+  180.0,
+  0.0,
+  30.554822395591444,
+  0.0039250882607482895
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   8,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 312.8089968012284,
+ "sa_iterations": 90,
+ "unique_evaluations": 249,
+ "cache_hits": 322,
+ "seeded": 10,
+ "sa_best_objective_crn": 312.0783729251559,
+ "polish_passes": 1,
+ "polish_moves": 0,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 6.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2137.6754184999736,
+ "simulation_s": 2137.5042435999494,
+ "reevaluation": {
+  "objective": 313.36384912919056,
+  "objective_hw": 1.3982592900645079,
+  "waiting": 31.842733638501137,
+  "waiting_hw": 1.396277876502355,
+  "waiting_sd": 22.50076464113638,
+  "delay": 0.0035192484482417788,
+  "delay_hw": 0.002682115965274168,
+  "staffing_cost": 281.5,
+  "hours": [
+   133.0,
+   3.0,
+   180.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 582241929135297667
+ },
+ "tag": "w_delta6",
+ "run": 2,
+ "day_name": "Tuesday",
+ "finished_at": "2026-11-25 03:41:58"
+}

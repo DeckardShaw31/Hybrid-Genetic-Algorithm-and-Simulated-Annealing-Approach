@@ -267,8 +267,8 @@ def fig_graphical_abstract():
     """Graphical abstract for C&IE: 13 cm x 5.2 cm (h:w = 1:2.5), designed to be readable at that size.
 
     Chart data: Monday arrival rates of the large instance (Table A1) times the expected physician minutes
-    per patient (first consultation plus 0.6 x revisit, truncated exponential, Table 4), and the best Monday
-    plan of the large instance (Table 8): 7/7/3 full-time physicians plus two part-time physicians at 20:00.
+    per patient (first consultation plus 0.6 x revisit, truncated exponential, Table 5), and the best Monday
+    plan of the large instance (Table 9): 7/7/3 full-time physicians plus two part-time physicians at 20:00.
     """
     import numpy as np
     fig = plt.figure(figsize=(13.0 / 2.54, 5.2 / 2.54))

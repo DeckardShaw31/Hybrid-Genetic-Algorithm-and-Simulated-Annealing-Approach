@@ -17,7 +17,7 @@ for p in (ROOT, CODE):
 INSTANCE_FILES = {"medium": "Data1.xlsx", "large": "Data2.xlsx"}
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
-# Baseline algorithm parameters (manuscript Table 5). They are deliberately NOT read from the
+# Baseline algorithm parameters (manuscript Table 6). They are deliberately NOT read from the
 # Excel "Parameters" sheet: Data1.xlsx was edited after the thesis (pop 100, T0 500, cooling 0.97).
 BASELINE = {
     "population_size": 50,

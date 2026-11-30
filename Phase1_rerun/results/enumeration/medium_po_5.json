@@ -1,5 +1,6 @@
 {
  "case": "medium_po_5",
+ "version": 2,
  "mode": "physician_only",
  "instance": "medium",
  "day": 5,
@@ -47,86 +48,6 @@
     4,
     2,
     0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 88.446,
-   "objective": 88.418,
-   "objective_hw": 0.286
-  },
-  {
-   "plan": [
-    3,
-    4,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 88.446,
-   "objective": 88.418,
-   "objective_hw": 0.286
-  },
-  {
-   "plan": [
-    3,
-    4,
-    2,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 88.446,
-   "objective": 88.418,
-   "objective_hw": 0.286
-  },
-  {
-   "plan": [
-    3,
-    4,
-    2,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 88.557,
-   "objective": 88.426,
-   "objective_hw": 0.278
-  },
-  {
-   "plan": [
-    3,
-    4,
-    2,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 88.557,
-   "objective": 88.426,
-   "objective_hw": 0.278
-  },
-  {
-   "plan": [
-    3,
-    4,
-    2,
-    0,
     0,
     1,
     0,
@@ -155,7 +76,23 @@
   },
   {
    "plan": [
+    3,
     4,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 89.96,
+   "objective": 89.847,
+   "objective_hw": 0.317
+  },
+  {
+   "plan": [
+    3,
     4,
     2,
     0,
@@ -165,9 +102,73 @@
     0,
     0
    ],
-   "objective_crn": 88.735,
-   "objective": 88.476,
-   "objective_hw": 0.232
+   "objective_crn": 90.257,
+   "objective": 89.856,
+   "objective_hw": 0.411
+  },
+  {
+   "plan": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 90.614,
+   "objective": 90.506,
+   "objective_hw": 0.321
+  },
+  {
+   "plan": [
+    3,
+    3,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "objective_crn": 90.53,
+   "objective": 90.526,
+   "objective_hw": 0.284
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 90.297,
+   "objective": 90.586,
+   "objective_hw": 0.239
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 90.407,
+   "objective": 90.592,
+   "objective_hw": 0.23
   },
   {
    "plan": [
@@ -179,11 +180,11 @@
     0,
     0,
     0,
-    0
+    1
    ],
-   "objective_crn": 88.735,
-   "objective": 88.476,
-   "objective_hw": 0.232
+   "objective_crn": 90.588,
+   "objective": 90.647,
+   "objective_hw": 0.173
   }
  ],
  "so_hgasa_plans_reevaluated": [
@@ -529,5 +530,5 @@
   }
  ],
  "published": null,
- "runtime_h": 0.372
+ "runtime_h": 0.331
 }

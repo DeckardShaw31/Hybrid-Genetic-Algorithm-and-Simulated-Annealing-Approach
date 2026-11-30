@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 0,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "beta": 1.2
+ },
+ "job_seed": 1376838076102734073,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 377.94710583005264,
+ "best_elements_crn": [
+  132.0,
+  3.0,
+  163.0,
+  3.0,
+  40.298214906346054,
+  0.049630307902191875
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 394.43467547924195,
+ "sa_iterations": 90,
+ "unique_evaluations": 303,
+ "cache_hits": 383,
+ "seeded": 10,
+ "sa_best_objective_crn": 386.5830609218025,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 1.2,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3099.2861112999963,
+ "simulation_s": 3099.0530412000953,
+ "reevaluation": {
+  "objective": 378.4780255577082,
+  "objective_hw": 1.7405817050788674,
+  "waiting": 40.95620090472658,
+  "waiting_hw": 1.7389449422318188,
+  "waiting_sd": 28.022782232335015,
+  "delay": 0.007274884327197091,
+  "delay_hw": 0.003201599613316251,
+  "staffing_cost": 337.5,
+  "hours": [
+   132.0,
+   3.0,
+   163.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 1376838076103734076
+ },
+ "tag": "w_beta1.2",
+ "run": 5,
+ "day_name": "Monday",
+ "finished_at": "2026-11-24 21:27:24"
+}

@@ -57,13 +57,14 @@ def parse_days(text):
 
 def job_seed(base, mode, instance, day, run, tag):
     """Deterministic seed per job. The tag is excluded on purpose: run r of every sensitivity setting
-    sees the same simulated patients, which sharpens the comparison between settings."""
-    ss = np.random.SeedSequence([base, MODE_ID[mode], INSTANCE_ID[instance], day, run])
+    sees the same simulated patients, which sharpens the comparison between settings. A variant such as
+    'large__ft' uses the seed of its base instance, so its run r sees the same patients as run r of 'large'."""
+    ss = np.random.SeedSequence([base, MODE_ID[mode], INSTANCE_ID[instances.base_name(instance)], day, run])
     return int(ss.generate_state(1, dtype=np.uint64)[0] % (2 ** 62))
 
 
-def out_paths(mode, instance, tag, day, run):
-    folder = os.path.join(RESULTS, mode, instance, tag)
+def out_paths(mode, instance, tag, day, run, root=None):
+    folder = os.path.join(root or RESULTS, mode, instance, tag)
     stem = os.path.join(folder, f"day{day}_run{run:02d}")
     return folder, stem + ".json", stem + "_history.csv"
 
@@ -76,7 +77,8 @@ def run_job(job):
                                       n_eval=job["n_eval"])
     result.update({"tag": job["tag"], "run": job["run"], "day_name": common.DAY_NAMES[job["day"]],
                    "finished_at": time.strftime("%Y-%m-%d %H:%M:%S")})
-    folder, json_path, hist_path = out_paths(job["mode"], job["instance"], job["tag"], job["day"], job["run"])
+    folder, json_path, hist_path = out_paths(job["mode"], job["instance"], job["tag"], job["day"], job["run"],
+                                             job.get("root"))
     os.makedirs(folder, exist_ok=True)
     with open(hist_path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["phase", "iteration", "best", "temperature"])
@@ -132,8 +134,42 @@ def estimated_cost(job):
     p = job["params"]
     sa = math.ceil(math.log(p["final_temperature"] / p["initial_temperature"]) / math.log(p["cooling_rate"]))
     evals = p["population_size"] + 2 * p["num_generation"] + max(sa, 0)
-    factor = INSTANCE_COST.get(job["instance"], 1.0) * (0.8 if job["mode"] == "physician_only" else 1.0)
+    inst = job["instance"]
+    factor = INSTANCE_COST.get(instances.base_name(inst), 1.0) * (0.8 if job["mode"] == "physician_only" else 1.0)
+    for mod in inst.split(instances.VARIANT_SEP)[1:]:
+        if mod.startswith("L"):
+            factor *= float(mod[1:]) ** 1.5   # heavier load: more patients and longer queues per simulated day
     return evals * factor * p["n_reps"]
+
+
+def run_jobs(jobs, workers, log_path):
+    """Run jobs in a process pool (longest first), log progress, and return (done, failed)."""
+    t0, done, failed = time.time(), 0, 0
+    with ProcessPoolExecutor(max_workers=workers) as pool, open(log_path, "a") as log:
+        futures = {pool.submit(run_job, j): j for j in jobs}
+        for fut in as_completed(futures):
+            try:
+                job, res = fut.result()
+            except Exception as exc:   # log and continue; the job is retried on the next start
+                j = futures[fut]
+                failed += 1
+                line = (f"[{time.strftime('%H:%M:%S')}] FAILED {j['mode']} {j['instance']} {j['tag']} "
+                        f"day{j['day']} run{j['run']}: {type(exc).__name__}: {exc}")
+                print(line, flush=True)
+                log.write(line + "\n")
+                continue
+            done += 1
+            elapsed = time.time() - t0
+            eta = elapsed / done * (len(jobs) - done)
+            line = (f"[{time.strftime('%H:%M:%S')}] {done}/{len(jobs)} {job['mode']} {job['instance']} {job['tag']} "
+                    f"day{job['day']} run{job['run']}: Z={res['reevaluation']['objective']:.2f} "
+                    f"(+/-{res['reevaluation']['objective_hw']:.2f}), plan={res['best_chromosome']}, "
+                    f"{res['runtime_s'] / 60:.1f} min; ETA {eta / 3600:.1f} h")
+            print(line, flush=True)
+            log.write(line + "\n")
+            log.flush()
+    print(f"finished: {done} job(s) done, {failed} failed, {(time.time() - t0) / 3600:.2f} h")
+    return done, failed
 
 
 def main():
@@ -171,32 +207,7 @@ def main():
             print("  ", j["mode"], j["instance"], j["tag"], f"day{j['day']} run{j['run']}")
         return
     os.makedirs(RESULTS, exist_ok=True)
-    log_path = os.path.join(RESULTS, "run_log.txt")
-    t0, done, failed = time.time(), 0, 0
-    with ProcessPoolExecutor(max_workers=args.workers) as pool, open(log_path, "a") as log:
-        futures = {pool.submit(run_job, j): j for j in jobs}
-        for fut in as_completed(futures):
-            try:
-                job, res = fut.result()
-            except Exception as exc:   # log and continue; the job is retried on the next start
-                j = futures[fut]
-                failed += 1
-                line = (f"[{time.strftime('%H:%M:%S')}] FAILED {j['mode']} {j['instance']} {j['tag']} "
-                        f"day{j['day']} run{j['run']}: {type(exc).__name__}: {exc}")
-                print(line, flush=True)
-                log.write(line + "\n")
-                continue
-            done += 1
-            elapsed = time.time() - t0
-            eta = elapsed / done * (len(jobs) - done)
-            line = (f"[{time.strftime('%H:%M:%S')}] {done}/{len(jobs)} {job['mode']} {job['instance']} {job['tag']} "
-                    f"day{job['day']} run{job['run']}: Z={res['reevaluation']['objective']:.2f} "
-                    f"(+/-{res['reevaluation']['objective_hw']:.2f}), plan={res['best_chromosome']}, "
-                    f"{res['runtime_s'] / 60:.1f} min; ETA {eta / 3600:.1f} h")
-            print(line, flush=True)
-            log.write(line + "\n")
-            log.flush()
-    print(f"finished: {done} job(s) done, {failed} failed, {(time.time() - t0) / 3600:.2f} h")
+    done, failed = run_jobs(jobs, args.workers, os.path.join(RESULTS, "run_log.txt"))
     if failed:
         sys.exit(1)
 

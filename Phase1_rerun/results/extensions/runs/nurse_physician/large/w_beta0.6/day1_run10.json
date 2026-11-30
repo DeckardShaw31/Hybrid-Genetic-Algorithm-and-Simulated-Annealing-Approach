@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "beta": 0.6
+ },
+ "job_seed": 3958107424574399404,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 268.9700821590215,
+ "best_elements_crn": [
+  124.0,
+  6.0,
+  163.0,
+  9.0,
+  30.06023773792074,
+  0.003281473700262991
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 275.59270307073257,
+ "sa_iterations": 90,
+ "unique_evaluations": 373,
+ "cache_hits": 328,
+ "seeded": 10,
+ "sa_best_objective_crn": 275.59270307073257,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.6,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2391.5412722000037,
+ "simulation_s": 2391.4198042001226,
+ "reevaluation": {
+  "objective": 270.4015290111811,
+  "objective_hw": 1.2894187352896793,
+  "waiting": 31.489289728642024,
+  "waiting_hw": 1.2879988130989701,
+  "waiting_sd": 20.755867180392194,
+  "delay": 0.004079760846353887,
+  "delay_hw": 0.0022832599959240036,
+  "staffing_cost": 238.89999999999998,
+  "hours": [
+   124.0,
+   6.0,
+   163.0,
+   9.0
+  ],
+  "n_reps": 1000,
+  "seed": 3958107424575399407
+ },
+ "tag": "w_beta0.6",
+ "run": 10,
+ "day_name": "Tuesday",
+ "finished_at": "2026-11-24 18:08:20"
+}

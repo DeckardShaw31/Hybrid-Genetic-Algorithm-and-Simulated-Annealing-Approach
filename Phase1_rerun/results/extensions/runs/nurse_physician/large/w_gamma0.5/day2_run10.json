@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 2,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "gamma": 0.5
+ },
+ "job_seed": 2159572986295064608,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 282.7063358701292,
+ "best_elements_crn": [
+  117.0,
+  3.0,
+  156.0,
+  3.0,
+  65.26891332404799,
+  0.05729306936839558
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 291.00669228930974,
+ "sa_iterations": 90,
+ "unique_evaluations": 345,
+ "cache_hits": 346,
+ "seeded": 10,
+ "sa_best_objective_crn": 291.00669228930974,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 0.5,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3116.193641199963,
+ "simulation_s": 3116.019376399927,
+ "reevaluation": {
+  "objective": 281.8852739218235,
+  "objective_hw": 1.5814135879206377,
+  "waiting": 63.779062547399306,
+  "waiting_hw": 3.135303492095915,
+  "waiting_sd": 50.52484691005859,
+  "delay": 0.03191421604129413,
+  "delay_hw": 0.013126914479589274,
+  "staffing_cost": 249.9,
+  "hours": [
+   117.0,
+   3.0,
+   156.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 2159572986296064611
+ },
+ "tag": "w_gamma0.5",
+ "run": 10,
+ "day_name": "Wednesday",
+ "finished_at": "2026-11-24 23:19:13"
+}

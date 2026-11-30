@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 2,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "gamma": 0.5
+ },
+ "job_seed": 1490995884519672931,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 285.35786358055867,
+ "best_elements_crn": [
+  124.0,
+  0.0,
+  156.0,
+  3.0,
+  65.64836135050604,
+  0.044560968435207224
+ ],
+ "ga_best_chromosome": [
+  [
+   7,
+   8,
+   5,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 297.003016125758,
+ "sa_iterations": 90,
+ "unique_evaluations": 290,
+ "cache_hits": 340,
+ "seeded": 10,
+ "sa_best_objective_crn": 292.4696452965687,
+ "polish_passes": 3,
+ "polish_moves": 2,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 0.5,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2439.186940499989,
+ "simulation_s": 2439.048431099509,
+ "reevaluation": {
+  "objective": 284.67566673268016,
+  "objective_hw": 1.4244215410934578,
+  "waiting": 64.17976031006694,
+  "waiting_hw": 2.7810731493094623,
+  "waiting_sd": 44.81648920711135,
+  "delay": 0.061928859215571806,
+  "delay_hw": 0.02662352436544274,
+  "staffing_cost": 252.4,
+  "hours": [
+   124.0,
+   0.0,
+   156.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 1490995884520672934
+ },
+ "tag": "w_gamma0.5",
+ "run": 9,
+ "day_name": "Wednesday",
+ "finished_at": "2026-11-24 23:07:29"
+}

@@ -1,0 +1,57 @@
+{
+ "name": "load_L1.25__pt",
+ "demand_hash": "6f30b3bac321",
+ "nurse": {
+  "instance": "load_L1.25__pt",
+  "category": "nurse",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 31,
+  "dual_bound": 31.0,
+  "mip_gap": 0.0,
+  "pool": 40,
+  "lower_bound": 30,
+  "time_limit_s": 3600.0,
+  "variables": 1720,
+  "constraints": 4951,
+  "symmetry_breaking": true,
+  "build_s": 4.123,
+  "runtime_s": 35.669,
+  "nodes": 116,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night",
+   "PT09",
+   "PT20"
+  ]
+ },
+ "physician": {
+  "instance": "load_L1.25__pt",
+  "category": "physician",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 24,
+  "dual_bound": 24.0,
+  "mip_gap": 0.0,
+  "pool": 33,
+  "lower_bound": 24,
+  "time_limit_s": 3600.0,
+  "variables": 1188,
+  "constraints": 3227,
+  "symmetry_breaking": true,
+  "build_s": 2.59,
+  "runtime_s": 11.502,
+  "nodes": 136,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night",
+   "PT20"
+  ]
+ }
+}

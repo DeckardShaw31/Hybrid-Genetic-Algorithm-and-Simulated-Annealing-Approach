@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "beta": 0.6
+ },
+ "job_seed": 3041059012558172427,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 270.31961561857355,
+ "best_elements_crn": [
+  124.0,
+  6.0,
+  171.0,
+  6.0,
+  29.309828815085865,
+  0.003262267829213986
+ ],
+ "ga_best_chromosome": [
+  [
+   9,
+   10,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 276.23802673440747,
+ "sa_iterations": 90,
+ "unique_evaluations": 337,
+ "cache_hits": 334,
+ "seeded": 10,
+ "sa_best_objective_crn": 275.9454356130469,
+ "polish_passes": 4,
+ "polish_moves": 3,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.6,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3254.7421644999995,
+ "simulation_s": 3254.583846299851,
+ "reevaluation": {
+  "objective": 271.04150668575966,
+  "objective_hw": 1.2806626878995964,
+  "waiting": 30.033170361000664,
+  "waiting_hw": 1.2796222747798478,
+  "waiting_sd": 20.6208807852069,
+  "delay": 0.002778774919653014,
+  "delay_hw": 0.0020053530423334645,
+  "staffing_cost": 241.0,
+  "hours": [
+   124.0,
+   6.0,
+   171.0,
+   6.0
+  ],
+  "n_reps": 1000,
+  "seed": 3041059012559172430
+ },
+ "tag": "w_beta0.6",
+ "run": 3,
+ "day_name": "Tuesday",
+ "finished_at": "2026-11-24 18:18:47"
+}

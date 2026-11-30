@@ -27,7 +27,9 @@ of that paper's supplementary material.
 
 ## Running on a workstation
 
-Use Python 3.11–3.13. The simulation runs on CPU cores only; a GPU is not used.
+Use Python 3.11–3.13 with `requirements.txt`, the development environment. The results in the paper were
+produced with Python 3.15.2 and `tools/requirements-ws3.txt`; both give identical simulation results (see the
+reproducibility check of `tools/machine_info.py`). The simulation runs on CPU cores only; a GPU is not used.
 
 **Linux:**
 

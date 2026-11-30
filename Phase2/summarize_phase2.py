@@ -6,7 +6,7 @@
 Outputs (Phase2/results/):
   ssp_runs.csv                one row per HGASA run
   ssp_results.csv             per instance: lower bound, exact roster (status, bound, time) and HGASA best/mean
-                              with the gap to the exact optimum (manuscript Table 12)
+                              with the gap to the exact optimum (manuscript Table 19)
   roster_<instance>_exact.csv readable exact roster, one line per staff member (Figure / Table of a roster)
   roster_<instance>_hgasa.csv best HGASA roster
   sensitivity_scheduling.csv  sensitivity grid in the format of Manuscript/figures/sensitivity_scheduling.csv

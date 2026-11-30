@@ -12,7 +12,7 @@ Phase 2 turns the Phase-1 staffing plan into a weekly roster with the fewest nur
 |---|---|
 | `ssp_model.py` | Shifts, rules, instance loading, the rule checker and the counting lower bound (Proposition 1) |
 | `ssp_milp.py` | Exact model, solved with HiGHS through `scipy.optimize.milp` (no extra package) |
-| `ssp_hgasa.py` | HGASA heuristic: corrected re-implementation of the thesis appendix code |
+| `ssp_hgasa.py` | HGASA heuristic: corrected re-implementation of the thesis appendix code, plus the staff-elimination local search with ejection chains (`--set eliminate=1`) |
 | `run_phase2.py` | Parallel, resumable runner |
 | `summarize_phase2.py` | Tables, readable rosters and the scheduling sensitivity CSV |
 | `tests/test_ssp.py` | Rule checker, model–checker agreement, construction, exact vs. HGASA |
@@ -35,6 +35,10 @@ Phase 2 turns the Phase-1 staffing plan into a weekly roster with the fewest nur
   symmetry-breaking constraints are added; they do not change the optimum. Surplus shifts allowed by `>=`
   are removed after solving.
 - **Lower bound:** ⌈full-time slots / W2⌉ per category (Proposition 1).
+- **HGASA variants:** *basic* HGASA (tag `baseline`) and HGASA with staff elimination (tag `enhanced`), which
+  the paper calls simply HGASA. Staff elimination tries to remove the lightest staff member by handing each
+  of their shifts to another member, directly or through a one-step ejection chain. It runs on the best GA
+  roster and on the final SA roster.
 
 ## Changes from the thesis code
 
@@ -53,27 +57,36 @@ Phase 2 turns the Phase-1 staffing plan into a weekly roster with the fewest nur
 ```bash
 python Phase2/tests/test_ssp.py
 python Phase2/run_phase2.py --instance medium,large --exact --hgasa --runs 10
+python Phase2/run_phase2.py --instance medium,large --hgasa --runs 10 --set eliminate=1 --tag enhanced
 python Phase2/run_phase2.py --instance medium --sensitivity --runs 10
 python Phase2/run_phase2.py --instance large_x2,large_x4,large_x8 --exact --hgasa --runs 10 --time-limit 3600
+python Phase2/run_phase2.py --instance large_x2,large_x4,large_x8 --hgasa --runs 10 --set eliminate=1 --tag enhanced
 python Phase2/summarize_phase2.py --to-manuscript
 ```
 
-Or all of it with `python Phase1_rerun/run_all.py --phase 2 --workers N`.
+`python Phase1_rerun/run_all.py --phase improve --workers N` runs all of it on the demand of the proposed
+SO-HGASA, which is the setting reported in the paper. `--phase 2` runs the basic variant only.
 
-## Optimal head counts
+## Results in the paper
 
-| Instance | Lower bound | Exact (HiGHS) |
-|---|---|---|
-| medium | 25 (14 + 11) | **27** (15 + 12), proven optimal |
-| large | 44 (24 + 20) | **45** (25 + 20), proven optimal |
+Demand from the weekly plans of the proposed SO-HGASA. The exact time is the sum over the two category models
+(one-hour limit each). All times are single-core times on the 48-core workstation, with several runs in
+parallel (`results/ssp_results.csv`).
 
-The exact model takes seconds to a few minutes at these sizes. The thesis reported 9–23 h for CPLEX.
-Run times depend on the machine; the paper uses the times from one workstation for all runs.
+| Instance | Lower bound (N + P) | Exact optimum (N + P) | Exact time (s) | HGASA best / mean | Basic HGASA best / mean |
+|---|---|---|---|---|---|
+| medium | 26 (14 + 12) | **27** (15 + 12) | 6 | 27 / 27.0 | 27 / 27.7 |
+| large | 44 (25 + 19) | **46** (26 + 20) | 22 | 46 / 46.1 | 48 / 48.4 |
+| large_x2 | 87 (49 + 38) | **90** (51 + 39) | 75 | 91 / 92.0 | 96 / 97.2 |
+| large_x4 | 173 (98 + 75) | **179** (101 + 78) | 684 | 182 / 182.7 | 195 / 197.5 |
+| large_x8 | 345 (195 + 150) | **358** (202 + 156) | 1,765 | 365 / 366.8 | 406 / 412.9 |
+
+Every exact roster is proven optimal. The thesis reported 9–23 h for its CPLEX model.
 
 ## Output (`Phase2/results/`)
 
 - `exact/<instance>/<category>.json` and `hgasa/<instance>/<tag>/runNN.json` (+ `_history.csv`).
 - `ssp_results.csv`: lower bound, exact roster (status, bound, time), and HGASA best, mean and gap.
-- `roster_<instance>_exact.csv` and `roster_<instance>_hgasa.csv`: one line per staff member, with
-  coverage and demand rows.
+- `roster_<instance>_exact.csv`, `roster_<instance>_hgasa.csv` (basic) and `roster_<instance>_hgasa_enh.csv`
+  (with staff elimination): one line per staff member, with coverage and demand rows.
 - `sensitivity_scheduling.csv`: copied to `Manuscript/figures/` by `--to-manuscript`.

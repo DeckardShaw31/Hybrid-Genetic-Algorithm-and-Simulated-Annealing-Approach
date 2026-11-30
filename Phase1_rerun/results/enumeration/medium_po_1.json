@@ -1,5 +1,6 @@
 {
  "case": "medium_po_1",
+ "version": 2,
  "mode": "physician_only",
  "instance": "medium",
  "day": 1,
@@ -43,131 +44,19 @@
   },
   {
    "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
+    3,
     4,
     2,
     0,
     0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
+    1,
     0,
     0,
     0
    ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 90.736,
-   "objective": 90.322,
-   "objective_hw": 0.273
+   "objective_crn": 91.119,
+   "objective": 90.827,
+   "objective_hw": 0.328
   },
   {
    "plan": [
@@ -184,6 +73,118 @@
    "objective_crn": 91.017,
    "objective": 90.887,
    "objective_hw": 0.339
+  },
+  {
+   "plan": [
+    4,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 92.024,
+   "objective": 92.026,
+   "objective_hw": 0.197
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 92.418,
+   "objective": 92.522,
+   "objective_hw": 0.265
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 92.315,
+   "objective": 92.579,
+   "objective_hw": 0.278
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "objective_crn": 92.868,
+   "objective": 92.629,
+   "objective_hw": 0.291
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 92.782,
+   "objective": 92.633,
+   "objective_hw": 0.379
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "objective_crn": 93.143,
+   "objective": 92.758,
+   "objective_hw": 0.29
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 93.157,
+   "objective": 92.931,
+   "objective_hw": 0.299
   }
  ],
  "so_hgasa_plans_reevaluated": [
@@ -529,5 +530,5 @@
   }
  ],
  "published": null,
- "runtime_h": 0.466
+ "runtime_h": 0.391
 }

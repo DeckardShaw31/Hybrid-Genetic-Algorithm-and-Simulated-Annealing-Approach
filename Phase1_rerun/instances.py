@@ -50,7 +50,7 @@ class AlignedInstance:
         return len(self.pt_starts)
 
     def config(self, nurses):
-        return ModelConfig(nurses=nurses, test_units=self.test_units, **ALIGNED)
+        return ModelConfig(nurses=nurses, test_units=self.test_units, **ALIGNED, **self.extra)
 
     def day_rates(self, day):
         return self.rates[day % len(self.rates)]
@@ -60,7 +60,46 @@ def table_a1():
     return pd.read_csv(os.path.join(DATA, "table_A1_arrival_rates.csv"))
 
 
+VARIANT_SEP = "__"
+
+
+def base_name(name):
+    """'large__ft__L1.25' -> 'large'."""
+    return name.split(VARIANT_SEP)[0]
+
+
 def get_instance(name):
+    """Base instance, or a variant written as <base>__<mod>__<mod>... with the modifiers
+      ft        no part-time shifts (full-time staffing only)
+      L<x>      arrival rates multiplied by x (relative to the base instance), e.g. L1.25
+      R<n>      n consulting rooms
+      pt6, pt9  the part-time start times of the medium (6) or large (9) instance
+      tri<x>    mean triage time of x minutes (nurse extension), e.g. tri3
+    e.g. 'large__ft' (the large instance without part-time shifts) or 'large__L0.5' (half the rates of the large
+    instance, still with 10 rooms and 9 part-time shifts)."""
+    base, *mods = name.split(VARIANT_SEP)
+    inst = _base_instance(base)
+    for mod in mods:
+        if mod == "ft":
+            inst.pt_starts = []
+        elif mod.startswith("L"):
+            f = float(mod[1:])
+            inst.rates = [[f * r for r in day] for day in inst.rates]
+        elif mod.startswith("R"):
+            inst.rooms = int(mod[1:])
+        elif mod in ("pt6", "pt9"):
+            inst.pt_starts = list(PT6 if mod == "pt6" else PT9)
+        elif mod.startswith("tri"):
+            inst.extra["triage_mean"] = float(mod[3:])
+        else:
+            raise KeyError(f"unknown modifier {mod!r} in instance name {name!r}")
+    if mods:
+        inst.name = name
+        inst.description += " | variant: " + ", ".join(mods)
+    return inst
+
+
+def _base_instance(name):
     df = table_a1()
     week = [df[d].tolist() for d in DAYS]
     avg = [df["Average"].tolist()]
@@ -76,7 +115,7 @@ def get_instance(name):
         raise KeyError(f"unknown instance {name}; choose from {sorted(specs)}")
     rates, rooms, pts, weekly, desc = specs[name]
     return AlignedInstance(name=name, rates=rates, rooms=rooms, pt_starts=list(pts), description=desc,
-                           weekly=weekly)
+                           weekly=weekly, extra={})
 
 
 INSTANCE_NAMES = ["medium", "large", "wang_base", "wang_high", "wang_problem2"]

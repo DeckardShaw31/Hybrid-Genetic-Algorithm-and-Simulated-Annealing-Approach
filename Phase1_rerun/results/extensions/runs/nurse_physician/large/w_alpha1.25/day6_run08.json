@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 6,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "alpha": 1.25
+ },
+ "job_seed": 1060219912981303271,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2
+  ],
+  [
+   5,
+   6,
+   3,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ ],
+ "best_objective_crn": 295.58056702102255,
+ "best_elements_crn": [
+  109.0,
+  15.0,
+  149.0,
+  18.0,
+  30.617980508572916,
+  0.004195504149859559
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   10,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 307.3873631853196,
+ "sa_iterations": 90,
+ "unique_evaluations": 422,
+ "cache_hits": 351,
+ "seeded": 10,
+ "sa_best_objective_crn": 302.24061786027255,
+ "polish_passes": 6,
+ "polish_moves": 5,
+ "weights": {
+  "alpha": 1.25,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2655.6221798000042,
+ "simulation_s": 2655.482104399707,
+ "reevaluation": {
+  "objective": 296.5678186180127,
+  "objective_hw": 1.4322980752960226,
+  "waiting": 31.601254401927374,
+  "waiting_hw": 1.4298772536106248,
+  "waiting_sd": 23.042212507012305,
+  "delay": 0.005521405361760273,
+  "delay_hw": 0.005813404205309008,
+  "staffing_cost": 264.95000000000005,
+  "hours": [
+   109.0,
+   15.0,
+   149.0,
+   18.0
+  ],
+  "n_reps": 1000,
+  "seed": 1060219912982303274
+ },
+ "tag": "w_alpha1.25",
+ "run": 8,
+ "day_name": "Sunday",
+ "finished_at": "2026-11-24 15:01:02"
+}

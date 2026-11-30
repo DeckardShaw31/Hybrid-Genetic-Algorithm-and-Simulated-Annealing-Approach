@@ -1,5 +1,6 @@
 {
  "case": "medium_po_0",
+ "version": 2,
  "mode": "physician_only",
  "instance": "medium",
  "day": 0,
@@ -43,115 +44,19 @@
   },
   {
    "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
+    3,
     4,
     2,
     0,
     0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
+    1,
     0,
     0,
     0
    ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
-  },
-  {
-   "plan": [
-    4,
-    4,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "objective_crn": 91.763,
-   "objective": 91.322,
-   "objective_hw": 0.297
+   "objective_crn": 92.479,
+   "objective": 92.149,
+   "objective_hw": 0.354
   },
   {
    "plan": [
@@ -171,6 +76,38 @@
   },
   {
    "plan": [
+    4,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 92.811,
+   "objective": 92.745,
+   "objective_hw": 0.209
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "objective_crn": 93.525,
+   "objective": 93.565,
+   "objective_hw": 0.283
+  },
+  {
+   "plan": [
     3,
     4,
     2,
@@ -179,11 +116,75 @@
     0,
     0,
     0,
+    1
+   ],
+   "objective_crn": 93.487,
+   "objective": 93.677,
+   "objective_hw": 0.297
+  },
+  {
+   "plan": [
+    3,
+    4,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
     0
    ],
-   "objective_crn": 92.441,
-   "objective": 92.263,
-   "objective_hw": 0.367
+   "objective_crn": 94.096,
+   "objective": 93.837,
+   "objective_hw": 0.318
+  },
+  {
+   "plan": [
+    4,
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 93.974,
+   "objective": 93.952,
+   "objective_hw": 0.194
+  },
+  {
+   "plan": [
+    3,
+    5,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 94.267,
+   "objective": 94.319,
+   "objective_hw": 0.251
+  },
+  {
+   "plan": [
+    3,
+    5,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "objective_crn": 94.167,
+   "objective": 94.345,
+   "objective_hw": 0.26
   }
  ],
  "so_hgasa_plans_reevaluated": [
@@ -529,5 +530,5 @@
   }
  ],
  "published": null,
- "runtime_h": 0.39
+ "runtime_h": 0.389
 }

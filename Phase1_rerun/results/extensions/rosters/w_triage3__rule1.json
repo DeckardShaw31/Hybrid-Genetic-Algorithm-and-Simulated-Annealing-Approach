@@ -1,0 +1,54 @@
+{
+ "name": "w_triage3__rule1",
+ "demand_hash": "31477e644eca",
+ "nurse": {
+  "instance": "w_triage3__rule1",
+  "category": "nurse",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 23,
+  "dual_bound": 23.0,
+  "mip_gap": 0.0,
+  "pool": 29,
+  "lower_bound": 22,
+  "time_limit_s": 3600.0,
+  "variables": 841,
+  "constraints": 2049,
+  "symmetry_breaking": true,
+  "build_s": 1.927,
+  "runtime_s": 8.282,
+  "nodes": 250,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night"
+  ]
+ },
+ "physician": {
+  "instance": "w_triage3__rule1",
+  "category": "physician",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 20,
+  "dual_bound": 20.0,
+  "mip_gap": 0.0,
+  "pool": 26,
+  "lower_bound": 19,
+  "time_limit_s": 3600.0,
+  "variables": 754,
+  "constraints": 1839,
+  "symmetry_breaking": true,
+  "build_s": 1.224,
+  "runtime_s": 5.033,
+  "nodes": 98,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

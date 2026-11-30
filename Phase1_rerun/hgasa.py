@@ -35,13 +35,28 @@ WEIGHTS_PO = {"alpha": 1.5, "wait": 1.0, "delay": 3.0}
 
 
 class Evaluator:
-    """Objective with common random numbers and a cache."""
+    """Objective with common random numbers and a cache.
 
-    def __init__(self, mode, inst, day, n_reps, crn_seed):
+    `weights` (nurse_physician mode) overrides some of alpha, beta, gamma, delta of WEIGHTS_NP; used by the
+    cost-weight sensitivity experiments. The default reproduces the paper's objective."""
+
+    def __init__(self, mode, inst, day, n_reps, crn_seed, weights=None):
         self.mode, self.inst, self.day, self.n_reps, self.crn_seed = mode, inst, day, n_reps, crn_seed
         self.cfg = inst.config(nurses=(mode == "nurse_physician"))
         self.rates = [inst.day_rates(day)]
         self.cache, self.hits, self.sim_seconds = {}, 0, 0.0
+        self.w = dict(WEIGHTS_NP)
+        if weights:
+            unknown = set(weights) - set(WEIGHTS_NP)
+            if unknown:
+                raise KeyError(f"unknown weight(s) {sorted(unknown)}")
+            if mode != "nurse_physician":
+                raise ValueError("weight overrides are only defined for the nurse_physician objective")
+            self.w.update({k: float(v) for k, v in weights.items()})
+
+    def simulate(self, chrom, n_reps, seed):
+        """Per-replication total waiting and delay hours (arrays of length n_reps)."""
+        return self._simulate(chrom, n_reps, seed)
 
     def _rows(self, chrom):
         c = np.asarray(chrom)
@@ -62,13 +77,13 @@ class Evaluator:
         pf, pp = paid_hours(phys)
         if self.mode == "nurse_physician":
             nf, npt = paid_hours(nurses)
-            w = WEIGHTS_NP
+            w = self.w
             return pf + w["alpha"] * pp + w["beta"] * (nf + w["alpha"] * npt), [pf, pp, nf, npt]
         return pf + WEIGHTS_PO["alpha"] * pp, [pf, pp, 0, 0]
 
     def wait_weights(self):
         if self.mode == "nurse_physician":
-            return WEIGHTS_NP["gamma"], WEIGHTS_NP["delta"]
+            return self.w["gamma"], self.w["delta"]
         return WEIGHTS_PO["wait"], WEIGHTS_PO["delay"]
 
     def __call__(self, chrom):
@@ -107,11 +122,35 @@ def overlaps(k, start, length=3):
 
 
 class Operators:
-    """Feasibility and search operators for both modes (aligned shift windows)."""
+    """Feasibility and search operators for both modes (aligned shift windows).
 
-    def __init__(self, mode, inst):
+    `fixed_phys` (nurse_physician mode only) keeps the physician row fixed and lets the operators change the
+    nurse row only; used to plan nurses for a given physician plan (sequential planning experiment).
+    Instances with fewer than two part-time shifts (e.g. full-time-only variants) use full-time swaps for
+    mutation, a random cut between the full-time columns for crossover when there is no part-time block, and
+    no full-time/part-time transfer moves. With two or more part-time shifts and no fixed row, every operator
+    behaves exactly as in the paper's runs."""
+
+    def __init__(self, mode, inst, fixed_phys=None):
         self.mode, self.inst = mode, inst
         self.m = inst.num_parttime_shifts
+        self.fixed = None
+        if fixed_phys is not None:
+            if mode != "nurse_physician":
+                raise ValueError("a fixed physician row needs the nurse_physician mode")
+            self.fixed = np.asarray(fixed_phys, dtype=int)
+            if self.fixed.shape != (3 + self.m,):
+                raise ValueError(f"fixed physician row must have {3 + self.m} genes")
+
+    def free_index(self, idx):
+        """True if gene idx (row, column) may be changed by the search."""
+        return self.fixed is None or idx[0] == 0
+
+    def _fix(self, c):
+        if self.fixed is not None:
+            c = np.asarray(c).copy()
+            c[1] = self.fixed
+        return c
 
     def valid(self, c):
         c = np.asarray(c)
@@ -134,6 +173,15 @@ class Operators:
 
     def random_feasible(self):
         rooms = self.inst.rooms
+        if self.fixed is not None:
+            # same distribution as ga_np.generate_chromosome for the nurse row, physicians fixed
+            for _ in range(100000):
+                ft = [random.randint(int(self.fixed[k]), int(self.fixed[k]) + 2) for k in range(3)]
+                pt = [random.choices([0, 1], weights=[0.6, 0.4])[0] for _ in range(self.m)]
+                c = np.array([ft + pt, list(self.fixed)])
+                if self.valid(c):
+                    return c
+            raise RuntimeError("could not generate a feasible nurse row for the fixed physician row")
         gen = ga_np.generate_chromosome if self.mode == "nurse_physician" else GA.generate_chromosome
         for _ in range(100000):
             c = np.asarray(gen(3, self.m, rooms))
@@ -145,10 +193,42 @@ class Operators:
         return c if self.valid(c) else self.random_feasible()
 
     def crossover(self, a, b):
+        if self.m == 0:
+            # no part-time block: cut between two full-time columns (both rows), so that the children differ
+            cut = random.choice([1, 2])
+            a, b = np.asarray(a).copy(), np.asarray(b).copy()
+            if a.ndim == 1:
+                return np.concatenate([a[:cut], b[cut:]]), np.concatenate([b[:cut], a[cut:]])
+            return np.hstack([a[:, :cut], b[:, cut:]]), np.hstack([b[:, :cut], a[:, cut:]])
         f = ga_np.one_point_crossover if self.mode == "nurse_physician" else GA.one_point_crossover
-        return f(a.copy(), b.copy())
+        c1, c2 = f(a.copy(), b.copy())
+        return self._fix(c1), self._fix(c2)
+
+    def _swap(self, row):
+        """Swap two genes of one row in place, within the full-time block or (if it has 2+ genes) the
+        part-time block."""
+        blocks = [list(range(3))] + ([list(range(3, 3 + self.m))] if self.m >= 2 else [])
+        block = random.choice(blocks)
+        i, j = np.random.choice(block, 2, replace=False)
+        row[i], row[j] = row[j], row[i]
 
     def mutate(self, c):
+        if self.fixed is not None:
+            c = np.asarray(c).copy()
+            self._swap(c[0])
+            return self._fix(c)
+        if self.m < 2:
+            c = np.asarray(c).copy()
+            if c.ndim == 1:
+                self._swap(c)
+            else:
+                which = random.choice(range(3))   # nurse row, physician row, or the same pair in both rows
+                if which < 2:
+                    self._swap(c[which])
+                else:
+                    i, j = np.random.choice(range(3), 2, replace=False)
+                    c[:, [i, j]] = c[:, [j, i]]
+            return c
         f = ga_np.swap_mutation if self.mode == "nurse_physician" else GA.swap_mutation
         return np.asarray(f(c.copy()))
 
@@ -156,7 +236,7 @@ class Operators:
         """Neighbourhoods 3/4: move one staff member from a full-time shift to an overlapping part-time
         shift (or back), for a random staff group."""
         for _ in range(1000):
-            g = random.choice([0, 1])
+            g = 0 if self.fixed is not None else random.choice([0, 1])
             k = np.random.randint(3)
             p = np.random.randint(self.m)
             if not overlaps(k, self.inst.pt_starts[p]):
@@ -172,9 +252,30 @@ class Operators:
                 return c
         return c
 
+    def _step_nurse(self, c, step):
+        """N1/N2 on the nurse row only (fixed physician row): remove or add one nurse in a random gene."""
+        for _ in range(20):
+            b = np.random.randint(3 + self.m)
+            if step > 0:
+                c[0, b] += 1
+                return c
+            if c[0, b] > (1 if b < 3 else 0):
+                c[0, b] -= 1
+                return c
+        return c
+
     def neighbour(self, c):
-        k = np.random.randint(4)
+        if self.mode == "nurse_physician" and self.m == 0:
+            k = np.random.randint(2)          # no full-time/part-time transfer moves
+        elif self.mode == "physician_only" and self.m < 2:
+            k = np.random.randint(3)          # no part-time swap move
+        else:
+            k = np.random.randint(4)
         c = np.asarray(c).copy()
+        if self.fixed is not None:
+            if k < 2:
+                return self._step_nurse(c, -1 if k == 0 else 1)
+            return self._transfer(c, to_parttime=(k == 2))
         if self.mode == "nurse_physician":
             if k == 0:
                 return sa_np.neighbourhood_structure1(c)
@@ -225,7 +326,18 @@ def load_based_seeds(mode, inst, day, ops, count):
             phys[k] = int(min(max(p, 1), inst.rooms))
             n = math.ceil(max(a_nurse[h] for h in hours) / rho) + int(np.random.choice([-1, 0, 0, 1]))
             nurses[k] = int(max(n, phys[k], 1))
-        if ops.m and np.random.random() < 0.3:
+        if ops.fixed is not None:
+            # physicians given: size the nurse row from the nurse load, cover every PT physician with a PT nurse,
+            # and occasionally add one PT nurse where the nurse shortfall is largest
+            phys = [int(v) for v in ops.fixed]
+            for k in range(3):
+                nurses[k] = max(nurses[k], phys[k], 1)
+            nurses[3:] = phys[3:]
+            if ops.m and np.random.random() < 0.3:
+                lv = hourly_levels(nurses, inst.pt_starts)
+                gap = [a_nurse[s] / rho - lv[s] for s in inst.pt_starts]
+                nurses[3 + int(np.argmax(gap))] += 1
+        elif ops.m and np.random.random() < 0.3:
             lv = hourly_levels(phys, inst.pt_starts)
             gap = [a_phys[s] / rho - lv[s] for s in inst.pt_starts]
             i = int(np.argmax(gap))
@@ -250,6 +362,8 @@ def polish(ev, ops, best, best_score, best_el, max_passes=20):
         cand_best = None
         flat = np.asarray(best)
         for idx in np.ndindex(flat.shape):
+            if not ops.free_index(idx):
+                continue
             for step in (-1, 1):
                 c = flat.copy()
                 c[idx] += step
@@ -270,8 +384,9 @@ def run_hgasa(mode, inst, day, params, job_seed, n_eval=None, progress=None):
     random.seed(job_seed)
     np.random.seed(job_seed % (2 ** 32))
     crn_seed = int(job_seed)
-    ev = Evaluator(mode, inst, day, params["n_reps"], crn_seed)
-    ops = Operators(mode, inst)
+    weights = {k: params[k] for k in ("alpha", "beta", "gamma", "delta") if k in params}
+    ev = Evaluator(mode, inst, day, params["n_reps"], crn_seed, weights=weights or None)
+    ops = Operators(mode, inst, fixed_phys=params.get("fixed_physicians"))
     history = []
     t_start = time.perf_counter()
 
@@ -337,6 +452,8 @@ def run_hgasa(mode, inst, day, params, job_seed, n_eval=None, progress=None):
         "sa_iterations": it, "unique_evaluations": len(ev.cache), "cache_hits": ev.hits,
         "seeded": len(seeds), "sa_best_objective_crn": sa_best_score,
         "polish_passes": polish_passes, "polish_moves": polish_moves,
+        "weights": dict(ev.w) if mode == "nurse_physician" else dict(WEIGHTS_PO),
+        "pt_starts": list(inst.pt_starts), "rooms": inst.rooms,
         "runtime_s": runtime, "simulation_s": ev.sim_seconds, "reevaluation": reeval,
     }
     return result, history

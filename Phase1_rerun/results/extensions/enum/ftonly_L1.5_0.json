@@ -1,0 +1,431 @@
+{
+ "case": "ftonly_L1.5_0",
+ "version": 1,
+ "mode": "nurse_physician",
+ "instance": "large__L1.5__ft",
+ "day": 0,
+ "caps": {
+  "nurse_slack": 4,
+  "pt_each": 0,
+  "pt_total": 0
+ },
+ "pt_starts": [],
+ "rooms": 10,
+ "reps": 500,
+ "final_reps": 5000,
+ "seed": 20261122,
+ "top": 10,
+ "feasible_plans": 125000,
+ "simulated_plans": 124257,
+ "stopped_early": 124196,
+ "complete_estimates": 65,
+ "mean_reps_of_stopped": 37.31,
+ "cost_pruned": 743,
+ "cost_pruned_during_run": 0,
+ "sao_optimum": {
+  "plan": [
+   [
+    12,
+    14,
+    7
+   ],
+   [
+    9,
+    10,
+    5
+   ]
+  ],
+  "objective_crn": 447.92804426743743
+ },
+ "top_reevaluated": [
+  {
+   "plan": [
+    [
+     12,
+     14,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 447.928,
+   "objective": 448.5022,
+   "objective_hw": 1.0144,
+   "waiting": 55.8989,
+   "delay": 0.0011,
+   "staffing_cost": 392.6
+  },
+  {
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.2535,
+   "objective": 448.5932,
+   "objective_hw": 1.14,
+   "waiting": 61.5867,
+   "delay": 0.0022,
+   "staffing_cost": 387.0
+  },
+  {
+   "plan": [
+    [
+     12,
+     14,
+     6
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.0442,
+   "objective": 448.7109,
+   "objective_hw": 1.1212,
+   "waiting": 63.288,
+   "delay": 0.0076,
+   "staffing_cost": 385.4
+  },
+  {
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     10,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 449.1684,
+   "objective": 449.2243,
+   "objective_hw": 1.0362,
+   "waiting": 54.2181,
+   "delay": 0.0021,
+   "staffing_cost": 395.0
+  },
+  {
+   "plan": [
+    [
+     12,
+     13,
+     6
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.79,
+   "objective": 449.2403,
+   "objective_hw": 1.2589,
+   "waiting": 69.4066,
+   "delay": 0.0112,
+   "staffing_cost": 379.8
+  },
+  {
+   "plan": [
+    [
+     12,
+     14,
+     7
+    ],
+    [
+     10,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.895,
+   "objective": 449.255,
+   "objective_hw": 0.9034,
+   "waiting": 48.6518,
+   "delay": 0.0011,
+   "staffing_cost": 400.6
+  },
+  {
+   "plan": [
+    [
+     12,
+     14,
+     6
+    ],
+    [
+     10,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.9902,
+   "objective": 449.4654,
+   "objective_hw": 1.022,
+   "waiting": 56.0427,
+   "delay": 0.0076,
+   "staffing_cost": 393.4
+  },
+  {
+   "plan": [
+    [
+     13,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 449.1124,
+   "objective": 449.4976,
+   "objective_hw": 1.0492,
+   "waiting": 56.0914,
+   "delay": 0.0021,
+   "staffing_cost": 393.4
+  },
+  {
+   "plan": [
+    [
+     13,
+     14,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 448.9166,
+   "objective": 449.5123,
+   "objective_hw": 0.9176,
+   "waiting": 50.509,
+   "delay": 0.0011,
+   "staffing_cost": 399.0
+  },
+  {
+   "plan": [
+    [
+     13,
+     14,
+     6
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective_crn": 449.0395,
+   "objective": 449.7252,
+   "objective_hw": 1.035,
+   "waiting": 57.902,
+   "delay": 0.0077,
+   "staffing_cost": 391.8
+  }
+ ],
+ "optimum_at_cap": {
+  "nurse_ft_slack": true,
+  "physician_ft_rooms": true,
+  "pt_each": false,
+  "pt_total": false
+ },
+ "so_hgasa_plans_reevaluated": [
+  {
+   "tag": "enhanced",
+   "run": 1,
+   "plan": [
+    [
+     12,
+     14,
+     6
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.7109,
+   "objective_hw": 1.1212
+  },
+  {
+   "tag": "enhanced",
+   "run": 2,
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5932,
+   "objective_hw": 1.14
+  },
+  {
+   "tag": "enhanced",
+   "run": 3,
+   "plan": [
+    [
+     12,
+     14,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5022,
+   "objective_hw": 1.0144
+  },
+  {
+   "tag": "enhanced",
+   "run": 4,
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5932,
+   "objective_hw": 1.14
+  },
+  {
+   "tag": "enhanced",
+   "run": 5,
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5932,
+   "objective_hw": 1.14
+  },
+  {
+   "tag": "enhanced",
+   "run": 6,
+   "plan": [
+    [
+     12,
+     14,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5022,
+   "objective_hw": 1.0144
+  },
+  {
+   "tag": "enhanced",
+   "run": 7,
+   "plan": [
+    [
+     13,
+     13,
+     7
+    ],
+    [
+     10,
+     10,
+     5
+    ]
+   ],
+   "objective": 449.356,
+   "objective_hw": 0.9621
+  },
+  {
+   "tag": "enhanced",
+   "run": 8,
+   "plan": [
+    [
+     12,
+     14,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5022,
+   "objective_hw": 1.0144
+  },
+  {
+   "tag": "enhanced",
+   "run": 9,
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5932,
+   "objective_hw": 1.14
+  },
+  {
+   "tag": "enhanced",
+   "run": 10,
+   "plan": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     9,
+     10,
+     5
+    ]
+   ],
+   "objective": 448.5932,
+   "objective_hw": 1.14
+  }
+ ],
+ "runtime_h": 0.733
+}
