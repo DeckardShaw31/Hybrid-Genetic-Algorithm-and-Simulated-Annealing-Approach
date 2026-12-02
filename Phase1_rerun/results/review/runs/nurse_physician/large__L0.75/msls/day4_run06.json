@@ -1,0 +1,122 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L0.75",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 2791432372568725198,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 238,
+ "best_chromosome": [
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 247.833026086735,
+ "best_elements_crn": [
+  109.0,
+  0.0,
+  141.0,
+  0.0,
+  26.00862459063199,
+  0.008133832034331054
+ ],
+ "unique_evaluations": 238,
+ "cache_hits": 14,
+ "local_searches": 1,
+ "seeded_starts": 1,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 291.9335,
+   "local_objective": 247.833,
+   "passes": 9,
+   "moves": 9,
+   "new_plans": 238,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 1192.5037531999405,
+ "simulation_s": 1192.4520813998533,
+ "reevaluation": {
+  "objective": 245.5774552629331,
+  "objective_hw": 1.0157913829165384,
+  "waiting": 23.766164244645616,
+  "waiting_hw": 1.014181156981906,
+  "waiting_sd": 16.34334533315709,
+  "delay": 0.0037636727624933836,
+  "delay_hw": 0.00224828664120969,
+  "staffing_cost": 221.8,
+  "hours": [
+   109.0,
+   0.0,
+   141.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 2791432372569725201
+ },
+ "tag": "msls",
+ "run": 6,
+ "day_name": "Friday",
+ "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L0.75/enhanced/day4_run06.json",
+ "finished_at": "2026-12-02 13:11:44"
+}

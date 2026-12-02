@@ -1,0 +1,169 @@
+{
+ "mode": "physician_only",
+ "instance": "medium",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3961013558224361732,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 145,
+ "best_chromosome": [
+  4,
+  4,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "best_objective_crn": 90.31286202249602,
+ "best_elements_crn": [
+  78.0,
+  0.0,
+  0.0,
+  0.0,
+  12.283608312492753,
+  0.009751236667755485
+ ],
+ "unique_evaluations": 145,
+ "cache_hits": 104,
+ "local_searches": 8,
+ "seeded_starts": 8,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 103.3888,
+   "local_objective": 90.3129,
+   "passes": 4,
+   "moves": 3,
+   "new_plans": 47,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": true,
+   "start_objective": 145.8957,
+   "local_objective": 90.3129,
+   "passes": 3,
+   "moves": 2,
+   "new_plans": 21,
+   "budget_exhausted": false
+  },
+  {
+   "start": 3,
+   "seeded": true,
+   "start_objective": 107.1673,
+   "local_objective": 90.4797,
+   "passes": 2,
+   "moves": 1,
+   "new_plans": 21,
+   "budget_exhausted": false
+  },
+  {
+   "start": 4,
+   "seeded": true,
+   "start_objective": 96.2847,
+   "local_objective": 90.4797,
+   "passes": 3,
+   "moves": 2,
+   "new_plans": 20,
+   "budget_exhausted": false
+  },
+  {
+   "start": 5,
+   "seeded": true,
+   "start_objective": 108.4591,
+   "local_objective": 90.3129,
+   "passes": 4,
+   "moves": 3,
+   "new_plans": 22,
+   "budget_exhausted": false
+  },
+  {
+   "start": 6,
+   "seeded": true,
+   "start_objective": 95.6418,
+   "local_objective": 90.4797,
+   "passes": 2,
+   "moves": 1,
+   "new_plans": 8,
+   "budget_exhausted": false
+  },
+  {
+   "start": 7,
+   "seeded": true,
+   "start_objective": 90.3129,
+   "local_objective": 90.3129,
+   "passes": 1,
+   "moves": 0,
+   "new_plans": 0,
+   "budget_exhausted": false
+  },
+  {
+   "start": 8,
+   "seeded": true,
+   "start_objective": 93.5909,
+   "local_objective": 91.9379,
+   "passes": 1,
+   "moves": 1,
+   "new_plans": 6,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 425.11752990004607,
+ "simulation_s": 425.0494232000783,
+ "reevaluation": {
+  "objective": 90.2230019980051,
+  "objective_hw": 0.5920733088689635,
+  "waiting": 12.197415830438713,
+  "waiting_hw": 0.5873875204385721,
+  "waiting_sd": 9.46564331709993,
+  "delay": 0.008528722522130138,
+  "delay_hw": 0.003841015563582481,
+  "staffing_cost": 78.0,
+  "hours": [
+   78.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3961013558225361735
+ },
+ "tag": "msls",
+ "run": 3,
+ "day_name": "Tuesday",
+ "budget_source": "Phase1_rerun/results/physician_only/medium/enhanced/day1_run03.json",
+ "finished_at": "2026-11-30 15:07:33"
+}

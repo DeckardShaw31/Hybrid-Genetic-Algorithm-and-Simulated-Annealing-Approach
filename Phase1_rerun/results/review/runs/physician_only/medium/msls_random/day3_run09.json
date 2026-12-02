@@ -1,0 +1,99 @@
+{
+ "mode": "physician_only",
+ "instance": "medium",
+ "day": 3,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 125667605169261876,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 131,
+ "best_chromosome": [
+  3,
+  3,
+  2,
+  0,
+  0,
+  1,
+  1,
+  0,
+  2
+ ],
+ "best_objective_crn": 94.42449457137187,
+ "best_elements_crn": [
+  63.0,
+  12.0,
+  0.0,
+  0.0,
+  13.394416727630789,
+  0.010025947913691914
+ ],
+ "unique_evaluations": 131,
+ "cache_hits": 16,
+ "local_searches": 1,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 159.4889,
+   "local_objective": 94.4245,
+   "passes": 10,
+   "moves": 9,
+   "new_plans": 131,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 430.33120859996416,
+ "simulation_s": 430.3115759000648,
+ "reevaluation": {
+  "objective": 93.92776643357838,
+  "objective_hw": 0.5419479310940446,
+  "waiting": 12.908243792240086,
+  "waiting_hw": 0.5396986146753183,
+  "waiting_sd": 8.697145253333254,
+  "delay": 0.006507547112765899,
+  "delay_hw": 0.002415839421448298,
+  "staffing_cost": 81.0,
+  "hours": [
+   63.0,
+   12.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 125667605170261879
+ },
+ "tag": "msls_random",
+ "run": 9,
+ "day_name": "Thursday",
+ "budget_source": "Phase1_rerun/results/physician_only/medium/enhanced/day3_run09.json",
+ "finished_at": "2026-11-30 21:02:42"
+}

@@ -1,0 +1,122 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L0.75",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3958107424574399404,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 262,
+ "best_chromosome": [
+  [
+   7,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 251.84175575742984,
+ "best_elements_crn": [
+  117.0,
+  0.0,
+  148.0,
+  0.0,
+  16.42582756853201,
+  0.005309396299272421
+ ],
+ "unique_evaluations": 262,
+ "cache_hits": 16,
+ "local_searches": 1,
+ "seeded_starts": 1,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 310.1095,
+   "local_objective": 251.8418,
+   "passes": 10,
+   "moves": 10,
+   "new_plans": 262,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 1792.6888240999542,
+ "simulation_s": 1792.6147915007314,
+ "reevaluation": {
+  "objective": 252.20966505734484,
+  "objective_hw": 0.7873435496901607,
+  "waiting": 16.800530530323144,
+  "waiting_hw": 0.7863374352968514,
+  "waiting_sd": 12.671685097847655,
+  "delay": 0.003044842340560088,
+  "delay_hw": 0.0019024221314313343,
+  "staffing_cost": 235.4,
+  "hours": [
+   117.0,
+   0.0,
+   148.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3958107424575399407
+ },
+ "tag": "msls",
+ "run": 10,
+ "day_name": "Tuesday",
+ "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L0.75/enhanced/day1_run10.json",
+ "finished_at": "2026-12-02 13:16:56"
+}

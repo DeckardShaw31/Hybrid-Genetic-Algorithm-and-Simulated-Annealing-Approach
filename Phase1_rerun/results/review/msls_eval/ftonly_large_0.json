@@ -1,0 +1,11 @@
+{
+ "case": "ftonly_large_0",
+ "reps": 5000,
+ "seed": 20261129,
+ "plans": {
+  "[[9, 9, 5], [7, 7, 4]]": {
+   "objective": 317.7433,
+   "objective_hw": 0.6837
+  }
+ }
+}

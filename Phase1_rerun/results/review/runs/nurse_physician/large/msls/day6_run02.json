@@ -1,0 +1,122 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 6,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 4106866090217458319,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 336,
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 301.88205714114457,
+ "best_elements_crn": [
+  124.0,
+  0.0,
+  163.0,
+  3.0,
+  43.832480812111285,
+  0.016525443011101516
+ ],
+ "unique_evaluations": 336,
+ "cache_hits": 21,
+ "local_searches": 1,
+ "seeded_starts": 1,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 334.4266,
+   "local_objective": 301.8821,
+   "passes": 12,
+   "moves": 11,
+   "new_plans": 336,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2648.844010800007,
+ "simulation_s": 2648.7532402978977,
+ "reevaluation": {
+  "objective": 301.7393440472569,
+  "objective_hw": 1.8673759576947209,
+  "waiting": 43.700949547991044,
+  "waiting_hw": 1.8621476286819452,
+  "waiting_sd": 30.00817117075621,
+  "delay": 0.012798166421958157,
+  "delay_hw": 0.009922284237828064,
+  "staffing_cost": 258.0,
+  "hours": [
+   124.0,
+   0.0,
+   163.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 4106866090218458322
+ },
+ "tag": "msls",
+ "run": 2,
+ "day_name": "Sunday",
+ "budget_source": "Phase1_rerun/results/nurse_physician/large/enhanced/day6_run02.json",
+ "finished_at": "2026-12-02 09:45:26"
+}

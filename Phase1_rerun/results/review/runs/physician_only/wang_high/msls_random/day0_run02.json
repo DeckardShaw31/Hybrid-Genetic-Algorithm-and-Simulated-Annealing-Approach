@@ -1,0 +1,109 @@
+{
+ "mode": "physician_only",
+ "instance": "wang_high",
+ "day": 0,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3992042497942115083,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 124,
+ "best_chromosome": [
+  5,
+  3,
+  4,
+  0,
+  1,
+  0,
+  1,
+  2,
+  3
+ ],
+ "best_objective_crn": 202.92755197617578,
+ "best_elements_crn": [
+  97.0,
+  21.0,
+  0.0,
+  0.0,
+  74.3326170594597,
+  0.03164497223869241
+ ],
+ "unique_evaluations": 124,
+ "cache_hits": 21,
+ "local_searches": 2,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 2627.3151,
+   "local_objective": 346.0543,
+   "passes": 8,
+   "moves": 7,
+   "new_plans": 63,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 792.0124,
+   "local_objective": 202.9276,
+   "passes": 7,
+   "moves": 7,
+   "new_plans": 61,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 653.2953677999321,
+ "simulation_s": 653.2785721000982,
+ "reevaluation": {
+  "objective": 199.77602313473122,
+  "objective_hw": 3.159876749446417,
+  "waiting": 71.21637168617688,
+  "waiting_hw": 3.1488174199388617,
+  "waiting_sd": 50.742621405299566,
+  "delay": 0.01988381618478223,
+  "delay_hw": 0.013263963244842048,
+  "staffing_cost": 128.5,
+  "hours": [
+   97.0,
+   21.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3992042497943115086
+ },
+ "tag": "msls_random",
+ "run": 2,
+ "day_name": "Monday",
+ "budget_source": "Phase1_rerun/results/physician_only/wang_high/enhanced/day0_run02.json",
+ "finished_at": "2026-11-30 21:05:40"
+}

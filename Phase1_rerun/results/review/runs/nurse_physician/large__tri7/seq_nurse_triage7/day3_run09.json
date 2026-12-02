@@ -1,0 +1,153 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__tri7",
+ "day": 3,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "fixed_physicians": [
+   6,
+   7,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "job_seed": 247700980801708828,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   10,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 321.7677068501351,
+ "best_elements_crn": [
+  124.0,
+  6.0,
+  178.0,
+  9.0,
+  35.52259559829894,
+  0.015037083945366769
+ ],
+ "ga_best_chromosome": [
+  [
+   9,
+   9,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 325.21285717659794,
+ "sa_iterations": 90,
+ "unique_evaluations": 293,
+ "cache_hits": 335,
+ "seeded": 10,
+ "sa_best_objective_crn": 325.21285717659794,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2321.3524764999747,
+ "simulation_s": 2321.2190792997135,
+ "reevaluation": {
+  "objective": 321.226357806494,
+  "objective_hw": 1.6286870460855347,
+  "waiting": 35.00535810918459,
+  "waiting_hw": 1.6252591732030988,
+  "waiting_sd": 26.190756691423633,
+  "delay": 0.006999899103106771,
+  "delay_hw": 0.0030588079986203476,
+  "staffing_cost": 286.20000000000005,
+  "hours": [
+   124.0,
+   6.0,
+   178.0,
+   9.0
+  ],
+  "n_reps": 1000,
+  "seed": 247700980802708831
+ },
+ "tag": "seq_nurse_triage7",
+ "run": 9,
+ "day_name": "Thursday",
+ "finished_at": "2026-11-30 18:52:43"
+}

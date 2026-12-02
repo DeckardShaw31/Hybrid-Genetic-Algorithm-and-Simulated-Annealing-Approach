@@ -1,0 +1,23 @@
+{
+ "case": "ftonly_large_3",
+ "reps": 5000,
+ "seed": 20261129,
+ "plans": {
+  "[[8, 9, 5], [6, 7, 4]]": {
+   "objective": 313.933,
+   "objective_hw": 0.8608
+  },
+  "[[9, 9, 5], [7, 7, 4]]": {
+   "objective": 314.1226,
+   "objective_hw": 0.6119
+  },
+  "[[8, 9, 6], [6, 7, 4]]": {
+   "objective": 318.9266,
+   "objective_hw": 0.8312
+  },
+  "[[9, 9, 4], [7, 7, 3]]": {
+   "objective": 315.5409,
+   "objective_hw": 0.9728
+  }
+ }
+}

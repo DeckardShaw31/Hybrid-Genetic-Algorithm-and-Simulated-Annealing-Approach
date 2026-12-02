@@ -1,0 +1,109 @@
+{
+ "mode": "physician_only",
+ "instance": "wang_problem2",
+ "day": 0,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3405890106178902250,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 166,
+ "best_chromosome": [
+  6,
+  6,
+  4,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1
+ ],
+ "best_objective_crn": 159.28689816904452,
+ "best_elements_crn": [
+  126.0,
+  9.0,
+  0.0,
+  0.0,
+  19.78517382291714,
+  0.000574782042461809
+ ],
+ "unique_evaluations": 166,
+ "cache_hits": 15,
+ "local_searches": 2,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 1466.7041,
+   "local_objective": 159.2869,
+   "passes": 10,
+   "moves": 9,
+   "new_plans": 130,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 3875.7473,
+   "local_objective": 1076.0476,
+   "passes": 3,
+   "moves": 3,
+   "new_plans": 36,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 993.4972310999874,
+ "simulation_s": 993.4739511013031,
+ "reevaluation": {
+  "objective": 158.04990961883672,
+  "objective_hw": 0.8005500562516176,
+  "waiting": 18.548884692959803,
+  "waiting_hw": 0.8005165304073713,
+  "waiting_sd": 12.90017864291856,
+  "delay": 0.0003416419589770907,
+  "delay_hw": 0.0003962053121549372,
+  "staffing_cost": 139.5,
+  "hours": [
+   126.0,
+   9.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3405890106179902253
+ },
+ "tag": "msls_random",
+ "run": 2,
+ "day_name": "Monday",
+ "budget_source": "Phase1_rerun/results/physician_only/wang_problem2/enhanced/day0_run02.json",
+ "finished_at": "2026-11-30 20:58:07"
+}

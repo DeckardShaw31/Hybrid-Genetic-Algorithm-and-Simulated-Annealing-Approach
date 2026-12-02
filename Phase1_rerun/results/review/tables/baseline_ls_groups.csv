@@ -1,0 +1,12 @@
+group,method,cases,cases_best_run_optimal,runs_at_optimum_plan,runs,max_best_gap_pct,max_mean_gap_pct,avg_mean_gap_pct,worst_run_gap_pct
+po,so_hgasa_basic,10,5,6,100,7.929,20.994,5.168,57.572
+po,so_hgasa,10,10,62,100,0.0,0.375,0.153,2.314
+po,msls,10,10,85,100,0.0,0.063,0.014,0.626
+po,msls_random,10,9,15,100,3.105,27.479,4.863,57.28
+ftonly,so_hgasa,14,14,101,140,0.0,0.122,0.044,0.535
+ftonly,msls,14,14,101,140,0.0,0.072,0.025,0.296
+ftonly,msls_random,14,14,102,140,0.0,1.626,0.373,14.406
+joint,so_hgasa_basic,7,0,0,70,1.611,4.002,2.863,9.112
+joint,so_hgasa,7,5,12,70,0.127,0.816,0.415,2.976
+joint,msls,7,7,31,70,0.0,0.558,0.238,0.937
+joint,msls_random,7,2,3,70,0.229,7.012,4.073,23.389

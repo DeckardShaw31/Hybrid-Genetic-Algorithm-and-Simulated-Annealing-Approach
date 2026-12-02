@@ -1,0 +1,123 @@
+{
+ "mode": "nurse_physician",
+ "instance": "medium",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3597818679679649701,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 244,
+ "best_chromosome": [
+  [
+   4,
+   5,
+   2,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   3,
+   3,
+   2,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ ],
+ "best_objective_crn": 182.16115924276394,
+ "best_elements_crn": [
+  63.0,
+  9.0,
+  85.0,
+  3.0,
+  33.50995609841933,
+  0.18373438144819873
+ ],
+ "unique_evaluations": 244,
+ "cache_hits": 14,
+ "local_searches": 2,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 447.1343,
+   "local_objective": 182.1612,
+   "passes": 9,
+   "moves": 8,
+   "new_plans": 180,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 240.4691,
+   "local_objective": 216.255,
+   "passes": 3,
+   "moves": 3,
+   "new_plans": 64,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 1016.0976732000709,
+ "simulation_s": 1016.0511824004352,
+ "reevaluation": {
+  "objective": 181.51855294450843,
+  "objective_hw": 1.6238646501905023,
+  "waiting": 32.94981620049886,
+  "waiting_hw": 1.5544593217775273,
+  "waiting_sd": 25.04982993152627,
+  "delay": 0.15624558133651942,
+  "delay_hw": 0.043077364778183545,
+  "staffing_cost": 148.10000000000002,
+  "hours": [
+   63.0,
+   9.0,
+   85.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 3597818679680649704
+ },
+ "tag": "msls_random",
+ "run": 10,
+ "day_name": "Friday",
+ "budget_source": "Phase1_rerun/results/nurse_physician/medium/enhanced/day4_run10.json",
+ "finished_at": "2026-11-30 20:29:47"
+}

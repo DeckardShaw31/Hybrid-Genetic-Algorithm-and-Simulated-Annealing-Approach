@@ -1,0 +1,119 @@
+{
+ "mode": "physician_only",
+ "instance": "medium",
+ "day": 5,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 448701023348875198,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 195,
+ "best_chromosome": [
+  3,
+  4,
+  2,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0
+ ],
+ "best_objective_crn": 88.88802111260922,
+ "best_elements_crn": [
+  70.0,
+  3.0,
+  0.0,
+  0.0,
+  14.347871168190693,
+  0.013383314806175427
+ ],
+ "unique_evaluations": 195,
+ "cache_hits": 20,
+ "local_searches": 3,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 237.9456,
+   "local_objective": 91.6425,
+   "passes": 8,
+   "moves": 7,
+   "new_plans": 102,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 116.991,
+   "local_objective": 88.888,
+   "passes": 6,
+   "moves": 5,
+   "new_plans": 81,
+   "budget_exhausted": false
+  },
+  {
+   "start": 3,
+   "seeded": false,
+   "start_objective": 207.0446,
+   "local_objective": 139.7417,
+   "passes": 1,
+   "moves": 1,
+   "new_plans": 12,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 660.7560788999544,
+ "simulation_s": 660.7271868011449,
+ "reevaluation": {
+  "objective": 87.812791077481,
+  "objective_hw": 0.5538435318036383,
+  "waiting": 13.285039661862076,
+  "waiting_hw": 0.5492735331031497,
+  "waiting_sd": 8.85144332653799,
+  "delay": 0.009250471872973225,
+  "delay_hw": 0.0049169341377292815,
+  "staffing_cost": 74.5,
+  "hours": [
+   70.0,
+   3.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 448701023349875201
+ },
+ "tag": "msls_random",
+ "run": 10,
+ "day_name": "Saturday",
+ "budget_source": "Phase1_rerun/results/physician_only/medium/enhanced/day5_run10.json",
+ "finished_at": "2026-11-30 20:53:01"
+}

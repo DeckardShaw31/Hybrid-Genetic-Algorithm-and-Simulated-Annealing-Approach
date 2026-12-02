@@ -1,0 +1,114 @@
+{
+ "mode": "nurse_physician",
+ "instance": "medium__ft",
+ "day": 6,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3684398166658235031,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 247,
+ "best_chromosome": [
+  [
+   5,
+   5,
+   2
+  ],
+  [
+   4,
+   4,
+   2
+  ]
+ ],
+ "best_objective_crn": 173.24123153100746,
+ "best_elements_crn": [
+  78.0,
+  0.0,
+  93.0,
+  0.0,
+  20.653808852429822,
+  0.06247422619253963
+ ],
+ "unique_evaluations": 247,
+ "cache_hits": 74,
+ "local_searches": 3,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 907.2606,
+   "local_objective": 173.2412,
+   "passes": 15,
+   "moves": 14,
+   "new_plans": 139,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 242.2702,
+   "local_objective": 173.2412,
+   "passes": 12,
+   "moves": 11,
+   "new_plans": 85,
+   "budget_exhausted": false
+  },
+  {
+   "start": 3,
+   "seeded": false,
+   "start_objective": 193.6197,
+   "local_objective": 178.4778,
+   "passes": 3,
+   "moves": 3,
+   "new_plans": 23,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [],
+ "rooms": 6,
+ "runtime_s": 976.8683851000387,
+ "simulation_s": 976.8241550002713,
+ "reevaluation": {
+  "objective": 174.01533186519922,
+  "objective_hw": 1.2448508010551183,
+  "waiting": 21.2429971293777,
+  "waiting_hw": 1.1561740733658283,
+  "waiting_sd": 18.631535417688454,
+  "delay": 0.12411157860717824,
+  "delay_hw": 0.04646172352445009,
+  "staffing_cost": 152.4,
+  "hours": [
+   78.0,
+   0.0,
+   93.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3684398166659235034
+ },
+ "tag": "msls_random",
+ "run": 8,
+ "day_name": "Sunday",
+ "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/medium__ft/enhanced/day6_run08.json",
+ "finished_at": "2026-11-30 20:27:08"
+}

@@ -1,0 +1,109 @@
+{
+ "mode": "physician_only",
+ "instance": "medium",
+ "day": 6,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 1316111701576632785,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "random",
+ "budget": 176,
+ "best_chromosome": [
+  3,
+  3,
+  2,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1
+ ],
+ "best_objective_crn": 89.39604649960238,
+ "best_elements_crn": [
+  63.0,
+  9.0,
+  0.0,
+  0.0,
+  12.874491582290045,
+  0.007184972437444641
+ ],
+ "unique_evaluations": 176,
+ "cache_hits": 25,
+ "local_searches": 2,
+ "seeded_starts": 0,
+ "seeds_available": 0,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": false,
+   "start_objective": 107.4195,
+   "local_objective": 89.396,
+   "passes": 7,
+   "moves": 6,
+   "new_plans": 99,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": false,
+   "start_objective": 216.1537,
+   "local_objective": 96.5505,
+   "passes": 8,
+   "moves": 7,
+   "new_plans": 77,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 626.9161166999256,
+ "simulation_s": 626.8882470988901,
+ "reevaluation": {
+  "objective": 90.7700383082897,
+  "objective_hw": 0.6877830740527329,
+  "waiting": 14.240319587460705,
+  "waiting_hw": 0.6827626888194666,
+  "waiting_sd": 11.002596850821295,
+  "delay": 0.009906240276334301,
+  "delay_hw": 0.004029873453072392,
+  "staffing_cost": 76.5,
+  "hours": [
+   63.0,
+   9.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 1316111701577632788
+ },
+ "tag": "msls_random",
+ "run": 3,
+ "day_name": "Sunday",
+ "budget_source": "Phase1_rerun/results/physician_only/medium/enhanced/day6_run03.json",
+ "finished_at": "2026-11-30 20:55:25"
+}
