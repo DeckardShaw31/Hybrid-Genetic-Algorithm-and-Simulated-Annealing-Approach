@@ -1,4 +1,4 @@
-"""Exact Phase-2 model (manuscript (8)-(17)) solved with the open-source MILP solver HiGHS through
+"""Exact Phase-2 model (manuscript (8)-(18)) solved with the open-source MILP solver HiGHS through
 scipy.optimize.milp (no extra package; SciPy ships HiGHS).
 
 The thesis solved its model in IBM ILOG CPLEX Optimization Studio (the appendix model actually runs CP Optimizer
@@ -26,7 +26,7 @@ STATUS = {0: "Optimal", 1: "Time limit reached", 2: "Infeasible", 3: "Unbounded"
 
 
 def build_model(cat, S, symmetry=True):
-    """Sparse matrix form of (8)-(17) for one category with a pool of S staff members."""
+    """Sparse matrix form of (8)-(18) for one category with a pool of S staff members."""
     D, n = cat.n_days, cat.n_shifts
     W1, W2, E1, E2 = (cat.rules[k] for k in ("W1", "W2", "E1", "E2"))
     X = lambda s, j, i: (s * D + j) * n + i          # noqa: E731

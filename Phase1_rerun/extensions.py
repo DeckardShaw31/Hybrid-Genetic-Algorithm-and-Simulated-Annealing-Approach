@@ -508,8 +508,9 @@ def _solve_roster(args):
     return name, category, res
 
 
-def stage_rosters(ctx):
-    groups = build_groups(ctx)
+def stage_rosters(ctx, groups=None):
+    """Exact rosters of the plan sets of `groups` (default: build_groups(ctx)); used by review_experiments.py too."""
+    groups = build_groups(ctx) if groups is None else groups
     folder = os.path.join(ctx.root, "rosters")
     os.makedirs(os.path.join(folder, "demand"), exist_ok=True)
     jobs, by_digest = [], {}

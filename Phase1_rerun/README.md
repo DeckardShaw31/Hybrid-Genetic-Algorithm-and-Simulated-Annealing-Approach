@@ -87,17 +87,17 @@ assumption of this study.
   has already been evaluated is read from the cache.
 - **Re-evaluation.** The best plan of each run is re-evaluated on 1,000 independent replications, and the
   tables report this estimate.
-- **Variants.** *Basic* SO-HGASA (tag `baseline`) is the GA followed by the SA. The proposed SO-HGASA (tag
-  `enhanced`, `--set seed_fraction=0.2 --set polish=1`) adds load-based seeding of 20% of the initial
-  population and a final ±1 polishing search.
+- **Variants.** SO-HGASA (tag `baseline`) is the GA followed by the SA. SO-HGASA-SP (tag `enhanced`,
+  `--set seed_fraction=0.2 --set polish=1`), the version reported as the proposed method in the paper, adds
+  load-based seeding of 20% of the initial population and a final ±1 polishing search.
 
 ## Running
 
 Set up Python as described in the [main README](../README.md). From the repository root:
 
 ```bash
-python Phase1_rerun/run_all.py --workers N                     # basic algorithms, both phases
-python Phase1_rerun/run_all.py --workers N --phase improve     # proposed algorithms, both phases
+python Phase1_rerun/run_all.py --workers N                     # SO-HGASA and HGASA, both phases
+python Phase1_rerun/run_all.py --workers N --phase improve     # SO-HGASA-SP and HGASA-SE, both phases
 python Phase1_rerun/run_all.py --workers N --phase enumerate   # complete enumeration (about 8-9 h on 48 cores)
 python Phase1_rerun/run_all.py --workers N --phase extend      # extension experiments (EXTENSIONS.md, about 1.5-2 days on WS3)
 ```
@@ -126,7 +126,7 @@ python Phase1_rerun/enumerate_plans.py --cases wang_base --workers N
 | File | Content | Used in the paper for |
 |---|---|---|
 | `<mode>/<instance>/<tag>/day<d>_run<r>.json`, `_history.csv` | One optimization run: best plan, run statistics, re-evaluation, convergence | All Phase-1 results |
-| `summary_runs.csv`, `summary_days.csv` | One row per run; best and mean per day | Monday runs, benchmark against Wang et al., basic versus proposed SO-HGASA |
+| `summary_runs.csv`, `summary_days.csv` | One row per run; best and mean per day | Monday runs, benchmark against Wang et al., SO-HGASA versus SO-HGASA-SP |
 | `weekly_plan_<instance>.csv` | Best plan of each day | Weekly plans |
 | `phase2_demand_<instance>.csv` | Weekly plan as shift demands | Input of Phase 2 |
 | `validation_wang_calibrated.csv`, `calibration_truncation.txt` | Validation and calibration | Validation table |
@@ -134,8 +134,8 @@ python Phase1_rerun/enumerate_plans.py --cases wang_base --workers N
 | `plan_evaluations_wang.csv` | Wang et al.'s plans in this model, 1,000 replications | Not reported (the paper uses the 600-replication validation and the 5,000-replication enumeration values) |
 | `plan_evaluations_results_alldays_enhanced.csv` | Best plans and rule-based plans of every day on common replications | Value of part-time shifts |
 | `enumeration/<case>.json`, `enumeration/<case>_all_plans.csv.gz`, `enumeration_summary.csv` | Enumeration optimum, the best plans on 5,000 replications, every SO-HGASA plan on the same replications, and (version 2) every evaluated plan | Comparison with complete enumeration and with the algorithms of Wang et al. |
-| `sensitivity_planning.csv` | One-at-a-time parameter grid of basic SO-HGASA | Sensitivity figure and appendix table |
-| `plan_evaluations_results.csv`, `plan_evaluations_results_alldays.csv` | The same comparison for the plans of basic SO-HGASA (some days and all days) | Not reported |
+| `sensitivity_planning.csv` | One-at-a-time parameter grid of SO-HGASA | Sensitivity figure and appendix table |
+| `plan_evaluations_results.csv`, `plan_evaluations_results_alldays.csv` | The same comparison for the plans of SO-HGASA (some days and all days) | Not reported |
 
 ## History: fixes to the original thesis code
 

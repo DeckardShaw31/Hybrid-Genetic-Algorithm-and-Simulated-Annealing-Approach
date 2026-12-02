@@ -19,8 +19,10 @@
 /Phase1_rerun/results/data_check.txt
 /Phase1_rerun/results/**/smoke/
 /Phase1_rerun/results/extensions_smoke/
+/Phase1_rerun/results/review_smoke/
 /Phase1_rerun/results/extensions/**/*_partial.jsonl
 !/run_extensions.py
+!/run_review.py
 !/Phase2/
 /Phase2/results/_archive_*/
 !/tools/

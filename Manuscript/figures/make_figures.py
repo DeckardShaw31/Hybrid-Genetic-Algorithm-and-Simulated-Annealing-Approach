@@ -96,7 +96,7 @@ def fig_framework():
     # Phase 1 simulation-based optimization
     ax.add_patch(FancyBboxPatch((7.1, 5.8), 6.2, 4.4, boxstyle="round,pad=0.0,rounding_size=0.1",
                                 fc="white", ec=EDGE, lw=0.9))
-    ax.text(10.2, 9.75, "Simulation-based optimization (SO-HGASA)", ha="center", va="center", fontsize=fs,
+    ax.text(10.2, 9.75, "Simulation-based search: SO-HGASA-SP", ha="center", va="center", fontsize=fs,
             fontweight="bold", color=INK)
     box(ax, 10.2, 8.85, 5.4, 0.85, "HGASA search over staffing levels", fs=fs)
     box(ax, 10.2, 6.55, 5.4, 0.85, "Discrete-event simulation of the ED", fs=fs)
@@ -115,7 +115,7 @@ def fig_framework():
     ax.text(10.2, 4.45, "Roster construction", ha="center", va="center", fontsize=fs, fontweight="bold",
             color=INK)
     box(ax, 10.2, 3.45, 5.4, 0.85, "Exact integer program (MILP)", fs=fs, dashed=True)
-    box(ax, 10.2, 1.6, 5.4, 0.85, "HGASA heuristic with staff elimination", fs=fs, dashed=True)
+    box(ax, 10.2, 1.6, 5.4, 0.85, "HGASA-SE (with staff elimination)", fs=fs, dashed=True)
     arrow(ax, (6.5, 4.0), (7.5, 3.45))
     arrow(ax, (6.5, 1.7), (7.5, 1.6))
     box(ax, 15.5, 2.7, 3.4, 2.2, "Output\nweekly roster and\nnumber of staff\nrequired", fs=fs)
@@ -282,9 +282,9 @@ def fig_graphical_abstract():
         ax.text(x, y + h / 2 - 1.15, body, ha="center", va="top", fontsize=fs, color=INK, linespacing=1.2)
 
     # left: the two phases
-    titled_box(3.85, 7.15, 7.3, 5.3, "Phase 1: SO-HGASA",
+    titled_box(3.85, 7.15, 7.3, 5.3, "Phase 1: SO-HGASA-SP",
                "Simulated ED: every\nconsultation needs a\nphysician and a nurse\n" + arr + "full- and part-time\nstaff per shift")
-    titled_box(3.85, 1.75, 7.3, 2.9, "Phase 2: MILP + HGASA", arr + "weekly roster with\nthe fewest staff")
+    titled_box(3.85, 1.75, 7.3, 2.9, "Phase 2: MILP, HGASA-SE", arr + "weekly roster with\nthe fewest staff")
     arrow(ax, (3.85, 4.48), (3.85, 3.22))
     arrow(ax, (7.52, 7.35), (8.55, 7.35))
 
@@ -313,9 +313,9 @@ def fig_graphical_abstract():
             linespacing=1.0)
 
     # right: key results
-    results = ["Optimal plan found\nin all ten enumerated\ncases",
-               "Part-time shifts cut\nwaiting by 41%\nat full load",
-               "Optimal rosters in\nseconds; HGASA within\n2.5% at 8" + r"$\times$" + " the size"]
+    results = ["Best of ten runs\noptimal in 57 of 59\nenumerated cases",
+               "Part-time shifts: 2.4%\nbelow full-time optimum,\n46 instead of 48 staff",
+               "Optimal rosters in\nseconds; HGASA-SE\nwithin 2.5% at 8" + r"$\times$" + " size"]
     for k, (y, t) in enumerate(zip([8.25, 5.0, 1.75], results)):
         ax.add_patch(FancyBboxPatch((17.15, y - 1.3), 7.6, 2.6, boxstyle="round,pad=0.0,rounding_size=0.12",
                                     fc="white", ec=EDGE, lw=0.8))

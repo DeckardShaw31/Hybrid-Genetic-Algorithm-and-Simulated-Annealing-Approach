@@ -79,12 +79,14 @@ re-running (the full set takes about a day on 48 cores):
 
 | Path | Content |
 |---|---|
-| `Phase1_rerun/results/summary_runs.csv`, `summary_days.csv` | Every Phase-1 run (basic = `baseline`, proposed = `enhanced`) and the per-day summaries |
+| `Phase1_rerun/results/summary_runs.csv`, `summary_days.csv` | Every Phase-1 run (SO-HGASA = tag `baseline`, SO-HGASA-SP = tag `enhanced`) and the per-day summaries |
 | `Phase1_rerun/results/weekly_plan_*.csv`, `phase2_demand_*.csv` | Best weekly plans and the Phase-2 demand built from them |
 | `Phase1_rerun/results/validation_wang_calibrated.csv`, `calibration_truncation.txt` | Validation against Wang et al. and the calibration of the truncation point |
 | `Phase1_rerun/results/enumeration/`, `enumeration_summary.csv` | Complete enumeration of the ten physician-only cases, including each SO-HGASA run's final plan evaluated on the common 5,000 replications |
 | `Phase1_rerun/results/plan_evaluations_*.csv`, `replications_*.csv`, `sensitivity_planning.csv` | Plan re-evaluations (rule-based comparison), the replication study and the Phase-1 sensitivity grid |
 | `Phase1_rerun/results/nurse_physician/`, `physician_only/` | Per-run details of the Phase-1 runs |
+| `Phase1_rerun/results/extensions/` | Extension experiments (`EXTENSIONS.md`): optimized full-time-only staffing, sequential planning, load and cost-weight variants, exact joint enumerations (Tables 13, 14, 17-19); summary in `REPORT.md` |
+| `Phase1_rerun/results/review/` | Review experiments (`REVIEW_EXPERIMENTS.md`): multi-start local search against SO-HGASA-SP (Table 16) and joint versus sequential planning with costlier or busier nurses (Table 18, panel b); summary in `REPORT.md` |
 | `Phase2/results/ssp_results.csv`, `ssp_runs.csv`, `roster_*.csv`, `sensitivity_scheduling.csv` | Exact and HGASA rostering results, rosters and the Phase-2 sensitivity grid |
 | `Phase2/results/exact/`, `hgasa/` | Per-run details of the Phase-2 runs |
 | `Manuscript/figures/` | All figures, the graphical abstract and `make_figures.py`, which regenerates them |

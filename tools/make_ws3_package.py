@@ -19,6 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATTERNS = [
     "Code/*.py", "DES_phyNnurse.py",
     "Phase1_rerun/*.py", "Phase1_rerun/tests/*.py", "Phase1_rerun/README.md", "Phase1_rerun/EXTENSIONS.md",
+    "Phase1_rerun/REVIEW_EXPERIMENTS.md", "run_review.py", "RUN_REVIEW_ON_WS3.md",
     "Phase2/*.py", "Phase2/tests/*.py", "Phase2/README.md",
     "tools/*.py", "tools/requirements-ws3.txt",
     "Data/table_A1_arrival_rates.csv",

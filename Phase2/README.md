@@ -35,8 +35,7 @@ Phase 2 turns the Phase-1 staffing plan into a weekly roster with the fewest nur
   symmetry-breaking constraints are added; they do not change the optimum. Surplus shifts allowed by `>=`
   are removed after solving.
 - **Lower bound:** ⌈full-time slots / W2⌉ per category (Proposition 1).
-- **HGASA variants:** *basic* HGASA (tag `baseline`) and HGASA with staff elimination (tag `enhanced`), which
-  the paper calls simply HGASA. Staff elimination tries to remove the lightest staff member by handing each
+- **HGASA variants:** HGASA (tag `baseline`) and HGASA-SE, HGASA with staff elimination (tag `enhanced`). Staff elimination tries to remove the lightest staff member by handing each
   of their shifts to another member, directly or through a one-step ejection chain. It runs on the best GA
   roster and on the final SA roster.
 
@@ -64,16 +63,16 @@ python Phase2/run_phase2.py --instance large_x2,large_x4,large_x8 --hgasa --runs
 python Phase2/summarize_phase2.py --to-manuscript
 ```
 
-`python Phase1_rerun/run_all.py --phase improve --workers N` runs all of it on the demand of the proposed
-SO-HGASA, which is the setting reported in the paper. `--phase 2` runs the basic variant only.
+`python Phase1_rerun/run_all.py --phase improve --workers N` runs all of it on the demand of
+SO-HGASA-SP, which is the setting reported in the paper. `--phase 2` runs HGASA only, on the demand of SO-HGASA.
 
 ## Results in the paper
 
-Demand from the weekly plans of the proposed SO-HGASA. The exact time is the sum over the two category models
+Demand from the weekly plans of SO-HGASA-SP. The exact time is the sum over the two category models
 (one-hour limit each). All times are single-core times on the 48-core workstation, with several runs in
 parallel (`results/ssp_results.csv`).
 
-| Instance | Lower bound (N + P) | Exact optimum (N + P) | Exact time (s) | HGASA best / mean | Basic HGASA best / mean |
+| Instance | Lower bound (N + P) | Exact optimum (N + P) | Exact time (s) | HGASA-SE best / mean | HGASA best / mean |
 |---|---|---|---|---|---|
 | medium | 26 (14 + 12) | **27** (15 + 12) | 6 | 27 / 27.0 | 27 / 27.7 |
 | large | 44 (25 + 19) | **46** (26 + 20) | 22 | 46 / 46.1 | 48 / 48.4 |
@@ -87,6 +86,6 @@ Every exact roster is proven optimal. The thesis reported 9–23 h for its CPLEX
 
 - `exact/<instance>/<category>.json` and `hgasa/<instance>/<tag>/runNN.json` (+ `_history.csv`).
 - `ssp_results.csv`: lower bound, exact roster (status, bound, time), and HGASA best, mean and gap.
-- `roster_<instance>_exact.csv`, `roster_<instance>_hgasa.csv` (basic) and `roster_<instance>_hgasa_enh.csv`
-  (with staff elimination): one line per staff member, with coverage and demand rows.
+- `roster_<instance>_exact.csv`, `roster_<instance>_hgasa.csv` (HGASA) and `roster_<instance>_hgasa_enh.csv`
+  (HGASA-SE): one line per staff member, with coverage and demand rows.
 - `sensitivity_scheduling.csv`: copied to `Manuscript/figures/` by `--to-manuscript`.

@@ -27,6 +27,13 @@ Stages (default order):
                    ext_rosters, ext_report, bundle | ext_load, (report), bundle | ext_weights, (report), bundle |
                    ext_load_enum, enumerate (re-ranks the older enumeration cases), ext_joint_enum, (report),
                    bundle, where (report) = ext_compare, ext_rosters, ext_report. --ext-smoke: tiny settings.
+  --phase review: experiments of the pre-submission review (REVIEW_EXPERIMENTS.md), a bundle after each block:
+                   rev_check, rev_msls, rev_msls_eval, rev_report, bundle | rev_seq_joint, rev_seq_nurse,
+                   rev_seq_compare, rev_seq_rosters, rev_report, bundle | rev_msls_random, rev_msls_eval, rev_report,
+                   bundle. --ext-smoke: tiny settings (results in results/review_smoke).
+  --phase review2: experiment A2 (multi-start local search against SO-HGASA-SP on the large instance with part-time
+                   shifts, compared on common replications): rev2_check, rev2_msls_large, rev2_compare, rev_report,
+                   bundle | rev2_msls_loadpt (the four load factors), rev2_compare, rev_report, bundle.
   bundle       zip results + logs into results_bundle_<host>_<time>.zip in the repository root
 
 Finished optimization runs are skipped, so after an interruption simply start the same command again.
@@ -67,10 +74,22 @@ EXTEND = (["ext_check", "ext_ftonly", "ext_seq_po", "ext_seq_select", "ext_seq_n
           + ["ext_load"] + EXT_REPORT
           + ["ext_weights"] + EXT_REPORT
           + ["ext_load_enum", "enumerate", "ext_joint_enum"] + EXT_REPORT)
-STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND)) + ["bundle"]
+# Review experiments (review_experiments.py): A = multi-start local search with the budget of SO-HGASA, against the
+# exact optima; B = joint versus sequential planning with costlier or busier nurses.
+REVIEW = (["rev_check", "rev_msls", "rev_msls_eval", "rev_report", "bundle"]
+          + ["rev_seq_joint", "rev_seq_nurse", "rev_seq_compare", "rev_seq_rosters", "rev_report", "bundle"]
+          + ["rev_msls_random", "rev_msls_eval", "rev_report", "bundle"])
+REVIEW2 = (["rev2_check", "rev2_msls_large", "rev2_compare", "rev_report", "bundle"]
+           + ["rev2_msls_loadpt", "rev2_compare", "rev_report", "bundle"])
+STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND + REVIEW + REVIEW2)) + ["bundle"]
 ENH1 = ["--set", "seed_fraction=0.2", "--set", "polish=1", "--tag", "enhanced"]
 ENH2 = ["--set", "eliminate=1", "--tag", "enhanced"]
-GATING = {"check", "validate", "ssp_check", "ext_check"}
+GATING = {"check", "validate", "ssp_check", "ext_check", "rev_check", "rev2_check"}
+REV_STAGES = {"rev_check": "check", "rev_msls": "msls", "rev_msls_random": "msls_random", "rev_msls_eval": "msls_eval",
+              "rev_seq_joint": "seq_joint", "rev_seq_nurse": "seq_nurse", "rev_seq_compare": "seq_compare",
+              "rev_seq_rosters": "seq_rosters", "rev_report": "report"}
+REV2_STAGES = {"rev2_check": ("check", "large_pt,loadpt"), "rev2_msls_large": ("msls", "large_pt"),
+               "rev2_msls_loadpt": ("msls", "loadpt"), "rev2_compare": ("msls_compare", "large_pt,loadpt")}
 EXT_STAGES = {"ext_check": "check", "ext_ftonly": "ftonly", "ext_seq_po": "seq_po", "ext_seq_select": "seq_select",
               "ext_seq_nurse": "seq_nurse", "ext_load": "load", "ext_weights": "weights", "ext_compare": "compare",
               "ext_rosters": "rosters", "ext_report": "report"}
@@ -86,6 +105,13 @@ def default_workers():
 def stage_commands(stage, a):
     r = os.path.join("Phase1_rerun", "run_phase1.py")
     w = ["--workers", str(a.workers)]
+    if stage in REV2_STAGES:
+        name, cases = REV2_STAGES[stage]
+        cmd = [PY, os.path.join("Phase1_rerun", "review_experiments.py"), name, "--cases", cases] + w + ["--runs", str(a.runs)]
+        return [cmd + (["--smoke"] if a.ext_smoke else [])]
+    if stage in REV_STAGES:
+        cmd = [PY, os.path.join("Phase1_rerun", "review_experiments.py"), REV_STAGES[stage]] + w + ["--runs", str(a.runs)]
+        return [cmd + (["--smoke"] if a.ext_smoke else [])]
     if stage in EXT_STAGES:
         cmd = [PY, os.path.join("Phase1_rerun", "extensions.py"), EXT_STAGES[stage]] + w + ["--runs", str(a.runs)]
         return [cmd + (["--smoke"] if a.ext_smoke else [])]
@@ -174,10 +200,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--workers", type=int, default=default_workers())
     ap.add_argument("--stages", default=None, help="comma-separated subset of: " + ", ".join(STAGES))
-    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend"], default="all",
+    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend", "review", "review2"], default="all",
                     help="run the stages of one phase (plus bundle); ignored when --stages is given")
     ap.add_argument("--ext-smoke", action="store_true",
-                    help="extension stages with tiny settings (results in results/extensions_smoke), for testing")
+                    help="extension and review stages with tiny settings (results in results/extensions_smoke "
+                         "or results/review_smoke), for testing")
     ap.add_argument("--time-limit", type=float, default=3600.0,
                     help="seconds per exact Phase-2 model and staff category")
     ap.add_argument("--runs", type=int, default=10, help="runs per day and instance (main, benchmark)")
@@ -186,7 +213,7 @@ def main():
     a = ap.parse_args()
     if a.stages is None:
         seq = {"1": PHASE1, "2": PHASE2, "all": PHASE1 + PHASE2, "improve": IMPROVE, "enumerate": ENUMERATE,
-               "extend": EXTEND}[a.phase]
+               "extend": EXTEND, "review": REVIEW, "review2": REVIEW2}[a.phase]
         a.stages = ",".join(seq + ([] if seq[-1] == "bundle" else ["bundle"]))
     stages = [s.strip() for s in a.stages.split(",") if s.strip()]
     unknown = [s for s in stages if s not in STAGES]
