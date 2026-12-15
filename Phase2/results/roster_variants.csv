@@ -1,0 +1,17 @@
+instance,variant,category,status,staff,lower_bound,dual_bound,pool,runtime_s,violations,staff_above_48h,max_hours,mean_hours,six_day_weeks,break_rule_if_repeated
+medium,cyclic,nurse,Optimal,16,16,16.0,21,4.84,0,0,43.0,39.4,0,0
+medium,cyclic,physician,Optimal,13,13,13.0,16,2.397,0,0,44.0,39.7,0,0
+medium,cyclic_h48,nurse,Optimal,16,16,16.0,21,1.879,0,0,47.0,39.4,0,0
+medium,cyclic_h48,physician,Optimal,13,13,13.0,16,1.914,0,0,47.0,39.7,0,0
+medium,noncyclic,nurse,Optimal,14,14,14.0,18,3.525,0,4,51.0,45.0,9,10
+medium,noncyclic,physician,Optimal,11,11,11.0,15,1.821,0,4,55.0,46.9,10,10
+medium,noncyclic_h48,nurse,Optimal,14,14,14.0,18,2.851,0,0,48.0,45.0,10,10
+medium,noncyclic_h48,physician,Optimal,11,11,11.0,15,3.323,0,0,48.0,46.9,9,9
+large,cyclic,nurse,Optimal,30,30,30.0,40,36.462,0,0,45.0,39.6,0,0
+large,cyclic,physician,Optimal,23,23,23.0,31,14.964,0,0,45.0,39.8,0,0
+large,cyclic_h48,nurse,Optimal,30,30,30.0,40,9.971,0,0,45.0,39.6,0,0
+large,cyclic_h48,physician,Optimal,23,23,23.0,31,19.768,0,0,48.0,39.8,0,0
+large,noncyclic,nurse,Optimal,26,25,26.0,35,10.5,0,6,54.0,45.7,20,20
+large,noncyclic,physician,Optimal,20,20,20.0,27,5.939,0,6,55.0,45.8,16,16
+large,noncyclic_h48,nurse,Optimal,26,25,26.0,35,25.568,0,0,48.0,45.7,20,20
+large,noncyclic_h48,physician,Optimal,20,20,20.0,27,6.812,0,0,48.0,45.8,15,15

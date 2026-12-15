@@ -5,6 +5,7 @@
    (5,000 random rows), so the MILP and HGASA solve the same problem.
 3. Constructed rosters are feasible and cover the demand (medium and large).
 4. On medium: lower bound <= exact optimum <= HGASA, and both rosters pass the checker.
+5. The optional rules (repeating week, weekly hours limit) in the checker and the exact model.
 """
 import os
 import sys
@@ -77,6 +78,37 @@ def test_milp_matches_checker(n=5000, seed=1):
     print(f"ok  exact model and checker agree on {agree} random rows ({feasible} feasible)")
 
 
+def test_optional_rules(n=5000, seed=2):
+    """Repeating week (cyclic) and weekly hours limit: checker on hand-made rows, and the exact model accepts
+    exactly the rows the checker accepts."""
+    zero = np.zeros((7, len(SHIFTS)), dtype=int)
+    plain = Category("toy", "nurse", SHIFTS, zero)
+    cyc = Category("toy", "nurse", SHIFTS, zero, cyclic=True, max_hours=48)
+    r = blank(); r[6, NIGHT] = 1; r[0, DAY] = 1                                     # Sunday night -> Monday 07:00
+    assert not plain.row_violations(r) and "overlap_or_rest" in cyc.row_violations(r)
+    r = blank(); r[[0, 1, 2, 4, 5, 6], DAY] = 1                                     # Thu-Wed: 6 days in a row
+    assert not plain.row_violations(r) and "W1" in cyc.row_violations(r)
+    r = blank(); r[[5, 6, 0, 1], NIGHT] = 1                                         # 4 nights across the week end
+    assert not plain.row_violations(r) and "E1" in cyc.row_violations(r)
+    r = blank(); r[[0, 1, 3, 4, 5], EVE] = 1; r[[0, 1, 3, 4, 5], PT9] = 1           # 5 x (7 + 3) = 50 h
+    assert not plain.row_violations(r) and cyc.row_violations(r) == ["hours"]
+    r[5, PT9] = 0; r[4, PT9] = 0                                                    # 44 h
+    assert not cyc.row_violations(r)
+    assert cyc.max_days() == 5 and plain.max_days() == 6
+    c, A, lo, hi, nx = build_model(cyc, 1, symmetry=False)
+    rng = np.random.default_rng(seed)
+    feasible = 0
+    for _ in range(n):
+        row = (rng.random((7, len(SHIFTS))) < rng.choice([0.05, 0.1, 0.2, 0.3])).astype(np.int8)
+        v = np.concatenate([row.reshape(-1).astype(float), row.any(axis=1).astype(float), [float(row.any())]])
+        ax = A @ v
+        milp_ok = bool(np.all(ax >= lo - 1e-9) and np.all(ax <= hi + 1e-9))
+        assert milp_ok == cyc.row_ok(row), (milp_ok, cyc.row_violations(row), row)
+        feasible += milp_ok
+    print(f"ok  repeating week and 48-h limit: checker on hand-made rows; exact model agrees on {n} random rows "
+          f"({feasible} feasible)")
+
+
 def test_construction():
     for inst in ("medium", "large"):
         cats = load_instance(inst)
@@ -123,6 +155,7 @@ if __name__ == "__main__":
     test_elimination()
     test_rules()
     test_milp_matches_checker()
+    test_optional_rules()
     test_construction()
     test_exact_vs_hgasa()
     print("all tests passed")

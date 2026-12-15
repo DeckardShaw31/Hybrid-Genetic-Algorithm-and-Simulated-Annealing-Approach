@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "beta": 1.2
+ },
+ "job_seed": 4344589016144980895,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 372.6912459347679,
+ "best_elements_crn": [
+  124.0,
+  6.0,
+  163.0,
+  3.0,
+  38.67020719486284,
+  0.007012913301684471
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   10,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 385.9759437650901,
+ "sa_iterations": 90,
+ "unique_evaluations": 385,
+ "cache_hits": 364,
+ "seeded": 10,
+ "sa_best_objective_crn": 385.9759437650901,
+ "polish_passes": 7,
+ "polish_moves": 6,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 1.2,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3715.3745585000142,
+ "simulation_s": 3715.193886300607,
+ "reevaluation": {
+  "objective": 374.0162438464822,
+  "objective_hw": 1.8116207413464618,
+  "waiting": 39.97989005939579,
+  "waiting_hw": 1.8023475594683926,
+  "waiting_sd": 29.044503905420477,
+  "delay": 0.012117929028793896,
+  "delay_hw": 0.008265449735472497,
+  "staffing_cost": 334.0,
+  "hours": [
+   124.0,
+   6.0,
+   163.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 4344589016145980898
+ },
+ "tag": "w_beta1.2",
+ "run": 4,
+ "day_name": "Tuesday",
+ "finished_at": "2026-11-24 21:43:47"
+}

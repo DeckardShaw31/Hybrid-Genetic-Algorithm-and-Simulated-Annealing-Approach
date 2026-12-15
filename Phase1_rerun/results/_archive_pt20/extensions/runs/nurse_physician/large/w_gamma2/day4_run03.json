@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "gamma": 2.0
+ },
+ "job_seed": 3637027070215389502,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 329.78944789804416,
+ "best_elements_crn": [
+  141.0,
+  3.0,
+  171.0,
+  6.0,
+  20.14075736339543,
+  0.002644390417769948
+ ],
+ "ga_best_chromosome": [
+  [
+   9,
+   10,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 332.10867214230615,
+ "sa_iterations": 90,
+ "unique_evaluations": 336,
+ "cache_hits": 330,
+ "seeded": 10,
+ "sa_best_objective_crn": 332.10867214230615,
+ "polish_passes": 4,
+ "polish_moves": 3,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 2.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2852.303918700025,
+ "simulation_s": 2852.1485115006217,
+ "reevaluation": {
+  "objective": 331.5305379317995,
+  "objective_hw": 1.890439673635637,
+  "waiting": 21.009884778344983,
+  "waiting_hw": 0.94383132982156,
+  "waiting_sd": 15.20967063264206,
+  "delay": 0.0035894583698387254,
+  "delay_hw": 0.002640873315834278,
+  "staffing_cost": 289.5,
+  "hours": [
+   141.0,
+   3.0,
+   171.0,
+   6.0
+  ],
+  "n_reps": 1000,
+  "seed": 3637027070216389505
+ },
+ "tag": "w_gamma2",
+ "run": 3,
+ "day_name": "Friday",
+ "finished_at": "2026-11-25 00:52:23"
+}

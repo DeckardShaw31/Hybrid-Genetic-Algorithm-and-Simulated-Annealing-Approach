@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 2,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "gamma": 2.0
+ },
+ "job_seed": 2159572986295064608,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 332.1125733278009,
+ "best_elements_crn": [
+  141.0,
+  3.0,
+  163.0,
+  12.0,
+  20.90418290782118,
+  0.0014025040528330627
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   9,
+   5,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 336.6255847588228,
+ "sa_iterations": 90,
+ "unique_evaluations": 415,
+ "cache_hits": 294,
+ "seeded": 10,
+ "sa_best_objective_crn": 336.6255847588228,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 2.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3338.946229699999,
+ "simulation_s": 3338.788065399858,
+ "reevaluation": {
+  "objective": 330.3376256506386,
+  "objective_hw": 1.7338026576429797,
+  "waiting": 20.018248542051577,
+  "waiting_hw": 0.8668103972945643,
+  "waiting_sd": 13.96849227953947,
+  "delay": 0.0003761888451416162,
+  "delay_hw": 0.0003149063586137219,
+  "staffing_cost": 290.3,
+  "hours": [
+   141.0,
+   3.0,
+   163.0,
+   12.0
+  ],
+  "n_reps": 1000,
+  "seed": 2159572986296064611
+ },
+ "tag": "w_gamma2",
+ "run": 10,
+ "day_name": "Wednesday",
+ "finished_at": "2026-11-25 00:53:31"
+}

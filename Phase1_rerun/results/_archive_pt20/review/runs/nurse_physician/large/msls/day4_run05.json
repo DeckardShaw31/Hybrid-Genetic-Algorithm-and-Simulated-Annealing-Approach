@@ -1,0 +1,122 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 1503358418723424452,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 286,
+ "best_chromosome": [
+  [
+   10,
+   10,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 324.6772314510862,
+ "best_elements_crn": [
+  148.0,
+  3.0,
+  195.0,
+  3.0,
+  12.574534288225086,
+  0.0008990542870157299
+ ],
+ "unique_evaluations": 286,
+ "cache_hits": 13,
+ "local_searches": 1,
+ "seeded_starts": 1,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 387.1548,
+   "local_objective": 324.6772,
+   "passes": 10,
+   "moves": 10,
+   "new_plans": 286,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 1599.0943211000413,
+ "simulation_s": 1599.0304044000804,
+ "reevaluation": {
+  "objective": 324.06283479540963,
+  "objective_hw": 0.5756239504457674,
+  "waiting": 11.962182904287939,
+  "waiting_hw": 0.5754480166153687,
+  "waiting_sd": 9.27324037927583,
+  "delay": 0.0002172970405614514,
+  "delay_hw": 0.0002827719665980243,
+  "staffing_cost": 312.1,
+  "hours": [
+   148.0,
+   3.0,
+   195.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 1503358418724424455
+ },
+ "tag": "msls",
+ "run": 5,
+ "day_name": "Friday",
+ "budget_source": "Phase1_rerun/results/nurse_physician/large/enhanced/day4_run05.json",
+ "finished_at": "2026-12-02 10:05:28"
+}

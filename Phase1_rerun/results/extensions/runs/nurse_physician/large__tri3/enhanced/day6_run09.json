@@ -21,7 +21,7 @@
   [
    7,
    8,
-   3,
+   4,
    0,
    0,
    0,
@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    6,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 280.79778188310326,
+ "best_objective_crn": 286.4013852128243,
  "best_elements_crn": [
   124.0,
-  3.0,
-  139.0,
-  6.0,
-  33.87332999080477,
-  0.008150630766162476
+  0.0,
+  148.0,
+  0.0,
+  43.94596731006142,
+  0.018472634254297418
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 291.0145758176596,
  "sa_iterations": 90,
- "unique_evaluations": 383,
- "cache_hits": 373,
+ "unique_evaluations": 287,
+ "cache_hits": 341,
  "seeded": 10,
- "sa_best_objective_crn": 288.8174070390252,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 291.0145758176596,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2880.413640099985,
- "simulation_s": 2880.25988920097,
+ "runtime_s": 2532.671172000002,
+ "simulation_s": 2532.5310372987296,
  "reevaluation": {
-  "objective": 280.43967716354655,
-  "objective_hw": 1.5539287265344788,
-  "waiting": 33.514923911818876,
-  "waiting_hw": 1.551324840282806,
-  "waiting_sd": 24.999318330954758,
-  "delay": 0.008251083909235358,
-  "delay_hw": 0.0039104935569636776,
-  "staffing_cost": 246.9,
+  "objective": 284.9609874453485,
+  "objective_hw": 1.8950117049430324,
+  "waiting": 42.51657216616408,
+  "waiting_hw": 1.8879584105964053,
+  "waiting_sd": 30.424107238235674,
+  "delay": 0.014805093061472981,
+  "delay_hw": 0.0076155593571875825,
+  "staffing_cost": 242.4,
   "hours": [
    124.0,
-   3.0,
-   139.0,
-   6.0
+   0.0,
+   148.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 1023343765061354415
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 9,
  "day_name": "Sunday",
- "finished_at": "2026-11-25 06:12:32"
+ "finished_at": "2026-12-12 09:39:27"
 }

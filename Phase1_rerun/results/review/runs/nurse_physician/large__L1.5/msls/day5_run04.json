@@ -19,11 +19,11 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 259,
+ "budget": 284,
  "best_chromosome": [
   [
    12,
-   14,
+   13,
    7,
    0,
    0,
@@ -50,17 +50,17 @@
    0
   ]
  ],
- "best_objective_crn": 431.8787751905284,
+ "best_objective_crn": 429.7909246142676,
  "best_elements_crn": [
   187.0,
   0.0,
-  257.0,
+  250.0,
   0.0,
-  39.27560667822238,
-  0.0010561707686654173
+  42.77680662843674,
+  0.004705995276957697
  ],
- "unique_evaluations": 259,
- "cache_hits": 22,
+ "unique_evaluations": 284,
+ "cache_hits": 26,
  "local_searches": 1,
  "seeded_starts": 1,
  "seeds_available": 100,
@@ -69,10 +69,10 @@
    "start": 1,
    "seeded": true,
    "start_objective": 508.7222,
-   "local_objective": 431.8788,
-   "passes": 15,
-   "moves": 15,
-   "new_plans": 259,
+   "local_objective": 429.7909,
+   "passes": 16,
+   "moves": 16,
+   "new_plans": 284,
    "budget_exhausted": true
   }
  ],
@@ -89,26 +89,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3388.7697615999496,
- "simulation_s": 3388.6914986001793,
+ "runtime_s": 4529.255942400079,
+ "simulation_s": 4529.154916100553,
  "reevaluation": {
-  "objective": 431.02451797055835,
-  "objective_hw": 1.5226944814555228,
-  "waiting": 38.42389681973538,
-  "waiting_hw": 1.522600280789684,
-  "waiting_sd": 24.536427266466873,
-  "delay": 0.0002070502743252707,
-  "delay_hw": 0.00026499340182774403,
-  "staffing_cost": 392.6,
+  "objective": 428.8645799226976,
+  "objective_hw": 1.6991661600198182,
+  "waiting": 41.862262986410855,
+  "waiting_hw": 1.698641352115966,
+  "waiting_sd": 27.373297190244894,
+  "delay": 0.0007723120955788349,
+  "delay_hw": 0.0012045255422634383,
+  "staffing_cost": 387.0,
   "hours": [
    187.0,
    0.0,
-   257.0,
+   250.0,
    0.0
   ],
   "n_reps": 1000,
@@ -118,5 +118,5 @@
  "run": 4,
  "day_name": "Saturday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day5_run04.json",
- "finished_at": "2026-12-02 12:31:01"
+ "finished_at": "2026-12-12 16:18:52"
 }

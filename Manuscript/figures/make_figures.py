@@ -267,8 +267,9 @@ def fig_graphical_abstract():
     """Graphical abstract for C&IE: 13 cm x 5.2 cm (h:w = 1:2.5), designed to be readable at that size.
 
     Chart data: Monday arrival rates of the large instance (Table A1) times the expected physician minutes
-    per patient (first consultation plus 0.6 x revisit, truncated exponential, Table 5), and the best Monday
-    plan of the large instance (Table 9): 7/7/3 full-time physicians plus two part-time physicians at 20:00.
+    per patient (first consultation plus 0.6 x revisit, truncated exponential, Table A.2 of the online supplement), and the Monday
+    physician plan of the large instance (Table 6), read from Phase1_rerun/results/phase2_demand_large.csv.
+    The texts of the result boxes must match the manuscript.
     """
     import numpy as np
     fig = plt.figure(figsize=(13.0 / 2.54, 5.2 / 2.54))
@@ -282,9 +283,9 @@ def fig_graphical_abstract():
         ax.text(x, y + h / 2 - 1.15, body, ha="center", va="top", fontsize=fs, color=INK, linespacing=1.2)
 
     # left: the two phases
-    titled_box(3.85, 7.15, 7.3, 5.3, "Phase 1: SO-HGASA-SP",
+    titled_box(3.85, 7.15, 7.3, 5.3, "Stage I: SO-HGASA-SP",
                "Simulated ED: every\nconsultation needs a\nphysician and a nurse\n" + arr + "full- and part-time\nstaff per shift")
-    titled_box(3.85, 1.75, 7.3, 2.9, "Phase 2: MILP, HGASA-SE", arr + "weekly roster with\nthe fewest staff")
+    titled_box(3.85, 1.75, 7.3, 2.9, "Stage II: MILP, HGASA-SE", arr + "repeating roster,\nfewest staff")
     arrow(ax, (3.85, 4.48), (3.85, 3.22))
     arrow(ax, (7.52, 7.35), (8.55, 7.35))
 
@@ -293,8 +294,16 @@ def fig_graphical_abstract():
     rate = table["Monday"].to_numpy()
     mu_phy = trunc_exp_mean(9) + 0.6 * trunc_exp_mean(15)
     load = rate * mu_phy / 60
-    ft = np.array([3] * 7 + [7] * 8 + [7] * 7 + [3] * 2)
-    pt = np.array([0] * 20 + [2, 2, 2] + [0])
+    demand = pd.read_csv(HERE.parent.parent / "Phase1_rerun" / "results" / "phase2_demand_large.csv").iloc[0]
+    d, e, n = (int(demand[f"physician_FT_{k}"]) for k in ("day", "evening", "night"))
+    ft = np.array([n] * 7 + [d] * 8 + [e] * 7 + [n] * 2)
+    pt = np.zeros(24, dtype=int)
+    starts = []
+    for col in demand.index:
+        if col.startswith("physician_PT_") and int(demand[col]) > 0:
+            s0 = int(col.rsplit("_", 1)[1])
+            pt[s0:s0 + 3] += int(demand[col])
+            starts.append(f"{s0:02d}:00")
     hrs = np.arange(25)
     step = lambda a: np.append(a, a[-1])
     cx = fig.add_axes([0.385, 0.20, 0.27, 0.62])
@@ -309,13 +318,14 @@ def fig_graphical_abstract():
     cx.set_title("Large instance, Monday", fontsize=fs, pad=3)
     cx.text(3.4, 6.1, "full-time", color=BLUE, fontsize=fs_small, ha="center")
     cx.text(10.0, 0.9, "mean workload", color=INK2, fontsize=fs_small, ha="center")
-    cx.text(15.4, 9.1, "part-time\n20:00", color=ORANGE, fontsize=fs_small, ha="center", va="center",
-            linespacing=1.0)
+    if starts:
+        cx.text(15.4, 9.1, "part-time\n" + ", ".join(starts), color=ORANGE, fontsize=fs_small, ha="center",
+                va="center", linespacing=1.0)
 
     # right: key results
-    results = ["Best of ten runs\noptimal in 57 of 59\nenumerated cases",
-               "Part-time shifts: 2.4%\nbelow full-time optimum,\n46 instead of 48 staff",
-               "Optimal rosters in\nseconds; HGASA-SE\nwithin 2.5% at 8" + r"$\times$" + " size"]
+    results = ["Best of ten runs\nwithin 0.1% of the\noptimum in 51 of 52",
+               "Part-time shifts in\nthe 07-22 window:\n0.32% below FT optimum",
+               "Repeating rosters\nsolved to proven\noptimality"]
     for k, (y, t) in enumerate(zip([8.25, 5.0, 1.75], results)):
         ax.add_patch(FancyBboxPatch((17.15, y - 1.3), 7.6, 2.6, boxstyle="round,pad=0.0,rounding_size=0.12",
                                     fc="white", ec=EDGE, lw=0.8))

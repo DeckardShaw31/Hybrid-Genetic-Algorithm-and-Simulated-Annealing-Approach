@@ -21,8 +21,8 @@
  "best_chromosome": [
   [
    8,
-   8,
-   3,
+   9,
+   4,
    0,
    0,
    0,
@@ -31,7 +31,7 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    6,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 362.09428838289625,
+ "best_objective_crn": 368.98326956166784,
  "best_elements_crn": [
   124.0,
-  3.0,
-  147.0,
-  6.0,
-  46.24781668245985,
-  0.04882390014547247
+  0.0,
+  163.0,
+  0.0,
+  49.284044468773935,
+  0.03307503096463079
  ],
  "ga_best_chromosome": [
   [
@@ -70,7 +70,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -84,17 +84,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 368.874064979466,
+ "ga_best_objective_crn": 370.7790287732668,
  "sa_iterations": 90,
- "unique_evaluations": 373,
- "cache_hits": 325,
+ "unique_evaluations": 259,
+ "cache_hits": 341,
  "seeded": 10,
- "sa_best_objective_crn": 368.874064979466,
- "polish_passes": 5,
- "polish_moves": 4,
+ "sa_best_objective_crn": 370.7790287732668,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 1.2,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3215.3728627999953,
- "simulation_s": 3215.206798600033,
+ "runtime_s": 2341.9043424000265,
+ "simulation_s": 2341.718812100007,
  "reevaluation": {
-  "objective": 361.0609491827162,
-  "objective_hw": 2.0616475193773725,
-  "waiting": 45.18920724838627,
-  "waiting_hw": 2.033411948430085,
-  "waiting_sd": 32.76806460953958,
-  "delay": 0.05724731144331817,
-  "delay_hw": 0.022526226318546436,
-  "staffing_cost": 315.7,
+  "objective": 367.08262683385516,
+  "objective_hw": 2.1451717468587623,
+  "waiting": 47.38596192918979,
+  "waiting_hw": 2.1278040279612846,
+  "waiting_sd": 34.28917584481837,
+  "delay": 0.03222163488845416,
+  "delay_hw": 0.014749187232412551,
+  "staffing_cost": 319.6,
   "hours": [
    124.0,
-   3.0,
-   147.0,
-   6.0
+   0.0,
+   163.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 665705413594386984
@@ -136,5 +136,5 @@
  "tag": "w_beta1.2",
  "run": 8,
  "day_name": "Saturday",
- "finished_at": "2026-11-24 22:01:10"
+ "finished_at": "2026-12-12 05:50:46"
 }

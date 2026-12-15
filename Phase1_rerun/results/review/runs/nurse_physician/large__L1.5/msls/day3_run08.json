@@ -19,7 +19,7 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 301,
+ "budget": 284,
  "best_chromosome": [
   [
    12,
@@ -50,16 +50,16 @@
    0
   ]
  ],
- "best_objective_crn": 437.37647879346014,
+ "best_objective_crn": 440.25012542329347,
  "best_elements_crn": [
   187.0,
   0.0,
   241.0,
   3.0,
-  53.95877504000403,
-  0.005901251152047571
+  56.83984655102497,
+  0.0034262907561768154
  ],
- "unique_evaluations": 301,
+ "unique_evaluations": 284,
  "cache_hits": 24,
  "local_searches": 2,
  "seeded_starts": 2,
@@ -69,20 +69,20 @@
    "start": 1,
    "seeded": true,
    "start_objective": 491.082,
-   "local_objective": 437.3765,
+   "local_objective": 440.2501,
    "passes": 6,
    "moves": 5,
-   "new_plans": 125,
+   "new_plans": 123,
    "budget_exhausted": false
   },
   {
    "start": 2,
    "seeded": true,
    "start_objective": 505.835,
-   "local_objective": 451.2999,
-   "passes": 11,
+   "local_objective": 451.4219,
+   "passes": 10,
    "moves": 10,
-   "new_plans": 176,
+   "new_plans": 161,
    "budget_exhausted": true
   }
  ],
@@ -99,21 +99,21 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3217.467197400052,
- "simulation_s": 3217.3816161002032,
+ "runtime_s": 4067.7549323999556,
+ "simulation_s": 4067.653869400383,
  "reevaluation": {
-  "objective": 438.05542133384137,
-  "objective_hw": 2.219316074831968,
-  "waiting": 54.64739827009568,
-  "waiting_hw": 2.21828311961646,
-  "waiting_sd": 35.747229990442065,
-  "delay": 0.0026743545819009496,
-  "delay_hw": 0.002034775314171592,
+  "objective": 441.38471678200904,
+  "objective_hw": 2.294797530047654,
+  "waiting": 57.96494685741928,
+  "waiting_hw": 2.292003582195551,
+  "waiting_sd": 36.93522186916681,
+  "delay": 0.006589974863269853,
+  "delay_hw": 0.004284888899199614,
   "staffing_cost": 383.4,
   "hours": [
    187.0,
@@ -128,5 +128,5 @@
  "run": 8,
  "day_name": "Thursday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day3_run08.json",
- "finished_at": "2026-12-02 12:02:02"
+ "finished_at": "2026-12-12 16:11:07"
 }

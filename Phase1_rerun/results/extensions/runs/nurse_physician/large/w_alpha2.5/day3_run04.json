@@ -20,7 +20,7 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
+   9,
    9,
    5,
    0,
@@ -34,7 +34,7 @@
    0
   ],
   [
-   6,
+   7,
    7,
    4,
    0,
@@ -48,19 +48,19 @@
    0
   ]
  ],
- "best_objective_crn": 314.44942249101837,
+ "best_objective_crn": 314.5695728602865,
  "best_elements_crn": [
-  133.0,
+  141.0,
   0.0,
-  172.0,
+  180.0,
   0.0,
-  43.84246426761365,
-  0.0023194078015650065
+  29.562676259142304,
+  0.0022988670480666544
  ],
  "ga_best_chromosome": [
   [
    9,
-   10,
+   9,
    5,
    0,
    0,
@@ -73,9 +73,9 @@
    0
   ],
   [
-   6,
    7,
-   3,
+   7,
+   5,
    0,
    0,
    0,
@@ -87,14 +87,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 318.61121029231504,
+ "ga_best_objective_crn": 320.8322556401651,
  "sa_iterations": 90,
- "unique_evaluations": 306,
- "cache_hits": 354,
+ "unique_evaluations": 279,
+ "cache_hits": 319,
  "seeded": 10,
- "sa_best_objective_crn": 318.61121029231504,
- "polish_passes": 4,
- "polish_moves": 3,
+ "sa_best_objective_crn": 320.8322556401651,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 2.5,
   "beta": 0.8,
@@ -108,26 +108,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2955.993319900008,
- "simulation_s": 2955.742437699926,
+ "runtime_s": 2735.2673662999878,
+ "simulation_s": 2735.1035324998084,
  "reevaluation": {
-  "objective": 312.3493118717271,
-  "objective_hw": 1.8324721487654498,
-  "waiting": 41.73876117949944,
-  "waiting_hw": 1.8302181935310253,
-  "waiting_sd": 29.49363411653106,
-  "delay": 0.003516897409202886,
-  "delay_hw": 0.003271866104791375,
-  "staffing_cost": 270.6,
+  "objective": 312.68703817161344,
+  "objective_hw": 1.2744509797701942,
+  "waiting": 27.67719032152379,
+  "waiting_hw": 1.2716743066240306,
+  "waiting_sd": 20.492800720444095,
+  "delay": 0.0032826166965410426,
+  "delay_hw": 0.003271223372492666,
+  "staffing_cost": 285.0,
   "hours": [
-   133.0,
+   141.0,
    0.0,
-   172.0,
+   180.0,
    0.0
   ],
   "n_reps": 1000,
@@ -136,5 +136,5 @@
  "tag": "w_alpha2.5",
  "run": 4,
  "day_name": "Thursday",
- "finished_at": "2026-11-24 17:02:51"
+ "finished_at": "2026-12-12 02:39:26"
 }

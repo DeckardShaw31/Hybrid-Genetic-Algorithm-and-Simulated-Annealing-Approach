@@ -38,30 +38,30 @@
    7,
    3,
    0,
-   0,
    1,
    0,
    0,
    0,
    0,
    0,
+   0,
    1
   ]
  ],
- "best_objective_crn": 305.5027899944055,
+ "best_objective_crn": 311.8601648636366,
  "best_elements_crn": [
   124.0,
   6.0,
   163.0,
   6.0,
-  34.804865628190996,
-  0.01632072770240453
+  41.0303213181279,
+  0.03830725758478344
  ],
  "ga_best_chromosome": [
   [
-   8,
    9,
-   4,
+   10,
+   6,
    0,
    0,
    0,
@@ -70,12 +70,12 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    7,
-   9,
-   3,
+   8,
+   5,
    0,
    0,
    0,
@@ -84,17 +84,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 317.31278612151954,
+ "ga_best_objective_crn": 328.2008661022422,
  "sa_iterations": 90,
- "unique_evaluations": 399,
- "cache_hits": 327,
+ "unique_evaluations": 315,
+ "cache_hits": 355,
  "seeded": 10,
- "sa_best_objective_crn": 317.31278612151954,
- "polish_passes": 6,
- "polish_moves": 5,
+ "sa_best_objective_crn": 314.2782831456667,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,21 +108,21 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3209.843837899971,
- "simulation_s": 3209.685395899054,
+ "runtime_s": 2082.6435535000055,
+ "simulation_s": 2082.460413200024,
  "reevaluation": {
-  "objective": 306.63775623807834,
-  "objective_hw": 1.5761961810857081,
-  "waiting": 35.96507335978854,
-  "waiting_hw": 1.561183026586957,
-  "waiting_sd": 25.15818121459066,
-  "delay": 0.012113813048296798,
-  "delay_hw": 0.007910194077347544,
+  "objective": 313.005827089921,
+  "objective_hw": 1.7389468792591924,
+  "waiting": 42.28100502097869,
+  "waiting_hw": 1.7222082022411846,
+  "waiting_sd": 27.753072704076565,
+  "delay": 0.02080367815703492,
+  "delay_hw": 0.0073079754142116446,
   "staffing_cost": 270.6,
   "hours": [
    124.0,
@@ -136,5 +136,5 @@
  "tag": "w_delta6",
  "run": 1,
  "day_name": "Tuesday",
- "finished_at": "2026-11-25 03:59:31"
+ "finished_at": "2026-12-12 08:13:23"
 }

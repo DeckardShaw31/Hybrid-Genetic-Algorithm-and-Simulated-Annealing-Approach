@@ -1,0 +1,31 @@
+group,label,days,physician_rows_differing_from_physician_only_plan,differing_days,physician_paid_hours
+seq_medium_beta2,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,511
+seq_medium_beta2,seq_equal,7,0,,536
+seq_medium_beta2,seq_plus1,7,0,,536
+seq_medium_beta2,seq_load,7,0,,536
+seq_medium_beta2,seq_opt,7,0,,536
+seq_medium_beta1.2,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,508
+seq_medium_beta1.2,seq_equal,7,0,,536
+seq_medium_beta1.2,seq_plus1,7,0,,536
+seq_medium_beta1.2,seq_load,7,0,,536
+seq_medium_beta1.2,seq_opt,7,0,,536
+seq_medium_triage7,joint,7,3,Thu Sat Sun,531
+seq_medium_triage7,seq_equal,7,0,,536
+seq_medium_triage7,seq_plus1,7,0,,536
+seq_medium_triage7,seq_load,7,0,,536
+seq_medium_triage7,seq_opt,7,0,,536
+seq_large_beta2,joint,7,5,Mon Tue Wed Sat Sun,909
+seq_large_beta2,seq_equal,7,0,,918
+seq_large_beta2,seq_plus1,7,0,,918
+seq_large_beta2,seq_load,7,0,,918
+seq_large_beta2,seq_opt,7,0,,918
+seq_large_beta1.2,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,901
+seq_large_beta1.2,seq_equal,7,0,,918
+seq_large_beta1.2,seq_plus1,7,0,,918
+seq_large_beta1.2,seq_load,7,0,,918
+seq_large_beta1.2,seq_opt,7,0,,918
+seq_large_triage7,joint,7,5,Tue Wed Thu Sat Sun,920
+seq_large_triage7,seq_equal,7,0,,918
+seq_large_triage7,seq_plus1,7,0,,918
+seq_large_triage7,seq_load,7,0,,918
+seq_large_triage7,seq_opt,7,0,,918

@@ -1,0 +1,153 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "fixed_physicians": [
+   5,
+   5,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "job_seed": 4344589016144980895,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   5,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 458.7589139643632,
+ "best_elements_crn": [
+  102.0,
+  0.0,
+  180.0,
+  0.0,
+  211.05185178624978,
+  0.5690207260378012
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   10,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   5,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 464.1192518476457,
+ "sa_iterations": 90,
+ "unique_evaluations": 204,
+ "cache_hits": 383,
+ "seeded": 10,
+ "sa_best_objective_crn": 463.1380351576935,
+ "polish_passes": 3,
+ "polish_moves": 2,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 1711.4849580000155,
+ "simulation_s": 1711.3614032996702,
+ "reevaluation": {
+  "objective": 461.33068589186337,
+  "objective_hw": 9.954710799588037,
+  "waiting": 213.43243154424064,
+  "waiting_hw": 9.759325400245864,
+  "waiting_sd": 157.26975810665286,
+  "delay": 0.632751449207582,
+  "delay_hw": 0.12534628787753693,
+  "staffing_cost": 246.0,
+  "hours": [
+   102.0,
+   0.0,
+   180.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 4344589016145980898
+ },
+ "tag": "hospital_nurse",
+ "run": 4,
+ "day_name": "Tuesday",
+ "finished_at": "2026-12-11 20:01:34"
+}

@@ -21,7 +21,7 @@
  "best_chromosome": [
   [
    9,
-   9,
+   10,
    5,
    0,
    0,
@@ -31,11 +31,11 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    7,
-   7,
+   8,
    4,
    0,
    0,
@@ -45,23 +45,23 @@
    0,
    0,
    0,
-   2
+   0
   ]
  ],
- "best_objective_crn": 337.17669515540064,
+ "best_objective_crn": 342.9044341587807,
  "best_elements_crn": [
-  141.0,
-  6.0,
-  180.0,
-  6.0,
-  17.9878602119666,
-  0.00032491048914172184
+  148.0,
+  0.0,
+  187.0,
+  0.0,
+  22.649875032616215,
+  0.001561364516083657
  ],
  "ga_best_chromosome": [
   [
    9,
-   8,
-   5,
+   10,
+   6,
    0,
    0,
    0,
@@ -73,28 +73,28 @@
    1
   ],
   [
-   7,
-   7,
+   6,
+   8,
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 349.10702512351014,
+ "ga_best_objective_crn": 349.3725640712037,
  "sa_iterations": 90,
- "unique_evaluations": 415,
- "cache_hits": 346,
+ "unique_evaluations": 325,
+ "cache_hits": 307,
  "seeded": 10,
- "sa_best_objective_crn": 342.9044341587807,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 346.68389360942433,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3772.420969299972,
- "simulation_s": 3772.151359100186,
+ "runtime_s": 3023.3402955000056,
+ "simulation_s": 3023.197637299774,
  "reevaluation": {
-  "objective": 336.09592327534403,
-  "objective_hw": 1.5441598713717768,
-  "waiting": 17.447961637671987,
-  "waiting_hw": 0.7720799356858884,
-  "waiting_sd": 12.441928078477716,
-  "delay": 0.0,
-  "delay_hw": 0.0,
-  "staffing_cost": 301.20000000000005,
+  "objective": 339.9506404383134,
+  "objective_hw": 1.7969307566139987,
+  "waiting": 21.17465954096533,
+  "waiting_hw": 0.898434309855979,
+  "waiting_sd": 14.478105892668339,
+  "delay": 0.0004404521275961013,
+  "delay_hw": 0.00040147919023555024,
+  "staffing_cost": 297.6,
   "hours": [
-   141.0,
-   6.0,
-   180.0,
-   6.0
+   148.0,
+   0.0,
+   187.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 4469587349645884104
@@ -136,5 +136,5 @@
  "tag": "w_gamma2",
  "run": 6,
  "day_name": "Monday",
- "finished_at": "2026-11-25 00:45:10"
+ "finished_at": "2026-12-12 06:55:43"
 }

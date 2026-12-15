@@ -20,23 +20,9 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
-   8,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  [
-   5,
    7,
-   3,
+   9,
+   4,
    0,
    0,
    1,
@@ -46,16 +32,30 @@
    0,
    0,
    0
+  ],
+  [
+   5,
+   6,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  ],
- "best_objective_crn": 278.80041327401,
+ "best_objective_crn": 279.83748117077965,
  "best_elements_crn": [
-  116.0,
+  109.0,
+  6.0,
+  155.0,
   3.0,
-  156.0,
-  3.0,
-  59.68862535218662,
-  0.01870019930555129
+  68.25652608143872,
+  0.036406043353409544
  ],
  "ga_best_chromosome": [
   [
@@ -64,13 +64,13 @@
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    5,
@@ -87,14 +87,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 286.3594768876266,
+ "ga_best_objective_crn": 287.8900303491336,
  "sa_iterations": 90,
- "unique_evaluations": 309,
- "cache_hits": 325,
+ "unique_evaluations": 343,
+ "cache_hits": 331,
  "seeded": 10,
- "sa_best_objective_crn": 284.9560866114352,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 282.7625088111914,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,26 +108,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2340.311435599986,
- "simulation_s": 2340.171098799852,
+ "runtime_s": 2177.613353700028,
+ "simulation_s": 2177.494317699806,
  "reevaluation": {
-  "objective": 278.5924889493517,
-  "objective_hw": 1.264684925913558,
-  "waiting": 59.205645635436774,
-  "waiting_hw": 2.501187854922705,
-  "waiting_sd": 40.306188470063915,
-  "delay": 0.029888710544436668,
-  "delay_hw": 0.012679995574017713,
-  "staffing_cost": 248.9,
+  "objective": 279.3672657005811,
+  "objective_hw": 1.418339665984616,
+  "waiting": 67.30809249817771,
+  "waiting_hw": 2.809492804063896,
+  "waiting_sd": 45.27446678705676,
+  "delay": 0.03773981716407771,
+  "delay_hw": 0.014930847391376382,
+  "staffing_cost": 245.60000000000002,
   "hours": [
-   116.0,
-   3.0,
-   156.0,
+   109.0,
+   6.0,
+   155.0,
    3.0
   ],
   "n_reps": 1000,
@@ -136,5 +136,5 @@
  "tag": "w_gamma0.5",
  "run": 5,
  "day_name": "Sunday",
- "finished_at": "2026-11-24 23:27:07"
+ "finished_at": "2026-12-12 06:36:32"
 }

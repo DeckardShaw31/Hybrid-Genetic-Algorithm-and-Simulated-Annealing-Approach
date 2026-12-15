@@ -19,7 +19,7 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 258,
+ "budget": 278,
  "best_chromosome": [
   [
    7,
@@ -59,7 +59,7 @@
   24.17314409959742,
   0.0028755831074915184
  ],
- "unique_evaluations": 258,
+ "unique_evaluations": 278,
  "cache_hits": 15,
  "local_searches": 2,
  "seeded_starts": 2,
@@ -72,17 +72,17 @@
    "local_objective": 245.9818,
    "passes": 9,
    "moves": 8,
-   "new_plans": 253,
+   "new_plans": 254,
    "budget_exhausted": false
   },
   {
    "start": 2,
    "seeded": true,
-   "start_objective": 277.7476,
-   "local_objective": 272.6263,
+   "start_objective": 278.3383,
+   "local_objective": 272.4414,
    "passes": 1,
    "moves": 1,
-   "new_plans": 5,
+   "new_plans": 24,
    "budget_exhausted": true
   }
  ],
@@ -99,13 +99,13 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1293.7599466999527,
- "simulation_s": 1293.7039571993519,
+ "runtime_s": 2287.927354299929,
+ "simulation_s": 2287.8344089996535,
  "reevaluation": {
   "objective": 246.1277794377637,
   "objective_hw": 1.1418601692944752,
@@ -128,5 +128,5 @@
  "run": 8,
  "day_name": "Friday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L0.75/enhanced/day4_run08.json",
- "finished_at": "2026-12-02 13:10:08"
+ "finished_at": "2026-12-12 18:11:38"
 }

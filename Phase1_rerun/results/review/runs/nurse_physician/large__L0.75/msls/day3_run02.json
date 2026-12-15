@@ -19,7 +19,7 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 306,
+ "budget": 292,
  "best_chromosome": [
   [
    7,
@@ -59,8 +59,8 @@
   24.99251234851819,
   0.004959158994687338
  ],
- "unique_evaluations": 306,
- "cache_hits": 21,
+ "unique_evaluations": 292,
+ "cache_hits": 19,
  "local_searches": 2,
  "seeded_starts": 2,
  "seeds_available": 100,
@@ -72,7 +72,7 @@
    "local_objective": 246.8074,
    "passes": 9,
    "moves": 8,
-   "new_plans": 253,
+   "new_plans": 254,
    "budget_exhausted": false
   },
   {
@@ -82,7 +82,7 @@
    "local_objective": 251.9703,
    "passes": 2,
    "moves": 2,
-   "new_plans": 53,
+   "new_plans": 38,
    "budget_exhausted": true
   }
  ],
@@ -99,13 +99,13 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2154.868743499974,
- "simulation_s": 2154.780294201337,
+ "runtime_s": 2379.174891300034,
+ "simulation_s": 2379.082486298168,
  "reevaluation": {
   "objective": 246.88121502652268,
   "objective_hw": 1.224777781677299,
@@ -128,5 +128,5 @@
  "run": 2,
  "day_name": "Thursday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L0.75/enhanced/day3_run02.json",
- "finished_at": "2026-12-02 13:09:30"
+ "finished_at": "2026-12-12 18:10:31"
 }

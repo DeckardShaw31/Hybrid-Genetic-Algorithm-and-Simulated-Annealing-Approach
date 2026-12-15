@@ -34,7 +34,8 @@ from ssp_model import CATEGORIES, load_instance, parse_name  # noqa: E402
 RESULTS = os.path.join(HERE, "results")
 # Results made with another model version are re-run (and overwritten) automatically.
 # v2 (2026-11-09): 11-h minimum rest between shifts on consecutive days.
-MODEL_VERSION = "ssp_v2_rest11"
+# v3 (2026-12-11): repeating week (cyclic) by default, as in Wang et al.'s Stage II (ssp_model.CYCLIC_DEFAULT).
+MODEL_VERSION = "ssp_v3_cyclic"
 
 
 _DEMAND_HASH = {}

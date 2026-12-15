@@ -1,0 +1,5 @@
+instance,version,best_week,mean_week,mean_sd,mean_runtime_s,mean_distinct_plans
+medium,SO-HGASA,1244.4,1271.2,3.38,1000.0,242.0
+medium,SO-HGASA-SP,1236.7,1241.7,0.65,1020.0,250.0
+large,SO-HGASA,2192.2,2237.0,4.96,2018.0,253.0
+large,SO-HGASA-SP,2175.8,2179.4,0.39,2416.0,302.0

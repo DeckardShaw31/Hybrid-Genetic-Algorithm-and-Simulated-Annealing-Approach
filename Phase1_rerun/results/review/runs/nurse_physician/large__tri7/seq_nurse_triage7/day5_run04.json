@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  "job_seed": 3665598708515419844,
@@ -34,8 +34,8 @@
  "best_chromosome": [
   [
    9,
-   9,
-   4,
+   10,
+   5,
    0,
    0,
    0,
@@ -44,7 +44,7 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    6,
@@ -58,23 +58,23 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 311.5229381208375,
+ "best_objective_crn": 319.49005206570246,
  "best_elements_crn": [
   124.0,
-  6.0,
-  171.0,
-  6.0,
-  34.49943097312469,
-  0.00783571590429102
+  3.0,
+  187.0,
+  0.0,
+  41.35526564088721,
+  0.01159547493841999
  ],
  "ga_best_chromosome": [
   [
    8,
-   9,
-   4,
+   10,
+   5,
    0,
    1,
    0,
@@ -83,7 +83,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -97,17 +97,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 314.82063652304447,
+ "ga_best_objective_crn": 319.96838102645034,
  "sa_iterations": 90,
- "unique_evaluations": 288,
- "cache_hits": 319,
+ "unique_evaluations": 215,
+ "cache_hits": 340,
  "seeded": 10,
- "sa_best_objective_crn": 314.82063652304447,
- "polish_passes": 4,
- "polish_moves": 3,
+ "sa_best_objective_crn": 319.49005206570246,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -121,27 +121,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1789.8207897000248,
- "simulation_s": 1789.7206387015758,
+ "runtime_s": 1796.001038400107,
+ "simulation_s": 1795.8913988990244,
  "reevaluation": {
-  "objective": 312.46341296328944,
-  "objective_hw": 1.6598440309144709,
-  "waiting": 35.43281269343405,
-  "waiting_hw": 1.6537257923871163,
-  "waiting_sd": 26.649491094630626,
-  "delay": 0.010200089951800155,
-  "delay_hw": 0.005455543870738198,
-  "staffing_cost": 277.0,
+  "objective": 320.77840595514687,
+  "objective_hw": 1.9594557698492325,
+  "waiting": 42.63550760269685,
+  "waiting_hw": 1.9513229042267053,
+  "waiting_sd": 31.44521455632313,
+  "delay": 0.014299450816665405,
+  "delay_hw": 0.00736971838820053,
+  "staffing_cost": 278.1,
   "hours": [
    124.0,
-   6.0,
-   171.0,
-   6.0
+   3.0,
+   187.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 3665598708516419847
@@ -149,5 +149,5 @@
  "tag": "seq_nurse_triage7",
  "run": 4,
  "day_name": "Saturday",
- "finished_at": "2026-11-30 18:48:32"
+ "finished_at": "2026-12-12 13:37:49"
 }

@@ -21,8 +21,8 @@
  "best_chromosome": [
   [
    7,
-   8,
-   3,
+   9,
+   4,
    0,
    0,
    1,
@@ -31,7 +31,7 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    6,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 497.0838296556853,
+ "best_objective_crn": 508.2866488597991,
  "best_elements_crn": [
   124.0,
-  6.0,
-  139.0,
-  9.0,
-  58.90565523655144,
-  0.059391473044618295
+  3.0,
+  155.0,
+  3.0,
+  60.66772511423225,
+  0.03964124852227052
  ],
  "ga_best_chromosome": [
   [
@@ -89,12 +89,12 @@
  ],
  "ga_best_objective_crn": 524.3516079044142,
  "sa_iterations": 90,
- "unique_evaluations": 358,
- "cache_hits": 333,
+ "unique_evaluations": 337,
+ "cache_hits": 327,
  "seeded": 10,
- "sa_best_objective_crn": 508.9871725821313,
- "polish_passes": 5,
- "polish_moves": 4,
+ "sa_best_objective_crn": 524.3516079044142,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 2.0,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2755.9150251999963,
- "simulation_s": 2755.7870511010988,
+ "runtime_s": 2833.2300506000174,
+ "simulation_s": 2833.078306700685,
  "reevaluation": {
-  "objective": 499.4603188193127,
-  "objective_hw": 2.803991692315193,
-  "waiting": 61.16711785232042,
-  "waiting_hw": 2.6828469048949706,
-  "waiting_sd": 43.2335911004038,
-  "delay": 0.09773365566409774,
-  "delay_hw": 0.08534173113902749,
-  "staffing_cost": 438.0,
+  "objective": 509.5596342331179,
+  "objective_hw": 2.6421177592402043,
+  "waiting": 61.86466295681229,
+  "waiting_hw": 2.5718118477224343,
+  "waiting_sd": 41.44428130011338,
+  "delay": 0.06499042543520457,
+  "delay_hw": 0.05750723480662298,
+  "staffing_cost": 447.5,
   "hours": [
    124.0,
-   6.0,
-   139.0,
-   9.0
+   3.0,
+   155.0,
+   3.0
   ],
   "n_reps": 1000,
   "seed": 1467763654525775035
@@ -136,5 +136,5 @@
  "tag": "w_beta2",
  "run": 6,
  "day_name": "Tuesday",
- "finished_at": "2026-11-30 15:59:04"
+ "finished_at": "2026-12-12 11:07:10"
 }

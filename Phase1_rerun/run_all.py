@@ -31,9 +31,22 @@ Stages (default order):
                    rev_check, rev_msls, rev_msls_eval, rev_report, bundle | rev_seq_joint, rev_seq_nurse,
                    rev_seq_compare, rev_seq_rosters, rev_report, bundle | rev_msls_random, rev_msls_eval, rev_report,
                    bundle. --ext-smoke: tiny settings (results in results/review_smoke).
+  --phase review3: experiment A3 (seed share phi of SO-HGASA-SP on the physician-only and joint-with-PT enumerated
+                   cases): rev3_check, rev3_phi, rev_msls_eval, rev_report, bundle.
   --phase review2: experiment A2 (multi-start local search against SO-HGASA-SP on the large instance with part-time
                    shifts, compared on common replications): rev2_check, rev2_msls_large, rev2_compare, rev_report,
                    bundle | rev2_msls_loadpt (the four load factors), rev2_compare, rev_report, bundle.
+  --phase revision: the revision of 2026-12 (fix.md, RUN_REVISION_ON_WS3.md), a bundle after each block:
+                   block 1: revision_check, rev_archive (results with the old 20:00 part-time start and the non-repeating
+                   rosters move to _archive folders), rev_timing (SO-HGASA and SO-HGASA-SP, medium and large, one
+                   interleaved job pool), rev_summarize (weekly plans chosen on common replications), Phase 2 with
+                   repeating weeks (ssp_check, ssp, ssp_enh, ssp_scaling, ssp_scaling_enh, ssp_sensitivity,
+                   rev_roster_variants, ssp_summarize) | block 2: sequential planning, the hospital's staffing and
+                   the load variants (ext_seq_po, ext_seq_select, ext_seq_nurse, ext_hospital, ext_load) | block 3:
+                   cost weights and the joint/sequential settings (ext_weights, rev_seq_joint, rev_seq_nurse) |
+                   block 4: MSLS on the large instance and seeding without polishing (rev2_msls_large,
+                   rev2_msls_loadpt, rev_seedonly, rev_msls_eval) | block 5: rev_select, comparisons, rosters,
+                   service levels, decomposition check, precision, tables and reports.
   bundle       zip results + logs into results_bundle_<host>_<time>.zip in the repository root
 
 Finished optimization runs are skipped, so after an interruption simply start the same command again.
@@ -81,18 +94,35 @@ REVIEW = (["rev_check", "rev_msls", "rev_msls_eval", "rev_report", "bundle"]
           + ["rev_msls_random", "rev_msls_eval", "rev_report", "bundle"])
 REVIEW2 = (["rev2_check", "rev2_msls_large", "rev2_compare", "rev_report", "bundle"]
            + ["rev2_msls_loadpt", "rev2_compare", "rev_report", "bundle"])
-STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND + REVIEW + REVIEW2)) + ["bundle"]
+REVIEW3 = ["rev3_check", "rev3_phi", "rev_msls_eval", "rev_report", "bundle"]
+# Revision of 2026-12 (fix.md): part-time start 17:00 instead of 20:00 on the large instance, final plans chosen on
+# common replications, repeating-week rosters, and the new experiments. Five blocks, a bundle after each.
+REVISION = (["revision_check", "rev_archive", "rev_timing", "rev_summarize", "ssp_check", "ssp", "ssp_enh", "ssp_scaling",
+             "ssp_scaling_enh", "ssp_sensitivity", "rev_roster_variants", "ssp_summarize", "bundle"]
+            + ["ext_seq_po", "ext_seq_select", "ext_seq_nurse", "ext_hospital", "ext_load", "bundle"]
+            + ["ext_weights", "rev_seq_joint", "rev_seq_nurse", "bundle"]
+            + ["rev2_msls_large", "rev2_msls_loadpt", "rev_seedonly", "rev_msls_eval", "bundle"]
+            + ["rev_select", "ext_compare", "rev_seq_compare", "rev2_compare", "ext_rosters", "rev_seq_rosters",
+               "rev_service", "rev_decomposition", "rev_precision", "rev_tables", "ext_report", "rev_report",
+               "bundle"])
+REVISION_STAGES = {"revision_check": "check", "rev_archive": "archive", "rev_select": "select", "rev_timing": "timing",
+                   "rev_service": "service", "rev_decomposition": "decomposition", "rev_precision": "precision",
+                   "rev_tables": "tables"}
+STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND + REVIEW + REVIEW2 + REVIEW3
+                            + REVISION)) + ["bundle"]
 ENH1 = ["--set", "seed_fraction=0.2", "--set", "polish=1", "--tag", "enhanced"]
 ENH2 = ["--set", "eliminate=1", "--tag", "enhanced"]
-GATING = {"check", "validate", "ssp_check", "ext_check", "rev_check", "rev2_check"}
+GATING = {"check", "validate", "ssp_check", "ext_check", "rev_check", "rev2_check", "rev3_check", "rev_archive",
+          "revision_check"}
 REV_STAGES = {"rev_check": "check", "rev_msls": "msls", "rev_msls_random": "msls_random", "rev_msls_eval": "msls_eval",
               "rev_seq_joint": "seq_joint", "rev_seq_nurse": "seq_nurse", "rev_seq_compare": "seq_compare",
-              "rev_seq_rosters": "seq_rosters", "rev_report": "report"}
+              "rev_seq_rosters": "seq_rosters", "rev_report": "report", "rev_seedonly": "seedonly"}
 REV2_STAGES = {"rev2_check": ("check", "large_pt,loadpt"), "rev2_msls_large": ("msls", "large_pt"),
-               "rev2_msls_loadpt": ("msls", "loadpt"), "rev2_compare": ("msls_compare", "large_pt,loadpt")}
+               "rev2_msls_loadpt": ("msls", "loadpt"), "rev2_compare": ("msls_compare", "large_pt,loadpt"),
+               "rev3_check": ("check", "po,joint"), "rev3_phi": ("phi", "po,joint")}
 EXT_STAGES = {"ext_check": "check", "ext_ftonly": "ftonly", "ext_seq_po": "seq_po", "ext_seq_select": "seq_select",
               "ext_seq_nurse": "seq_nurse", "ext_load": "load", "ext_weights": "weights", "ext_compare": "compare",
-              "ext_rosters": "rosters", "ext_report": "report"}
+              "ext_rosters": "rosters", "ext_report": "report", "ext_hospital": "hospital"}
 EXT_ENUM = {"ext_ftonly_enum": "ftonly", "ext_load_enum": "ftonly_load", "ext_joint_enum": "joint"}
 SCALING = "large_x2,large_x4,large_x8"
 
@@ -105,6 +135,17 @@ def default_workers():
 def stage_commands(stage, a):
     r = os.path.join("Phase1_rerun", "run_phase1.py")
     w = ["--workers", str(a.workers)]
+    if stage in REVISION_STAGES:
+        cmd = [PY, os.path.join("Phase1_rerun", "revision.py"), REVISION_STAGES[stage]] + w
+        return [cmd + (["--smoke"] if a.ext_smoke else [])]
+    if stage == "rev_seedonly":
+        cmd = [PY, os.path.join("Phase1_rerun", "review_experiments.py"), "seedonly", "--cases", "po,joint"] + w
+        return [cmd + ["--runs", str(a.runs)] + (["--smoke"] if a.ext_smoke else [])]
+    if stage == "rev_summarize":
+        return [[PY, os.path.join("Phase1_rerun", "summarize.py"), "--to-manuscript", "--plan-tag", "enhanced"] + w,
+                [PY, os.path.join("Manuscript", "figures", "make_figures.py")]]
+    if stage == "rev_roster_variants":
+        return [[PY, os.path.join("Phase2", "roster_variants.py"), "--overwrite"] + w]
     if stage in REV2_STAGES:
         name, cases = REV2_STAGES[stage]
         cmd = [PY, os.path.join("Phase1_rerun", "review_experiments.py"), name, "--cases", cases] + w + ["--runs", str(a.runs)]
@@ -185,7 +226,7 @@ def bundle(stamp):
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for folder in (RESULTS, os.path.join(ROOT, "Phase2", "results"), os.path.join(ROOT, "Manuscript", "figures")):
             for dirpath, _, files in os.walk(folder):
-                if "legacy_model" in dirpath:
+                if "legacy_model" in dirpath or "_archive" in dirpath:
                     continue
                 for f in files:
                     full = os.path.join(dirpath, f)
@@ -200,7 +241,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--workers", type=int, default=default_workers())
     ap.add_argument("--stages", default=None, help="comma-separated subset of: " + ", ".join(STAGES))
-    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend", "review", "review2"], default="all",
+    ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend", "review", "review2", "review3",
+                                       "revision"], default="all",
                     help="run the stages of one phase (plus bundle); ignored when --stages is given")
     ap.add_argument("--ext-smoke", action="store_true",
                     help="extension and review stages with tiny settings (results in results/extensions_smoke "
@@ -211,9 +253,13 @@ def main():
     ap.add_argument("--sens-runs", type=int, default=10, help="runs per sensitivity setting")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    if a.phase == "revision" and a.ext_smoke:
+        sys.exit("the revision phase has no smoke mode (its standard stages would use the real results); "
+                 "use --dry-run, and the tests: python Phase1_rerun/tests/test_revision.py")
     if a.stages is None:
         seq = {"1": PHASE1, "2": PHASE2, "all": PHASE1 + PHASE2, "improve": IMPROVE, "enumerate": ENUMERATE,
-               "extend": EXTEND, "review": REVIEW, "review2": REVIEW2}[a.phase]
+               "extend": EXTEND, "review": REVIEW, "review2": REVIEW2, "review3": REVIEW3,
+               "revision": REVISION}[a.phase]
         a.stages = ",".join(seq + ([] if seq[-1] == "bundle" else ["bundle"]))
     stages = [s.strip() for s in a.stages.split(",") if s.strip()]
     unknown = [s for s in stages if s not in STAGES]

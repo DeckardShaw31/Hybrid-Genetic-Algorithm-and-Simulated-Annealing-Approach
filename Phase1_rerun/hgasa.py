@@ -303,7 +303,7 @@ def offered_load(mode, inst, day):
     else:
         first, revisit = cfg.consult_means
     phys_min = first + cfg.p_exam * revisit
-    nurse_min = phys_min + (cfg.triage_mean if mode == "nurse_physician" else 0.0)
+    nurse_min = (cfg.nurse_share * phys_min + cfg.triage_mean) if mode == "nurse_physician" else phys_min
     rates = inst.day_rates(day)
     return [r * phys_min / 60 for r in rates], [r * nurse_min / 60 for r in rates]
 

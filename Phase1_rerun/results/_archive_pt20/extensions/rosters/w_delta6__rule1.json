@@ -1,0 +1,54 @@
+{
+ "name": "w_delta6__rule1",
+ "demand_hash": "c7ee12d2c6be",
+ "nurse": {
+  "instance": "w_delta6__rule1",
+  "category": "nurse",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 26,
+  "dual_bound": 26.0,
+  "mip_gap": 0.0,
+  "pool": 35,
+  "lower_bound": 25,
+  "time_limit_s": 3600.0,
+  "variables": 1015,
+  "constraints": 2469,
+  "symmetry_breaking": true,
+  "build_s": 2.43,
+  "runtime_s": 9.759,
+  "nodes": 1,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night"
+  ]
+ },
+ "physician": {
+  "instance": "w_delta6__rule1",
+  "category": "physician",
+  "solver": "HiGHS via SciPy 1.16.3",
+  "status": "Optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "objective": 20,
+  "dual_bound": 20.0,
+  "mip_gap": 0.0,
+  "pool": 27,
+  "lower_bound": 19,
+  "time_limit_s": 3600.0,
+  "variables": 783,
+  "constraints": 1909,
+  "symmetry_breaking": true,
+  "build_s": 1.464,
+  "runtime_s": 5.899,
+  "nodes": 126,
+  "violations": [],
+  "shifts": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

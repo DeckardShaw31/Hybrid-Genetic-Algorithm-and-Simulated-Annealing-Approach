@@ -6,7 +6,7 @@
 Outputs (Phase2/results/):
   ssp_runs.csv                one row per HGASA run
   ssp_results.csv             per instance: lower bound, exact roster (status, bound, time) and HGASA best/mean
-                              with the gap to the exact optimum (manuscript Table 20)
+                              with the gap to the exact optimum (manuscript Table 7)
   roster_<instance>_exact.csv readable exact roster, one line per staff member (Figure / Table of a roster)
   roster_<instance>_hgasa.csv best HGASA roster
   sensitivity_scheduling.csv  sensitivity grid in the format of Manuscript/figures/sensitivity_scheduling.csv
@@ -120,11 +120,19 @@ def main():
             row["exact"] = sum(exact[c]["objective"] for c in CATEGORIES) if ok else None
             row["exact_bound"] = sum(exact[c]["dual_bound"] for c in CATEGORIES)
             # best proven bound: the solver's dual bound or Proposition 1, whichever is larger (rounded up)
-            row["best_bound"] = sum(max(int(np.ceil(exact[c]["dual_bound"] - 1e-6)), cats[c].lower_bound())
-                                    for c in CATEGORIES)
+            cat_bound = {c: max(int(np.ceil(exact[c]["dual_bound"] - 1e-6)), cats[c].lower_bound())
+                         for c in CATEGORIES}
+            row["best_bound"] = sum(cat_bound.values())
             if ok:
                 row["exact_gap_pct"] = round(100 * (row["exact"] - row["best_bound"]) / row["exact"], 1)
-            row["exact_optimal"] = all(exact[c]["status"] == "Optimal" for c in CATEGORIES)
+            # optimal: the solver proved it, or the roster attains the best bound (e.g. the 8x nurse model stops at
+            # the time limit with 240 staff = the Proposition 1 bound, which proves optimality as well)
+            row["exact_optimal"] = all(exact[c]["status"] == "Optimal"
+                                       or (exact[c]["objective"] is not None
+                                           and exact[c]["objective"] <= cat_bound[c])
+                                       for c in CATEGORIES)
+            row["exact_optimal_by"] = "+".join(
+                "solver" if exact[c]["status"] == "Optimal" else "bound" for c in CATEGORIES)
             row["exact_s"] = round(sum(exact[c]["runtime_s"] for c in CATEGORIES), 1)
             row["solver"] = exact["nurse"]["solver"]
             row["exact_valid"] = all(not exact[c]["violations"] for c in CATEGORIES)

@@ -1,0 +1,132 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L1.5",
+ "day": 6,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 4301003508651880896,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 270,
+ "best_chromosome": [
+  [
+   12,
+   12,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   9,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 420.7245243615918,
+ "best_elements_crn": [
+  180.0,
+  3.0,
+  234.0,
+  6.0,
+  41.82452436159182,
+  0.0
+ ],
+ "unique_evaluations": 270,
+ "cache_hits": 19,
+ "local_searches": 2,
+ "seeded_starts": 2,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 448.9891,
+   "local_objective": 420.7245,
+   "passes": 9,
+   "moves": 8,
+   "new_plans": 200,
+   "budget_exhausted": false
+  },
+  {
+   "start": 2,
+   "seeded": true,
+   "start_objective": 489.4065,
+   "local_objective": 464.5392,
+   "passes": 4,
+   "moves": 4,
+   "new_plans": 70,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2783.5973479000386,
+ "simulation_s": 2783.516831099638,
+ "reevaluation": {
+  "objective": 420.41050031367024,
+  "objective_hw": 1.9320705255965007,
+  "waiting": 41.50716317327264,
+  "waiting_hw": 1.930544868390748,
+  "waiting_sd": 31.110380278764353,
+  "delay": 0.0011123801325382647,
+  "delay_hw": 0.0017347596762174562,
+  "staffing_cost": 378.9,
+  "hours": [
+   180.0,
+   3.0,
+   234.0,
+   6.0
+  ],
+  "n_reps": 1000,
+  "seed": 4301003508652880899
+ },
+ "tag": "msls",
+ "run": 7,
+ "day_name": "Sunday",
+ "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day6_run07.json",
+ "finished_at": "2026-12-02 12:11:29"
+}

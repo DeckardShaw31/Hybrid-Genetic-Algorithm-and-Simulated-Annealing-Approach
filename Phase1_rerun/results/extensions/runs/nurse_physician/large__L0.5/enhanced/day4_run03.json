@@ -19,25 +19,25 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   4,
+   5,
    5,
    2,
    0,
-   1,
    0,
    0,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0
   ],
   [
-   3,
+   4,
    4,
    2,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -47,14 +47,14 @@
    0
   ]
  ],
- "best_objective_crn": 174.56495793992667,
+ "best_objective_crn": 176.7806784136428,
  "best_elements_crn": [
-  70.0,
-  3.0,
-  85.0,
-  6.0,
-  24.728842779755702,
-  0.04537172005699862
+  78.0,
+  0.0,
+  93.0,
+  0.0,
+  24.078218673361032,
+  0.1008199134272577
  ],
  "ga_best_chromosome": [
   [
@@ -86,14 +86,14 @@
    1
   ]
  ],
- "ga_best_objective_crn": 184.34962525512074,
+ "ga_best_objective_crn": 185.0635843348996,
  "sa_iterations": 90,
- "unique_evaluations": 327,
- "cache_hits": 347,
+ "unique_evaluations": 352,
+ "cache_hits": 342,
  "seeded": 10,
- "sa_best_objective_crn": 182.92743995054025,
- "polish_passes": 5,
- "polish_moves": 4,
+ "sa_best_objective_crn": 185.0635843348996,
+ "polish_passes": 6,
+ "polish_moves": 5,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1292.3911302000051,
- "simulation_s": 1292.2516527997504,
+ "runtime_s": 1213.5198604000034,
+ "simulation_s": 1213.377542800561,
  "reevaluation": {
-  "objective": 175.62051655289048,
-  "objective_hw": 1.241209991723014,
-  "waiting": 25.77947863342069,
-  "waiting_hw": 1.2159692705570535,
-  "waiting_sd": 19.595124171268353,
-  "delay": 0.04701263982326345,
-  "delay_hw": 0.016308202526656743,
-  "staffing_cost": 149.7,
+  "objective": 177.9048308290241,
+  "objective_hw": 1.3647855438726393,
+  "waiting": 25.102953728746233,
+  "waiting_hw": 1.292268421266917,
+  "waiting_sd": 20.824671141346943,
+  "delay": 0.13395903342593993,
+  "delay_hw": 0.038624477534534345,
+  "staffing_cost": 152.4,
   "hours": [
-   70.0,
-   3.0,
-   85.0,
-   6.0
+   78.0,
+   0.0,
+   93.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 3637027070216389505
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 3,
  "day_name": "Friday",
- "finished_at": "2026-11-24 13:17:43"
+ "finished_at": "2026-12-11 23:15:01"
 }

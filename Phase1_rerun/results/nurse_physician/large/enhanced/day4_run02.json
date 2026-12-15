@@ -19,11 +19,11 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
+   9,
    9,
    4,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -47,14 +47,14 @@
    1
   ]
  ],
- "best_objective_crn": 305.1697363593798,
+ "best_objective_crn": 311.49143533447995,
  "best_elements_crn": [
   132.0,
   3.0,
-  163.0,
-  6.0,
-  31.059380746372458,
-  0.0034518710024331687
+  171.0,
+  3.0,
+  34.54565711141226,
+  0.015259407689245223
  ],
  "ga_best_chromosome": [
   [
@@ -88,28 +88,46 @@
  ],
  "ga_best_objective_crn": 317.54512977902175,
  "sa_iterations": 90,
- "unique_evaluations": 359,
- "cache_hits": 341,
+ "unique_evaluations": 232,
+ "cache_hits": 371,
  "seeded": 10,
- "sa_best_objective_crn": 312.75915293291473,
- "polish_passes": 5,
- "polish_moves": 4,
- "runtime_s": 1927.612061199965,
- "simulation_s": 1927.5000273000915,
+ "sa_best_objective_crn": 311.867386153528,
+ "polish_passes": 2,
+ "polish_moves": 1,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 1595.417980499973,
+ "simulation_s": 1595.2430762000731,
  "reevaluation": {
-  "objective": 305.4066523543218,
-  "objective_hw": 1.4375204473548173,
-  "waiting": 31.275435846112376,
-  "waiting_hw": 1.4296391441431737,
-  "waiting_sd": 23.03837541614657,
-  "delay": 0.010405502736463793,
-  "delay_hw": 0.009542452809862337,
-  "staffing_cost": 274.1,
+  "objective": 311.89100011399574,
+  "objective_hw": 1.5774741278836877,
+  "waiting": 34.92346921487254,
+  "waiting_hw": 1.5641705379359554,
+  "waiting_sd": 25.2063244179299,
+  "delay": 0.02251029970774809,
+  "delay_hw": 0.010392698778090625,
+  "staffing_cost": 276.9,
   "hours": [
    132.0,
    3.0,
-   163.0,
-   6.0
+   171.0,
+   3.0
   ],
   "n_reps": 1000,
   "seed": 1409470921425390773
@@ -117,5 +135,5 @@
  "tag": "enhanced",
  "run": 2,
  "day_name": "Friday",
- "finished_at": "2026-11-09 15:37:59"
+ "finished_at": "2026-12-11 15:49:27"
 }

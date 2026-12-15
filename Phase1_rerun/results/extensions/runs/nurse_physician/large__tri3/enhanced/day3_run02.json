@@ -30,12 +30,12 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
    7,
-   3,
+   4,
    0,
    0,
    1,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 290.27800789245174,
+ "best_objective_crn": 295.78942395753603,
  "best_elements_crn": [
-  124.0,
-  6.0,
+  133.0,
+  3.0,
   148.0,
-  6.0,
-  31.667020242389057,
-  0.0036625500208739867
+  3.0,
+  36.281146326528905,
+  0.002759210335709678
  ],
  "ga_best_chromosome": [
   [
@@ -63,13 +63,13 @@
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    6,
@@ -86,14 +86,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 298.85036007995865,
+ "ga_best_objective_crn": 299.5184372378474,
  "sa_iterations": 90,
- "unique_evaluations": 283,
- "cache_hits": 346,
+ "unique_evaluations": 261,
+ "cache_hits": 331,
  "seeded": 10,
- "sa_best_objective_crn": 297.7502644760416,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 299.5184372378474,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2404.090477199992,
- "simulation_s": 2403.9200529003283,
+ "runtime_s": 2421.676553199999,
+ "simulation_s": 2421.511806600145,
  "reevaluation": {
-  "objective": 289.5111996840187,
-  "objective_hw": 1.3906262111513985,
-  "waiting": 30.90624400366174,
-  "waiting_hw": 1.3900727361867105,
-  "waiting_sd": 22.400769930801722,
-  "delay": 0.0016518934523367611,
-  "delay_hw": 0.001030985032133811,
-  "staffing_cost": 258.6,
+  "objective": 295.02339617413,
+  "objective_hw": 1.6205578340101665,
+  "waiting": 35.50687404707878,
+  "waiting_hw": 1.6177337220210732,
+  "waiting_sd": 26.0694854110326,
+  "delay": 0.0055073756837515685,
+  "delay_hw": 0.003067245329693561,
+  "staffing_cost": 259.5,
   "hours": [
-   124.0,
-   6.0,
+   133.0,
+   3.0,
    148.0,
-   6.0
+   3.0
   ],
   "n_reps": 1000,
   "seed": 69636863732707330
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 2,
  "day_name": "Thursday",
- "finished_at": "2026-11-25 05:35:54"
+ "finished_at": "2026-12-12 09:18:47"
 }

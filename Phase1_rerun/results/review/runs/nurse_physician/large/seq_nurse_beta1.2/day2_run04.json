@@ -17,7 +17,7 @@
   "fixed_physicians": [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   "beta": 1.2
  },
@@ -45,36 +45,11 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
    7,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ]
- ],
- "best_objective_crn": 373.93833259017,
- "best_elements_crn": [
-  124.0,
-  6.0,
-  163.0,
-  3.0,
-  39.90079976241705,
-  0.012510942584308914
- ],
- "ga_best_chromosome": [
-  [
-   8,
-   9,
    4,
    0,
    1,
@@ -84,12 +59,37 @@
    0,
    0,
    0,
-   1
+   0
+  ]
+ ],
+ "best_objective_crn": 380.841895224221,
+ "best_elements_crn": [
+  133.0,
+  3.0,
+  163.0,
+  0.0,
+  47.5234579442099,
+  0.07281242667035372
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -98,17 +98,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 374.6575002982967,
+ "ga_best_objective_crn": 380.841895224221,
  "sa_iterations": 90,
- "unique_evaluations": 228,
- "cache_hits": 345,
+ "unique_evaluations": 226,
+ "cache_hits": 328,
  "seeded": 10,
- "sa_best_objective_crn": 374.6575002982967,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 380.841895224221,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 1.2,
@@ -122,27 +122,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1902.912422500085,
- "simulation_s": 1902.7945833007107,
+ "runtime_s": 2264.874499000027,
+ "simulation_s": 2264.7161383009516,
  "reevaluation": {
-  "objective": 372.9181268095481,
-  "objective_hw": 1.660539059330918,
-  "waiting": 38.89018337809357,
-  "waiting_hw": 1.6553250250345894,
-  "waiting_sd": 26.675262438582127,
-  "delay": 0.009314477151494116,
-  "delay_hw": 0.004738948798411785,
-  "staffing_cost": 334.0,
+  "objective": 379.12487065477535,
+  "objective_hw": 1.9347463666407787,
+  "waiting": 45.92973111648527,
+  "waiting_hw": 1.918236228979395,
+  "waiting_sd": 30.912028787912668,
+  "delay": 0.031713179430030436,
+  "delay_hw": 0.019931574851562647,
+  "staffing_cost": 333.1,
   "hours": [
-   124.0,
-   6.0,
+   133.0,
+   3.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 758113828906162574
@@ -150,5 +150,5 @@
  "tag": "seq_nurse_beta1.2",
  "run": 4,
  "day_name": "Wednesday",
- "finished_at": "2026-11-30 18:06:30"
+ "finished_at": "2026-12-12 12:39:12"
 }

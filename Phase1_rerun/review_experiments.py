@@ -6,19 +6,24 @@ A. Does the GA/SA part of SO-HGASA matter? A multi-start local search (MSLS) wit
    same budget). Starting plans are the load-based seeds of SO-HGASA ("msls") or random feasible plans
    ("msls_random"). The final plans are evaluated on the common replications of the complete enumeration of each
    case (5,000 replications, the seed of the enumeration), so their gaps to the optimum are directly comparable
-   with the gaps of SO-HGASA in Tables 12-14 of the manuscript.
+   with the gaps of SO-HGASA in Table 4 of the manuscript and Tables D.5-D.8 of its online supplement.
 B. Joint versus sequential planning when nurses cost more or work more: beta in {1.2, 2.0} and a mean triage time of
    7 minutes, on the medium and the large instance. Joint plans: SO-HGASA with part-time shifts (runs of the weight
    block are reused where they exist). Sequential plans: the physician plan of the physician-only model
    (results/extensions/selection/sequential_physicians.json) with the nurses set by SO-HGASA (physician row fixed)
    or by the three rules of the paper. All plans of a setting are evaluated on the same 2,000 replications per
-   day, as in Table 18, and rostered exactly.
+   day, as in Table 10 of the manuscript, and rostered exactly.
 
 Stages (python Phase1_rerun/review_experiments.py <stage> [--workers N] [--runs R] [--smoke]):
   check        tests of the new code and a check that every input file exists; reproduces one enumeration value
   msls         experiment A with load-based starting plans
   msls_random  experiment A with random starting plans
   msls_eval    evaluates the MSLS final plans on the enumeration replications; tables/baseline_ls*.csv
+  phi          A3: SO-HGASA-SP with seed share phi in PHI_VALUES (default --cases po,joint), same seeds as the
+               paper's runs; msls_eval then evaluates the final plans (tables/phi_sensitivity.csv)
+  seedonly     revision 2026-12: load-based seeding without polishing (phi = 0.2, polish = 0) on the same cases,
+               which completes the 2 x 2 design seeding x polishing with SO-HGASA (neither), phi = 0 (polishing
+               only) and SO-HGASA-SP (both); msls_eval then evaluates the final plans
   msls_compare A2, cases without an exact optimum (--cases large_pt,loadpt): MSLS and SO-HGASA-SP final plans on
                5,000 common replications per day; tables/baseline_ls_nopt*.csv
   seq_joint    experiment B: joint SO-HGASA runs that do not exist yet
@@ -51,6 +56,7 @@ import extensions  # noqa: E402
 import hgasa  # noqa: E402
 import instances  # noqa: E402
 import run_phase1  # noqa: E402
+import selection  # noqa: E402
 
 PAPER = os.path.join(common.HERE, "results")
 EXT = os.path.join(PAPER, "extensions")
@@ -60,6 +66,17 @@ NP, PO = "nurse_physician", "physician_only"
 DAYS = list(range(7))
 BASE_SEED = extensions.BASE_SEED            # run r of every method sees the simulated patients of the paper's run r
 MSLS_TAGS = {"msls": "seeded", "msls_random": "random"}
+# A3: seed share phi of SO-HGASA-SP (polishing on); phi = 0.2 is the manuscript's value (tag enhanced)
+PHI_VALUES = (0.0, 0.1, 0.4, 0.6, 1.0)
+PHI_DEFAULT = "po,joint"                     # cases of A3 when --cases is not given
+
+
+def phi_tag(phi):
+    return f"phi{phi:g}"
+
+
+SEEDONLY_TAG = "seedonly"                    # seeding without polishing (revision 2026-12)
+EVAL_TAGS = list(MSLS_TAGS) + [phi_tag(v) for v in PHI_VALUES] + [SEEDONLY_TAG]   # evaluated by msls_eval
 MAX_SEEDS = 100                              # load-based starting plans generated per MSLS run
 SMOKE_BUDGET = 12
 
@@ -98,6 +115,9 @@ NOPT_SEED, NOPT_REPS = 20261203, 5000   # common replications of the A2 comparis
 # ------------------------------------------------------------------------------------------- experiment B settings
 SEQ_SETTINGS = [("beta", 2.0), ("beta", 1.2), ("triage", 7.0)]
 SEQ_INSTANCES = ("medium", "large")
+# revision 2026-12: the nurse is needed for half of each consultation instead of all of it (Assumption 2a),
+# medium instance only
+SEQ_SETTINGS_EXTRA = {"medium": [("nurse_share", 0.5)]}
 
 
 def seq_tag(param, value):
@@ -344,6 +364,80 @@ def stage_msls_random(ctx):
     return _stage_msls(ctx, "msls_random")
 
 
+def phi_jobs(ctx):
+    """SO-HGASA-SP runs with seed share phi (polishing on), paired with the paper's runs through the seed."""
+    jobs = []
+    for case in ctx.cases:
+        spec = A_CASES[case]
+        if not spec["enum"]:
+            continue
+        for phi in PHI_VALUES:
+            tag = phi_tag(phi)
+            params = ctx.params(seed_fraction=phi)
+            for run in range(1, ctx.runs + 1):
+                if find_run([ctx.runs_root], spec["mode"], spec["instance"], tag, spec["day"], run):
+                    continue
+                jobs.append({"mode": spec["mode"], "instance": spec["instance"], "day": spec["day"], "run": run,
+                             "tag": tag, "params": params, "n_eval": ctx.n_eval, "root": ctx.runs_root,
+                             "seed": run_phase1.job_seed(BASE_SEED, spec["mode"], spec["instance"], spec["day"],
+                                                         run, tag)})
+    return jobs
+
+
+def seedonly_jobs(ctx):
+    """Load-based seeding (phi = 0.2) without polishing, paired with the paper's runs through the seed."""
+    jobs = []
+    params = ctx.params(seed_fraction=0.2, polish=0)
+    for case in ctx.cases:
+        spec = A_CASES[case]
+        if not spec["enum"]:
+            continue
+        for run in range(1, ctx.runs + 1):
+            if find_run([ctx.runs_root], spec["mode"], spec["instance"], SEEDONLY_TAG, spec["day"], run):
+                continue
+            jobs.append({"mode": spec["mode"], "instance": spec["instance"], "day": spec["day"], "run": run,
+                         "tag": SEEDONLY_TAG, "params": params, "n_eval": ctx.n_eval, "root": ctx.runs_root,
+                         "seed": run_phase1.job_seed(BASE_SEED, spec["mode"], spec["instance"], spec["day"], run,
+                                                     SEEDONLY_TAG)})
+    return jobs
+
+
+def stage_seedonly(ctx):
+    jobs = seedonly_jobs(ctx)
+    jobs.sort(key=run_phase1.estimated_cost, reverse=True)
+    print(f"seedonly: {len(jobs)} run(s) with seeding and without polishing, {ctx.workers} worker(s)", flush=True)
+    if not jobs:
+        return 0
+    os.makedirs(ctx.runs_root, exist_ok=True)
+    _, failed = run_phase1.run_jobs(jobs, ctx.workers, os.path.join(ctx.root, "run_log.txt"))
+    return 1 if failed else 0
+
+
+def stage_phi(ctx):
+    jobs = phi_jobs(ctx)
+    jobs.sort(key=run_phase1.estimated_cost, reverse=True)
+    print(f"phi: {len(jobs)} SO-HGASA-SP run(s) for phi in {PHI_VALUES} with {ctx.workers} worker(s); results in "
+          f"{ctx.runs_root}", flush=True)
+    if not jobs:
+        return 0
+    os.makedirs(ctx.runs_root, exist_ok=True)
+    _, failed = run_phase1.run_jobs(jobs, ctx.workers, os.path.join(ctx.root, "run_log.txt"))
+    return 1 if failed else 0
+
+
+def phi_rows(groups):
+    """Rows of tables/phi_sensitivity.csv: one per group of cases and value of phi (0.2 = the paper's runs)."""
+    label = {phi_tag(v): v for v in PHI_VALUES}
+    with_phi = {g["group"] for g in groups if g["method"] in label}
+    label["so_hgasa"] = 0.2
+    out = []
+    for g in groups:
+        if g["method"] in label and g["group"] in with_phi:
+            out.append(dict(phi=label[g["method"]], **g))
+    out.sort(key=lambda r: (r["group"], r["phi"]))
+    return out
+
+
 def _reeval(args):
     mode, instance, day, plan, reps, seed = args
     ev = hgasa.Evaluator(mode, instances.get_instance(instance), day, 1, seed)
@@ -376,7 +470,7 @@ def stage_msls_eval(ctx):
             st = {"case": case, "reps": reps, "seed": seed, "plans": {}}
         store[case] = st
         plans = [enum["top_reevaluated"][0]["plan"]]          # the optimum: reproduces the enumeration's value
-        for tag in MSLS_TAGS:
+        for tag in EVAL_TAGS:
             plans += [r["best_chromosome"] for r in runs_of([ctx.runs_root], spec["mode"], spec["instance"], tag,
                                                             spec["day"])]
         for p in plans:
@@ -431,7 +525,7 @@ def baseline_tables(ctx, store):
             name = {"enhanced": "so_hgasa", "baseline": "so_hgasa_basic"}.get(x["tag"])
             if name and not ctx.smoke:
                 methods.setdefault(name, (opt["objective"], []))[1].append((x["run"], x["plan"], x["objective"]))
-        for tag in MSLS_TAGS:
+        for tag in EVAL_TAGS:
             for r in runs_of([ctx.runs_root], spec["mode"], spec["instance"], tag, spec["day"]):
                 v = st["plans"].get(json.dumps(r["best_chromosome"]))
                 if v is not None:
@@ -441,7 +535,7 @@ def baseline_tables(ctx, store):
         for name, (z_opt, xs) in methods.items():
             gaps = [100 * (z - z_opt) / z_opt for _, _, z in xs]
             at_opt = [p == opt["plan"] for _, p, _ in xs]
-            if name.startswith("msls"):
+            if name in EVAL_TAGS:
                 info = {r["run"]: r for r in runs_of([ctx.runs_root], spec["mode"], spec["instance"], name,
                                                      spec["day"])}
             else:
@@ -457,7 +551,9 @@ def baseline_tables(ctx, store):
                          if runs else "",
                          "mean_runtime_s": round(statistics.mean(r["runtime_s"] for r in runs), 1) if runs else "",
                          "mean_starts": round(statistics.mean(r["local_searches"] for r in runs), 2)
-                         if runs and "local_searches" in runs[0] else ""})
+                         if runs and "local_searches" in runs[0] else "",
+                         "mean_seeded": round(statistics.mean(r["seeded"] for r in runs), 1)
+                         if runs and "seeded" in runs[0] else ""})
     tables = os.path.join(ctx.root, "tables")
     os.makedirs(tables, exist_ok=True)
     write_csv(os.path.join(tables, "baseline_ls.csv"), rows)
@@ -472,8 +568,11 @@ def baseline_tables(ctx, store):
                            "max_best_gap_pct": max(r["best_gap_pct"] for r in rs),
                            "max_mean_gap_pct": max(r["mean_gap_pct"] for r in rs),
                            "avg_mean_gap_pct": round(statistics.mean(r["mean_gap_pct"] for r in rs), 3),
-                           "worst_run_gap_pct": max(r["max_gap_pct"] for r in rs)})
+                           "worst_run_gap_pct": max(r["max_gap_pct"] for r in rs),
+                           "mean_seeded": round(statistics.mean(r["mean_seeded"] for r in rs), 1)
+                           if all(r["mean_seeded"] != "" for r in rs) else ""})
     write_csv(os.path.join(tables, "baseline_ls_groups.csv"), groups)
+    write_csv(os.path.join(tables, "phi_sensitivity.csv"), phi_rows(groups))
     return rows, groups
 
 
@@ -593,7 +692,7 @@ def seq_settings():
     """(instance, setting name, variant instance, weights, joint tag, sequential tag) of every B setting."""
     out = []
     for inst in SEQ_INSTANCES:
-        for param, value in SEQ_SETTINGS:
+        for param, value in SEQ_SETTINGS + SEQ_SETTINGS_EXTRA.get(inst, []):
             suffix, weights, tag = extensions.weight_setting(param, value)
             out.append((inst, f"{param}{value:g}", inst + suffix, weights, tag, seq_tag(param, value)))
     return out
@@ -650,7 +749,7 @@ def best_of(ctx, instance, tag, day):
     rs = runs_of(ctx.run_roots, NP, instance, tag, day)
     if not rs:
         return None
-    r = min(rs, key=lambda r: r["reevaluation"]["objective"])
+    r = selection.select(rs)[0]                # final plan chosen on common replications (selection.py)
     return np.asarray(r["best_chromosome"], dtype=int)
 
 
@@ -689,7 +788,8 @@ def stage_seq_compare(ctx):
             for day, chrom in days.items():
                 if not ops.valid(chrom):
                     print(f"  WARNING {g['name']} {label} day{day}: plan {chrom.tolist()} violates (3)-(6)", flush=True)
-                name = f"{g['instance']}__d{day}__{extensions._plan_hash(chrom)}__n{ctx.compare_reps}.npz"
+                name = (f"{g['instance']}__d{day}__{extensions._plan_hash(chrom, g['instance'])}"
+                        f"__n{ctx.compare_reps}.npz")
                 path = next((os.path.join(d, name) for d in dirs if os.path.exists(os.path.join(d, name))),
                             os.path.join(own, name))
                 items.append((g, label, day, chrom, path))
@@ -747,7 +847,7 @@ def stage_report(ctx):
     lines.append("\n## A. Multi-start local search (no GA, no SA) with the budget of the paired SO-HGASA run\n\n"
                  "Gaps (%) to the optimum of the complete enumeration, all final plans evaluated on the enumeration's "
                  "common replications (5,000). msls: load-based starting plans; msls_random: random starting plans; "
-                 "so_hgasa / so_hgasa_basic: the runs of the manuscript (Tables 12-14).\n\n")
+                 "so_hgasa / so_hgasa_basic: the runs of the manuscript (Table 4 and Tables D.5-D.8 of the online supplement).\n\n")
     lines.append(md(_read(ctx, "baseline_ls_groups.csv"),
                     ["group", "method", "cases", "cases_best_run_optimal", "runs_at_optimum_plan", "runs",
                      "max_best_gap_pct", "max_mean_gap_pct", "avg_mean_gap_pct", "worst_run_gap_pct"]))
@@ -755,6 +855,16 @@ def stage_report(ctx):
     lines.append(md(_read(ctx, "baseline_ls.csv"),
                     ["case", "method", "runs", "optimum", "optimum_reproduced", "best_gap_pct", "mean_gap_pct",
                      "max_gap_pct", "runs_at_optimum_plan", "mean_distinct_plans", "mean_runtime_s", "mean_starts"]))
+    phi = _read(ctx, "phi_sensitivity.csv")
+    if phi:
+        lines.append("\n## A3. Seed share phi of SO-HGASA-SP (polishing on), enumerated cases\n\n"
+                     "Ten runs per case and value of phi with the seeds of the manuscript's runs; final plans on the "
+                     "enumeration's 5,000 replications. phi = 0.2 is the manuscript's SO-HGASA-SP. "
+                     "mean_seeded: load-based seeds per initial population (fewer than phi x 50 when a case has "
+                     "fewer distinct seeds, e.g. 10 on wang_high).\n\n")
+        lines.append(md(phi, ["group", "phi", "mean_seeded", "cases", "cases_best_run_optimal", "runs_at_optimum_plan",
+                              "runs", "max_best_gap_pct", "avg_mean_gap_pct", "max_mean_gap_pct",
+                              "worst_run_gap_pct"]))
     nopt_g = _read(ctx, "baseline_ls_nopt_groups.csv")
     if nopt_g:
         lines.append("\n## A2. Multi-start local search on the large instance with part-time shifts (no exact optimum)\n\n"
@@ -780,7 +890,7 @@ def stage_report(ctx):
     lines.append("\n## B. Joint versus sequential planning with costlier or busier nurses\n\n"
                  f"Weekly sums, each plan evaluated on the same {ctx.compare_reps} replications per day. joint: "
                  "SO-HGASA with part-time shifts; seq_opt: physician-only plan, nurses by SO-HGASA; seq_equal, "
-                 "seq_plus1, seq_load: nurse rules of Table 18. vs_ref: paired difference to the joint plans. "
+                 "seq_plus1, seq_load: nurse rules of Table 10. vs_ref: paired difference to the joint plans. "
                  "phys_rows_differ: days on which the physician row differs from the physician-only plan.\n")
     cols = ["label", "paid_hours", "waiting_h", "objective", "objective_hw", "vs_ref_diff", "vs_ref_diff_hw",
             "vs_ref_diff_pct", "vs_ref_p_value", "pt_days", "phys_rows_differ", "roster"]
@@ -829,7 +939,7 @@ def stage_check(ctx):
 
 
 STAGES = {"check": stage_check, "msls": stage_msls, "msls_random": stage_msls_random, "msls_eval": stage_msls_eval,
-          "msls_compare": stage_msls_compare,
+          "msls_compare": stage_msls_compare, "phi": stage_phi, "seedonly": stage_seedonly,
           "seq_joint": stage_seq_joint, "seq_nurse": stage_seq_nurse, "seq_compare": stage_seq_compare,
           "seq_rosters": stage_seq_rosters, "report": stage_report}
 
@@ -839,14 +949,16 @@ def main():
     ap.add_argument("stage", choices=list(STAGES))
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--runs", type=int, default=10)
-    ap.add_argument("--cases", default=A_DEFAULT,
+    ap.add_argument("--cases", default=None,
                     help="experiment A cases or groups (po, ftonly, joint, load, large_pt, loadpt; all = every "
-                         "enumerated case), comma-separated")
+                         f"enumerated case), comma-separated; default {A_DEFAULT} ({PHI_DEFAULT} for stage phi)")
     ap.add_argument("--compare-reps", type=int, default=2000)
     ap.add_argument("--time-limit", type=float, default=3600.0, help="seconds per exact roster model and category")
     ap.add_argument("--root", default=None, help="results folder (default results/review)")
     ap.add_argument("--smoke", action="store_true", help="tiny settings, results in results/review_smoke")
     a = ap.parse_args()
+    if a.cases is None:
+        a.cases = PHI_DEFAULT if a.stage in ("phi", "seedonly") else A_DEFAULT
     ctx = Ctx(a)
     sys.exit(STAGES[a.stage](ctx) or 0)
 

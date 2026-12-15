@@ -23,20 +23,19 @@
    10,
    5,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    6,
    7,
-   3,
-   0,
+   4,
    0,
    1,
    0,
@@ -44,17 +43,18 @@
    0,
    0,
    0,
-   1
+   0,
+   0
   ]
  ],
- "best_objective_crn": 323.70326369646364,
+ "best_objective_crn": 328.53948389562464,
  "best_elements_crn": [
-  124.0,
-  6.0,
+  133.0,
+  3.0,
   187.0,
   3.0,
-  37.4720217819177,
-  0.010413971515293647
+  37.74784603197669,
+  0.030545954549306815
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 335.45596312239076,
  "sa_iterations": 90,
- "unique_evaluations": 382,
- "cache_hits": 379,
+ "unique_evaluations": 280,
+ "cache_hits": 385,
  "seeded": 10,
- "sa_best_objective_crn": 332.25970774548085,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 332.64773110071695,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,25 +107,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3180.104053499992,
- "simulation_s": 3179.956208800082,
+ "runtime_s": 1878.224202500016,
+ "simulation_s": 1878.0859442990622,
  "reevaluation": {
-  "objective": 322.64481246517516,
-  "objective_hw": 1.5802261191472842,
-  "waiting": 36.429266649534505,
-  "waiting_hw": 1.5773808468711332,
-  "waiting_sd": 25.41920614956037,
-  "delay": 0.005181938546878307,
-  "delay_hw": 0.0030369917004075485,
-  "staffing_cost": 286.20000000000005,
+  "objective": 327.1503228538971,
+  "objective_hw": 1.6496499534104891,
+  "waiting": 36.41552838742634,
+  "waiting_hw": 1.642502387639115,
+  "waiting_sd": 26.468627963475395,
+  "delay": 0.01159815549022625,
+  "delay_hw": 0.009020295453491978,
+  "staffing_cost": 290.70000000000005,
   "hours": [
-   124.0,
-   6.0,
+   133.0,
+   3.0,
    187.0,
    3.0
   ],
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 4,
  "day_name": "Wednesday",
- "finished_at": "2026-11-25 07:14:57"
+ "finished_at": "2026-12-12 09:49:27"
 }

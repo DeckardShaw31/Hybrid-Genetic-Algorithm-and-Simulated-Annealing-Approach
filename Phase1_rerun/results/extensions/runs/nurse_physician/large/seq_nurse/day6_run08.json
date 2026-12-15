@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  "job_seed": 1060219912981303271,
@@ -44,7 +44,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -58,21 +58,21 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 297.6049645930662,
+ "best_objective_crn": 302.9249495044068,
  "best_elements_crn": [
   124.0,
-  6.0,
-  163.0,
   3.0,
-  30.598342926696766,
-  0.002207222123136425
+  163.0,
+  0.0,
+  43.91709188556494,
+  0.0359525396139636
  ],
  "ga_best_chromosome": [
   [
-   8,
+   7,
    9,
    4,
    0,
@@ -83,7 +83,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -97,17 +97,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 297.83060584208783,
+ "ga_best_objective_crn": 304.50865163029266,
  "sa_iterations": 90,
- "unique_evaluations": 236,
- "cache_hits": 337,
+ "unique_evaluations": 252,
+ "cache_hits": 335,
  "seeded": 10,
- "sa_best_objective_crn": 297.83060584208783,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 304.50865163029266,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -121,27 +121,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2081.792644000001,
- "simulation_s": 2081.6670831000374,
+ "runtime_s": 1119.617525300011,
+ "simulation_s": 1119.5479631009512,
  "reevaluation": {
-  "objective": 299.15412509322186,
-  "objective_hw": 1.4733810524450424,
-  "waiting": 32.13149162092061,
-  "waiting_hw": 1.4697913597856413,
-  "waiting_sd": 23.68542108606327,
-  "delay": 0.00754449076706592,
-  "delay_hw": 0.010262198992397638,
-  "staffing_cost": 267.0,
+  "objective": 304.9245619328122,
+  "objective_hw": 2.0214232529654925,
+  "waiting": 45.94887601477606,
+  "waiting_hw": 2.0101203478334577,
+  "waiting_sd": 32.392724691920264,
+  "delay": 0.025228639345390817,
+  "delay_hw": 0.009745129147146434,
+  "staffing_cost": 258.9,
   "hours": [
    124.0,
-   6.0,
+   3.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 1060219912982303274
@@ -149,5 +149,5 @@
  "tag": "seq_nurse",
  "run": 8,
  "day_name": "Sunday",
- "finished_at": "2026-11-23 12:47:25"
+ "finished_at": "2026-12-11 19:27:12"
 }

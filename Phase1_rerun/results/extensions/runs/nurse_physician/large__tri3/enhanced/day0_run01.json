@@ -23,8 +23,8 @@
    8,
    4,
    0,
-   1,
    0,
+   1,
    0,
    0,
    0,
@@ -35,10 +35,10 @@
   [
    6,
    7,
-   3,
+   4,
+   0,
    0,
    1,
-   0,
    0,
    0,
    0,
@@ -47,53 +47,53 @@
    1
   ]
  ],
- "best_objective_crn": 295.7747091049669,
+ "best_objective_crn": 301.10098268701614,
  "best_elements_crn": [
-  124.0,
+  133.0,
   6.0,
   148.0,
   6.0,
-  37.14568694455047,
-  0.00967405347215297
+  33.49395975426585,
+  0.0023409775834256834
  ],
  "ga_best_chromosome": [
   [
    7,
-   8,
+   9,
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    6,
    7,
-   3,
+   4,
+   0,
+   0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 298.6025254451181,
+ "ga_best_objective_crn": 301.92932156303465,
  "sa_iterations": 90,
- "unique_evaluations": 307,
- "cache_hits": 332,
+ "unique_evaluations": 321,
+ "cache_hits": 342,
  "seeded": 10,
- "sa_best_objective_crn": 298.6025254451181,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 301.92932156303465,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,24 +107,24 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2699.803601899999,
- "simulation_s": 2699.6607072004117,
+ "runtime_s": 2975.8651264999644,
+ "simulation_s": 2975.6626216997975,
  "reevaluation": {
-  "objective": 292.73966190038965,
-  "objective_hw": 1.4064591139918847,
-  "waiting": 34.12408478201873,
-  "waiting_hw": 1.4046247856440528,
-  "waiting_sd": 22.635273567503358,
-  "delay": 0.005192372790293561,
-  "delay_hw": 0.0029789270350880576,
-  "staffing_cost": 258.6,
+  "objective": 298.88154114255303,
+  "objective_hw": 1.220828967665658,
+  "waiting": 31.273182475313014,
+  "waiting_hw": 1.2199196657253872,
+  "waiting_sd": 19.658784072651894,
+  "delay": 0.0027862224133325987,
+  "delay_hw": 0.0014717777086652782,
+  "staffing_cost": 267.6,
   "hours": [
-   124.0,
+   133.0,
    6.0,
    148.0,
    6.0
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 1,
  "day_name": "Monday",
- "finished_at": "2026-11-25 05:22:48"
+ "finished_at": "2026-12-12 09:04:20"
 }

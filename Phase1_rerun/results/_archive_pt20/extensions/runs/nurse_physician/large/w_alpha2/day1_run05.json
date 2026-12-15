@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "alpha": 2.0
+ },
+ "job_seed": 3062882429753904615,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 313.3989093497365,
+ "best_elements_crn": [
+  141.0,
+  0.0,
+  180.0,
+  0.0,
+  28.38943506770466,
+  0.0031580940106246905
+ ],
+ "ga_best_chromosome": [
+  [
+   9,
+   9,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 321.6843718672634,
+ "sa_iterations": 90,
+ "unique_evaluations": 261,
+ "cache_hits": 339,
+ "seeded": 10,
+ "sa_best_objective_crn": 316.3949018134603,
+ "polish_passes": 2,
+ "polish_moves": 1,
+ "weights": {
+  "alpha": 2.0,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 1718.7826952000032,
+ "simulation_s": 1718.6493550998275,
+ "reevaluation": {
+  "objective": 313.51309579149824,
+  "objective_hw": 1.4406775320987604,
+  "waiting": 28.502517854785836,
+  "waiting_hw": 1.437624794258313,
+  "waiting_sd": 23.16706271884689,
+  "delay": 0.0035259789041414587,
+  "delay_hw": 0.0027918165271485435,
+  "staffing_cost": 285.0,
+  "hours": [
+   141.0,
+   0.0,
+   180.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 3062882429754904618
+ },
+ "tag": "w_alpha2",
+ "run": 5,
+ "day_name": "Tuesday",
+ "finished_at": "2026-11-24 15:49:33"
+}

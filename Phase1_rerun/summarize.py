@@ -6,11 +6,13 @@
 Outputs (Phase1_rerun/results/):
   summary_runs.csv            one row per run
   summary_days.csv            per mode / instance / setting / day: best and mean over runs
-  weekly_plan_<instance>.csv  best plan of each day, as day/evening/night + {part-time starts} (manuscript Table 9)
+  weekly_plan_<instance>.csv  best plan of each day, as day/evening/night + {part-time starts} (manuscript Table 6)
   phase2_demand_<instance>.csv  shift demands for the Phase-2 rostering model (rows = days;
                               nurse FT, nurse PT, physician FT, physician PT; PT columns named by start hour)
   sensitivity_planning.csv    sensitivity grid in the format of Manuscript/figures/sensitivity_planning.csv
-The best run of a day is the one with the lowest independently re-evaluated objective.
+The weekly plan of a day is the final plan with the lowest objective on common replications among the runs of
+that day (selection.py, revision 2026-12); summary_days.csv also keeps the run with the lowest independent
+re-evaluation (best_objective), as reported before the revision.
 """
 import argparse
 import csv
@@ -24,6 +26,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
 import instances  # noqa: E402
+import selection  # noqa: E402
 
 RES = os.path.join(common.HERE, "results")   # can be changed with --results
 SENS_NAMES = {"population_size": "population_size", "num_generation": "generations",
@@ -67,6 +70,8 @@ def main():
                     help="runs whose best daily plans form the weekly plan and the Phase-2 demand "
                          "(baseline or enhanced)")
     ap.add_argument("--results", default=None, help="results folder (default Phase1_rerun/results)")
+    ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1),
+                    help="processes for the common-replication evaluations of the final plans")
     args = ap.parse_args()
     global RES
     if args.results:
@@ -106,19 +111,30 @@ def main():
                      "mean_runtime_h": round(statistics.mean(r["runtime_s"] for r in rs) / 3600, 3)})
     write_csv(os.path.join(RES, "summary_days.csv"), days)
 
+    weekly_keys = [("nurse_physician", i, args.plan_tag, d) for i in ("medium", "large") for d in range(7)]
+    selection.prefill([(r["mode"], r["instance"], r["day"], r["best_chromosome"])
+                       for k in weekly_keys for r in groups.get(k, [])], args.workers, label="weekly-plan selection")
     for instance in ("medium", "large"):
         inst = None
         weekly, demand = [], []
         for d in range(7):
-            best = best_of.get(("nurse_physician", instance, args.plan_tag, d))
-            if best is None:
+            rs = groups.get(("nurse_physician", instance, args.plan_tag, d))
+            if not rs:
                 continue
+            best, z_common = selection.select(rs)
             inst = inst or instances.get_instance(instance)
             nurses, phys = best["best_chromosome"]
+            m = selection.plan_means("nurse_physician", instance, d, best["best_chromosome"])
+            n = m["reps"]
             weekly.append({"day": common.DAY_NAMES[d], "nurses": plan_text(nurses, inst.pt_starts),
-                           "physicians": plan_text(phys, inst.pt_starts),
-                           "objective": round(best["reevaluation"]["objective"], 2),
-                           "objective_hw": round(best["reevaluation"]["objective_hw"], 2)})
+                           "physicians": plan_text(phys, inst.pt_starts), "run": best["run"],
+                           "objective": round(z_common, 2),
+                           "waiting": round(m["waiting"], 2),
+                           "waiting_hw": round(1.96 * m["waiting_sd"] / n ** 0.5, 2),
+                           "reps": n, "seed": m["seed"],
+                           "distinct_final_plans": len({json.dumps(r["best_chromosome"]) for r in rs}),
+                           "runs_with_this_plan": sum(r["best_chromosome"] == best["best_chromosome"] for r in rs),
+                           "own_reevaluation": round(best["reevaluation"]["objective"], 2)})
             row = {"day": common.DAY_NAMES[d]}
             for group, vec in (("nurse", nurses), ("physician", phys)):
                 for k, name in enumerate(["day", "evening", "night"]):

@@ -20,7 +20,7 @@
  "best_chromosome": [
   [
    10,
-   10,
+   11,
    5,
    0,
    1,
@@ -30,11 +30,11 @@
    0,
    0,
    0,
-   2
+   1
   ],
   [
    8,
-   8,
+   9,
    4,
    0,
    0,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   2
+   0
   ]
  ],
- "best_objective_crn": 366.80359036303196,
+ "best_objective_crn": 373.2426625493771,
  "best_elements_crn": [
-  156.0,
+  163.0,
+  0.0,
+  202.0,
   6.0,
-  195.0,
-  9.0,
-  35.001506920267694,
-  0.0006944809214264893
+  41.42863354330272,
+  0.0046763353581084355
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 376.7561373949751,
  "sa_iterations": 90,
- "unique_evaluations": 518,
- "cache_hits": 327,
+ "unique_evaluations": 349,
+ "cache_hits": 344,
  "seeded": 10,
  "sa_best_objective_crn": 376.7561373949751,
- "polish_passes": 10,
- "polish_moves": 9,
+ "polish_passes": 5,
+ "polish_moves": 4,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 5485.554058500013,
- "simulation_s": 5485.320799800305,
+ "runtime_s": 4422.442928999953,
+ "simulation_s": 4422.25102500018,
  "reevaluation": {
-  "objective": 368.4475861202184,
-  "objective_hw": 1.671175554992727,
-  "waiting": 36.645808953116926,
-  "waiting_hw": 1.670742523657316,
-  "waiting_sd": 26.923712631558043,
-  "delay": 0.0005923890338122728,
-  "delay_hw": 0.00048648464863101026,
+  "objective": 374.7082415217655,
+  "objective_hw": 1.793541227380895,
+  "waiting": 42.87373883125787,
+  "waiting_hw": 1.7850956808562033,
+  "waiting_sd": 28.766493011741698,
+  "delay": 0.01150089683586594,
+  "delay_hw": 0.011448856750088235,
   "staffing_cost": 331.8,
   "hours": [
-   156.0,
-   6.0,
-   195.0,
-   9.0
+   163.0,
+   0.0,
+   202.0,
+   6.0
   ],
   "n_reps": 1000,
   "seed": 1079369557962953712
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 3,
  "day_name": "Wednesday",
- "finished_at": "2026-11-24 10:50:41"
+ "finished_at": "2026-12-11 22:30:13"
 }

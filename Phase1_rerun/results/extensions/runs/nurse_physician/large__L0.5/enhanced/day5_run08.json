@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    4,
@@ -47,14 +47,14 @@
    0
   ]
  ],
- "best_objective_crn": 173.23154900329268,
+ "best_objective_crn": 174.56321828110157,
  "best_elements_crn": [
   78.0,
   0.0,
   93.0,
-  3.0,
-  17.14577428495269,
-  0.02859157277999509
+  0.0,
+  21.849506317894562,
+  0.10457065440232859
  ],
  "ga_best_chromosome": [
   [
@@ -69,7 +69,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    4,
@@ -83,17 +83,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 174.1943690630965,
+ "ga_best_objective_crn": 174.56321828110157,
  "sa_iterations": 90,
- "unique_evaluations": 253,
- "cache_hits": 344,
+ "unique_evaluations": 220,
+ "cache_hits": 348,
  "seeded": 10,
- "sa_best_objective_crn": 174.1943690630965,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 174.56321828110157,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 957.9157903000014,
- "simulation_s": 957.7868797996198,
+ "runtime_s": 774.5997366000083,
+ "simulation_s": 774.4669697994832,
  "reevaluation": {
-  "objective": 172.71004420421173,
-  "objective_hw": 0.810691561853441,
-  "waiting": 16.641965643169204,
-  "waiting_hw": 0.7996734490003541,
-  "waiting_sd": 12.886592539011986,
-  "delay": 0.02269285368083866,
-  "delay_hw": 0.008697230903078038,
-  "staffing_cost": 156.0,
+  "objective": 173.86528909393772,
+  "objective_hw": 1.0928209107058056,
+  "waiting": 21.220690085076534,
+  "waiting_hw": 1.0559820894006182,
+  "waiting_sd": 17.016959774782105,
+  "delay": 0.08153300295371758,
+  "delay_hw": 0.02187802001113633,
+  "staffing_cost": 152.4,
   "hours": [
    78.0,
    0.0,
    93.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 665705413594386984
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 8,
  "day_name": "Saturday",
- "finished_at": "2026-11-24 13:15:06"
+ "finished_at": "2026-12-11 23:12:16"
 }

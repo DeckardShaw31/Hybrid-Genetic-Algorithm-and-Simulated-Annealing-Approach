@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  "job_seed": 488368257252961534,
@@ -37,14 +37,14 @@
    9,
    4,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    6,
@@ -58,17 +58,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 297.4615237652327,
+ "best_objective_crn": 302.075559019925,
  "best_elements_crn": [
   124.0,
-  6.0,
+  3.0,
   163.0,
   3.0,
-  30.454793526248565,
-  0.0022434129947038464
+  39.54233699534042,
+  0.01107400819486655
  ],
  "ga_best_chromosome": [
   [
@@ -83,7 +83,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -97,17 +97,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 297.47088000056533,
+ "ga_best_objective_crn": 302.075559019925,
  "sa_iterations": 90,
- "unique_evaluations": 251,
- "cache_hits": 322,
+ "unique_evaluations": 200,
+ "cache_hits": 356,
  "seeded": 10,
- "sa_best_objective_crn": 297.47088000056533,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 302.075559019925,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -121,25 +121,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3008.1134180999943,
- "simulation_s": 3007.9007160997426,
+ "runtime_s": 1438.8217368000187,
+ "simulation_s": 1438.6639059001463,
  "reevaluation": {
-  "objective": 297.7842180507621,
-  "objective_hw": 1.2990052810414574,
-  "waiting": 30.77052281692907,
-  "waiting_hw": 1.2972775831874779,
-  "waiting_sd": 20.905392876841468,
-  "delay": 0.004565077944329752,
-  "delay_hw": 0.002811242453195504,
-  "staffing_cost": 267.0,
+  "objective": 303.162041923363,
+  "objective_hw": 1.761208678695222,
+  "waiting": 40.58107599295328,
+  "waiting_hw": 1.7487748686707332,
+  "waiting_sd": 28.181189713370056,
+  "delay": 0.026988643469900618,
+  "delay_hw": 0.012448300609398817,
+  "staffing_cost": 262.5,
   "hours": [
    124.0,
-   6.0,
+   3.0,
    163.0,
    3.0
   ],
@@ -149,5 +149,5 @@
  "tag": "seq_nurse",
  "run": 6,
  "day_name": "Saturday",
- "finished_at": "2026-11-23 12:20:20"
+ "finished_at": "2026-12-11 19:06:07"
 }

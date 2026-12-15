@@ -20,7 +20,7 @@
  "best_chromosome": [
   [
    10,
-   10,
+   12,
    5,
    0,
    1,
@@ -30,11 +30,11 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    8,
-   8,
+   9,
    4,
    0,
    0,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   2
+   0
   ]
  ],
- "best_objective_crn": 368.6130083794213,
+ "best_objective_crn": 376.574960537271,
  "best_elements_crn": [
-  156.0,
-  6.0,
-  195.0,
-  9.0,
-  36.80855555922529,
-  0.0014842733986525332
+  163.0,
+  0.0,
+  209.0,
+  3.0,
+  42.754874322473206,
+  0.006695404932603051
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 381.01440063566395,
  "sa_iterations": 90,
- "unique_evaluations": 344,
- "cache_hits": 355,
+ "unique_evaluations": 241,
+ "cache_hits": 360,
  "seeded": 10,
- "sa_best_objective_crn": 378.8933245368359,
- "polish_passes": 5,
- "polish_moves": 4,
+ "sa_best_objective_crn": 377.1007797060159,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3312.574442799989,
- "simulation_s": 3312.3933969994832,
+ "runtime_s": 3103.2865783000016,
+ "simulation_s": 3103.0950457001454,
  "reevaluation": {
-  "objective": 368.2235562037673,
-  "objective_hw": 1.7151702765463235,
-  "waiting": 36.418653808150204,
-  "waiting_hw": 1.713819484731614,
-  "waiting_sd": 27.61789004344697,
-  "delay": 0.0016341318723820315,
-  "delay_hw": 0.0017148211229532594,
-  "staffing_cost": 331.8,
+  "objective": 375.30497514955687,
+  "objective_hw": 1.7191748021858992,
+  "waiting": 41.483853787160086,
+  "waiting_hw": 1.7157651738617503,
+  "waiting_sd": 27.649244470756013,
+  "delay": 0.0070404541322555865,
+  "delay_hw": 0.004529064714744271,
+  "staffing_cost": 333.8,
   "hours": [
-   156.0,
-   6.0,
-   195.0,
-   9.0
+   163.0,
+   0.0,
+   209.0,
+   3.0
   ],
   "n_reps": 1000,
   "seed": 179804024555277020
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 1,
  "day_name": "Friday",
- "finished_at": "2026-11-24 10:25:54"
+ "finished_at": "2026-12-11 22:16:55"
 }

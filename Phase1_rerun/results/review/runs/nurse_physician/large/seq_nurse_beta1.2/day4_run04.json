@@ -17,25 +17,6 @@
   "fixed_physicians": [
    6,
    7,
-   3,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ],
-  "beta": 1.2
- },
- "job_seed": 734571782513836569,
- "model": "wang_aligned_v1",
- "best_chromosome": [
-  [
-   8,
-   8,
    4,
    0,
    1,
@@ -44,13 +25,32 @@
    0,
    0,
    0,
+   0,
+   0
+  ],
+  "beta": 1.2
+ },
+ "job_seed": 734571782513836569,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
    1,
-   1
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
   ],
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -59,17 +59,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 374.53651267208755,
+ "best_objective_crn": 380.7318429607547,
  "best_elements_crn": [
-  124.0,
-  6.0,
-  156.0,
-  9.0,
-  38.1241328753015,
-  0.004126598928695668
+  133.0,
+  3.0,
+  163.0,
+  3.0,
+  42.16571417039428,
+  0.022042930120137656
  ],
  "ga_best_chromosome": [
   [
@@ -83,13 +83,13 @@
    0,
    0,
    0,
-   1,
+   0,
    1
   ],
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -98,17 +98,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 374.53651267208755,
+ "ga_best_objective_crn": 381.39161375468746,
  "sa_iterations": 90,
- "unique_evaluations": 245,
- "cache_hits": 313,
+ "unique_evaluations": 218,
+ "cache_hits": 351,
  "seeded": 10,
- "sa_best_objective_crn": 374.53651267208755,
- "polish_passes": 1,
- "polish_moves": 0,
+ "sa_best_objective_crn": 380.9325383215929,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 1.2,
@@ -122,27 +122,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2198.10862850002,
- "simulation_s": 2197.964746500482,
+ "runtime_s": 2250.0547479001107,
+ "simulation_s": 2249.8831289013615,
  "reevaluation": {
-  "objective": 375.95345998927604,
-  "objective_hw": 1.8418237391705965,
-  "waiting": 39.52517781223891,
-  "waiting_hw": 1.8370702388694402,
-  "waiting_sd": 29.60405358393412,
-  "delay": 0.009427392345714967,
-  "delay_hw": 0.005299559698905988,
-  "staffing_cost": 336.4,
+  "objective": 381.50772504054146,
+  "objective_hw": 1.9359435072322377,
+  "waiting": 42.93080506197542,
+  "waiting_hw": 1.921751846164371,
+  "waiting_sd": 30.9686823209799,
+  "delay": 0.02563999285534001,
+  "delay_hw": 0.012357338640841488,
+  "staffing_cost": 338.5,
   "hours": [
-   124.0,
-   6.0,
-   156.0,
-   9.0
+   133.0,
+   3.0,
+   163.0,
+   3.0
   ],
   "n_reps": 1000,
   "seed": 734571782514836572
@@ -150,5 +150,5 @@
  "tag": "seq_nurse_beta1.2",
  "run": 4,
  "day_name": "Friday",
- "finished_at": "2026-11-30 18:15:50"
+ "finished_at": "2026-12-12 12:42:11"
 }

@@ -1,6 +1,6 @@
 """Phase-2 staff scheduling problem (SSP): instances, rule checker and counting lower bound.
 
-The SSP separates by staff category (manuscript Section 3.3), so every function here works on one
+The SSP separates by staff category (manuscript Section 5.1), so every function here works on one
 category: a roster is a 0/1 array of shape (pool, days, shifts), and a staff member's row has shape
 (days, shifts).
 
@@ -23,6 +23,15 @@ Rules (manuscript constraints (9)-(17)):
   E1               at most E1 consecutive night shifts                                   (16)
   E2               at most E2 night shifts per week                                      (17)
   demand           every shift is covered at least D times                               (9)
+
+Two optional rules: `cyclic=True` treats the week as repeating, so the rest rule links Sunday with the next Monday
+and the W1 and E1 windows wrap around the end of the week; `max_hours=H` limits the hours a staff member works per
+week (sum of shift lengths, e.g. 48 for the EU working-time directive). Both are checked by `row_violations` and
+added to the exact model.
+
+Revision 2026-12: `load_instance` builds repeating-week (cyclic) instances by default (CYCLIC_DEFAULT), as in the
+cyclic schedule of Wang et al. (2025, Stage II): a roster for one week must be usable in every week. Until
+2026-12-11 the default was one week without wrap-around, whose rosters break W1 when the week is repeated.
 """
 import csv
 import math
@@ -40,6 +49,7 @@ FT_SHIFTS = [("day", 7, 15), ("evening", 15, 22), ("night", 22, 31)]   # end 31 
 PT_LENGTH = 3
 MIN_REST = 11   # hours between the end of a shift and the start of a shift on the next day
 RULES = {"W1": 5, "W2": 6, "E1": 3, "E2": 5}
+CYCLIC_DEFAULT = True   # repeating week (revision 2026-12); False reproduces the rosters of the earlier versions
 CATEGORIES = ["nurse", "physician"]
 
 
@@ -51,6 +61,8 @@ class Category:
     shifts: list            # [(label, start_hour, end_hour)], full-time first (day, evening, night)
     demand: np.ndarray      # (days, shifts) integer demand
     rules: dict = field(default_factory=lambda: dict(RULES))
+    cyclic: bool = False    # the week repeats: rest, W1 and E1 also apply across Sunday -> Monday
+    max_hours: float = None  # weekly working-hours limit per staff member (None: no limit)
 
     def __post_init__(self):
         self.demand = np.asarray(self.demand, dtype=int)
@@ -59,7 +71,8 @@ class Category:
         self.ft = [0, 1, 2]
         self.night = 2
         self.pt = list(range(3, self.n_shifts))
-        self.conflicts = _conflict_pairs(self.shifts, self.n_days)
+        self.hours = np.array([end - start for _, start, end in self.shifts], dtype=float)
+        self.conflicts = _conflict_pairs(self.shifts, self.n_days, self.cyclic)
         flat = np.array(self.conflicts, dtype=int).reshape(-1, 2)
         self._ca, self._cb = flat[:, 0], flat[:, 1]
 
@@ -77,14 +90,17 @@ class Category:
             out.append("overlap_or_rest")
         work = row.any(axis=1)
         nights = row[:, self.night].astype(bool)
+        run = max_run_cyclic if self.cyclic else max_run
         if work.sum() > self.rules["W2"]:
             out.append("W2")
-        if max_run(work) > self.rules["W1"]:
+        if run(work) > self.rules["W1"]:
             out.append("W1")
         if nights.sum() > self.rules["E2"]:
             out.append("E2")
-        if max_run(nights) > self.rules["E1"]:
+        if run(nights) > self.rules["E1"]:
             out.append("E1")
+        if self.max_hours is not None and float((row * self.hours).sum()) > self.max_hours + 1e-9:
+            out.append("hours")
         return out
 
     def row_ok(self, row):
@@ -105,30 +121,47 @@ class Category:
     def head_count(self, roster):
         return int(np.asarray(roster).reshape(len(roster), -1).any(axis=1).sum())
 
+    def max_days(self):
+        """Most working days a staff member can have in a week: W2, and with a repeating week at most
+        floor(n_days * W1 / (W1 + 1)), because every run of at most W1 working days is followed by a day off."""
+        w2 = self.rules["W2"]
+        if self.cyclic:
+            w2 = min(w2, self.n_days * self.rules["W1"] // (self.rules["W1"] + 1))
+        return w2
+
     def lower_bound(self):
-        """Proposition 1: ceil(full-time slots / W2)."""
-        return math.ceil(self.demand[:, self.ft].sum() / self.rules["W2"])
+        """Proposition 1: ceil(full-time slots / W2). With the optional rules: W2 is replaced by max_days(), and
+        the demanded hours divided by the weekly limit also bound the head count."""
+        lb = math.ceil(self.demand[:, self.ft].sum() / self.max_days())
+        if self.max_hours is not None:
+            lb = max(lb, math.ceil((self.demand * self.hours).sum() / self.max_hours - 1e-9))
+        return lb
 
 
-def _conflict_pairs(shifts, n_days):
-    """Flat index pairs (a, b) that may not both be 1: overlapping hours (any day) and the rest rule."""
+def _conflict_pairs(shifts, n_days, cyclic=False):
+    """Flat index pairs (a, b) that may not both be 1: overlapping hours (any day) and the rest rule. With a
+    repeating week (cyclic), hours are taken modulo the week and the rest rule also links the last day with the
+    first."""
     n = len(shifts)
     idx = lambda j, i: j * n + i  # noqa: E731
+    week = 24 * n_days
     hours = {}
     for j in range(n_days):
         for i, (_, start, end) in enumerate(shifts):
-            hours[(j, i)] = set(range(24 * j + start, 24 * j + end))
+            hrs = range(24 * j + start, 24 * j + end)
+            hours[(j, i)] = {h % week for h in hrs} if cyclic else set(hrs)
     keys = sorted(hours)
     pairs = set()
     for a in range(len(keys)):
         for b in range(a + 1, len(keys)):
             if hours[keys[a]] & hours[keys[b]]:
                 pairs.add((idx(*keys[a]), idx(*keys[b])))
-    for j in range(n_days - 1):          # rest rule (12): MIN_REST hours between shifts on consecutive days
+    for j in range(n_days if cyclic else n_days - 1):   # rest rule (12): MIN_REST hours between consecutive days
+        k = (j + 1) % n_days
         for a, (_, _, end_a) in enumerate(shifts):
             for b, (_, start_b, _) in enumerate(shifts):
                 if 24 + start_b - end_a < MIN_REST:
-                    pairs.add((idx(j, a), idx(j + 1, b)))
+                    pairs.add(tuple(sorted((idx(j, a), idx(k, b)))))
     return sorted(pairs)
 
 
@@ -138,6 +171,14 @@ def max_run(v):
         cur = cur + 1 if x else 0
         best = max(best, cur)
     return best
+
+
+def max_run_cyclic(v):
+    """Longest run of True when the sequence repeats (a run may continue from the end to the start)."""
+    v = list(v)
+    if all(v):
+        return len(v)
+    return max_run(v + v)
 
 
 def demand_path(instance):
@@ -152,13 +193,16 @@ def parse_name(instance):
     return instance, 1
 
 
-def load_instance(instance, path=None, keep_unused_pt=False):
+def load_instance(instance, path=None, keep_unused_pt=False, cyclic=None, max_hours=None):
     """Read the Phase-1 weekly plan (phase2_demand_<instance>.csv) and return {category: Category}.
 
     Only part-time shifts that receive demand on some day are kept, as in the manuscript's encoding.
     A name such as 'large_x4' multiplies every demand of 'large' by 4 (scalability experiment: an ED with
-    four times the staff, or four independent units rostered together).
+    four times the staff, or four independent units rostered together). `cyclic` and `max_hours` switch on the
+    optional rules of the Category class (repeating week, weekly hours limit); `cyclic=None` uses CYCLIC_DEFAULT.
     """
+    if cyclic is None:
+        cyclic = CYCLIC_DEFAULT
     base, scale = parse_name(instance)
     path = path or demand_path(base)
     if not os.path.exists(path):
@@ -179,7 +223,7 @@ def load_instance(instance, path=None, keep_unused_pt=False):
                     shifts.append((f"PT{start:02d}", start, start + PT_LENGTH))
                     cols.append(key)
         demand = scale * np.array([[int(r[c]) for c in cols] for r in rows], dtype=int)
-        out[cat] = Category(instance, cat, shifts, demand)
+        out[cat] = Category(instance, cat, shifts, demand, cyclic=cyclic, max_hours=max_hours)
     return out
 
 

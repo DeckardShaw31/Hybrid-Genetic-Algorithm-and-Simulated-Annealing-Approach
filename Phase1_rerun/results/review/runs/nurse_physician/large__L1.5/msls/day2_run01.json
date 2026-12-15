@@ -19,7 +19,7 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 283,
+ "budget": 275,
  "best_chromosome": [
   [
    12,
@@ -50,16 +50,16 @@
    0
   ]
  ],
- "best_objective_crn": 434.7967467689946,
+ "best_objective_crn": 437.9588054287119,
  "best_elements_crn": [
   187.0,
   0.0,
   241.0,
   3.0,
-  51.394798274766806,
-  0.0006494980759408406
+  54.55034957465908,
+  0.0028186180176068445
  ],
- "unique_evaluations": 283,
+ "unique_evaluations": 275,
  "cache_hits": 23,
  "local_searches": 2,
  "seeded_starts": 2,
@@ -69,10 +69,10 @@
    "start": 1,
    "seeded": true,
    "start_objective": 470.0006,
-   "local_objective": 434.7967,
+   "local_objective": 437.9588,
    "passes": 12,
    "moves": 11,
-   "new_plans": 226,
+   "new_plans": 225,
    "budget_exhausted": false
   },
   {
@@ -82,7 +82,7 @@
    "local_objective": 447.0078,
    "passes": 3,
    "moves": 3,
-   "new_plans": 57,
+   "new_plans": 50,
    "budget_exhausted": true
   }
  ],
@@ -99,21 +99,21 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3085.5905665999744,
- "simulation_s": 3085.5061891005607,
+ "runtime_s": 4533.224142900086,
+ "simulation_s": 4533.116138799232,
  "reevaluation": {
-  "objective": 438.0028202756483,
-  "objective_hw": 2.2200387976751412,
-  "waiting": 54.5971179946722,
-  "waiting_hw": 2.2192093944310356,
-  "waiting_sd": 35.76215674101695,
-  "delay": 0.0019007603253723086,
-  "delay_hw": 0.0014420734150803658,
+  "objective": 441.3218316972763,
+  "objective_hw": 2.2823167539757474,
+  "waiting": 57.90841922750778,
+  "waiting_hw": 2.2811487966076656,
+  "waiting_sd": 36.7602989688951,
+  "delay": 0.00447082325619477,
+  "delay_hw": 0.002570546229784327,
   "staffing_cost": 383.4,
   "hours": [
    187.0,
@@ -128,5 +128,5 @@
  "run": 1,
  "day_name": "Wednesday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day2_run01.json",
- "finished_at": "2026-12-02 12:08:43"
+ "finished_at": "2026-12-12 16:18:58"
 }

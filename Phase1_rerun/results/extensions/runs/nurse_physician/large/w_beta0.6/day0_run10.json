@@ -20,8 +20,22 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
+   8,
    9,
-   9,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   7,
    4,
    0,
    0,
@@ -31,31 +45,17 @@
    0,
    0,
    0,
-   2
-  ],
-  [
-   6,
-   7,
-   3,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   2
+   0
   ]
  ],
- "best_objective_crn": 274.51172529730025,
+ "best_objective_crn": 281.2312447373211,
  "best_elements_crn": [
-  124.0,
-  9.0,
-  171.0,
+  141.0,
+  0.0,
+  172.0,
   6.0,
-  28.998259994853388,
-  0.0044884341489411315
+  31.621804154947007,
+  0.003146860791369232
  ],
  "ga_best_chromosome": [
   [
@@ -89,12 +89,12 @@
  ],
  "ga_best_objective_crn": 282.70299311245935,
  "sa_iterations": 90,
- "unique_evaluations": 421,
- "cache_hits": 377,
+ "unique_evaluations": 238,
+ "cache_hits": 365,
  "seeded": 10,
- "sa_best_objective_crn": 282.70299311245935,
- "polish_passes": 8,
- "polish_moves": 7,
+ "sa_best_objective_crn": 281.9597901828576,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.6,
@@ -108,26 +108,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2792.8381613999954,
- "simulation_s": 2792.6964876999555,
+ "runtime_s": 2316.6832908000215,
+ "simulation_s": 2316.5465583000914,
  "reevaluation": {
-  "objective": 274.38479002557006,
-  "objective_hw": 1.194259784473372,
-  "waiting": 28.877308835671442,
-  "waiting_hw": 1.1932831664431638,
-  "waiting_sd": 19.229541719607926,
-  "delay": 0.0024937299661960104,
-  "delay_hw": 0.0019302088348628406,
-  "staffing_cost": 245.5,
+  "objective": 281.521410881095,
+  "objective_hw": 1.4085770915666405,
+  "waiting": 31.914521076684927,
+  "waiting_hw": 1.4074029282534937,
+  "waiting_sd": 22.6800428315922,
+  "delay": 0.002296601470023399,
+  "delay_hw": 0.0015177209577477088,
+  "staffing_cost": 249.6,
   "hours": [
-   124.0,
-   9.0,
-   171.0,
+   141.0,
+   0.0,
+   172.0,
    6.0
   ],
   "n_reps": 1000,
@@ -136,5 +136,5 @@
  "tag": "w_beta0.6",
  "run": 10,
  "day_name": "Monday",
- "finished_at": "2026-11-24 18:08:33"
+ "finished_at": "2026-12-12 03:42:17"
 }

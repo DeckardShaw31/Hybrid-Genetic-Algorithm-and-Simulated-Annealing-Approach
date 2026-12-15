@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "alpha": 3.0
+ },
+ "job_seed": 4423062211885442852,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   9,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 313.8783125952835,
+ "best_elements_crn": [
+  141.0,
+  0.0,
+  180.0,
+  0.0,
+  28.87228248698894,
+  0.0020100360981841732
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   9,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 320.847009023344,
+ "sa_iterations": 90,
+ "unique_evaluations": 238,
+ "cache_hits": 359,
+ "seeded": 10,
+ "sa_best_objective_crn": 315.040141144353,
+ "polish_passes": 2,
+ "polish_moves": 1,
+ "weights": {
+  "alpha": 3.0,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2531.624120399996,
+ "simulation_s": 2531.334724300046,
+ "reevaluation": {
+  "objective": 314.7715382539211,
+  "objective_hw": 1.4090815323106458,
+  "waiting": 29.760385122788488,
+  "waiting_hw": 1.4073547092746945,
+  "waiting_sd": 22.679265791497635,
+  "delay": 0.003717710377533468,
+  "delay_hw": 0.003459166049926409,
+  "staffing_cost": 285.0,
+  "hours": [
+   141.0,
+   0.0,
+   180.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 4423062211886442855
+ },
+ "tag": "w_alpha3",
+ "run": 7,
+ "day_name": "Friday",
+ "finished_at": "2026-11-24 17:44:32"
+}

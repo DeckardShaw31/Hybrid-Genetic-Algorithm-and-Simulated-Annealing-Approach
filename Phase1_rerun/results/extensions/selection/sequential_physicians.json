@@ -445,7 +445,7 @@
    "plan": [
     7,
     7,
-    3,
+    4,
     0,
     0,
     0,
@@ -454,16 +454,16 @@
     0,
     0,
     0,
-    2
+    0
    ],
-   "objective": 156.4439,
-   "objective_hw": 0.2894,
+   "objective": 160.0236,
+   "objective_hw": 0.3874,
    "candidates": [
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -472,38 +472,18 @@
       0,
       0,
       0,
-      2
+      0
      ],
-     "objective": 156.4439,
-     "objective_hw": 0.2894,
-     "waiting": 15.4411,
-     "delay": 0.0009
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 156.6796,
-     "objective_hw": 0.3616,
-     "waiting": 19.177,
-     "delay": 0.0009
+     "objective": 160.0236,
+     "objective_hw": 0.3874,
+     "waiting": 19.0218,
+     "delay": 0.0006
     },
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -514,16 +494,17 @@
       0,
       1
      ],
-     "objective": 156.7358,
-     "objective_hw": 0.3961,
-     "waiting": 20.2279,
-     "delay": 0.0026
+     "objective": 160.2082,
+     "objective_hw": 0.281,
+     "waiting": 14.7074,
+     "delay": 0.0002
     },
     {
      "plan": [
       6,
       7,
-      3,
+      4,
+      0,
       1,
       0,
       0,
@@ -531,13 +512,32 @@
       0,
       0,
       0,
-      0,
-      2
+      0
      ],
-     "objective": 158.5014,
-     "objective_hw": 0.4044,
-     "waiting": 20.9986,
-     "delay": 0.0009
+     "objective": 160.2657,
+     "objective_hw": 0.4449,
+     "waiting": 22.7642,
+     "delay": 0.0005
+    },
+    {
+     "plan": [
+      6,
+      7,
+      4,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "objective": 160.4503,
+     "objective_hw": 0.4399,
+     "waiting": 22.9488,
+     "delay": 0.0005
     }
    ],
    "reps": 5000,
@@ -547,7 +547,7 @@
    "plan": [
     6,
     7,
-    3,
+    4,
     0,
     1,
     0,
@@ -556,16 +556,16 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 154.2702,
-   "objective_hw": 0.4048,
+   "objective": 158.0617,
+   "objective_hw": 0.4046,
    "candidates": [
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       1,
       0,
@@ -574,18 +574,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.2702,
-     "objective_hw": 0.4048,
-     "waiting": 21.2644,
-     "delay": 0.0019
+     "objective": 158.0617,
+     "objective_hw": 0.4046,
+     "waiting": 20.5609,
+     "delay": 0.0003
     },
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -594,38 +594,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.48,
-     "objective_hw": 0.356,
-     "waiting": 17.9742,
-     "delay": 0.0019
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 154.5117,
-     "objective_hw": 0.3269,
-     "waiting": 17.0095,
-     "delay": 0.0007
+     "objective": 158.267,
+     "objective_hw": 0.3556,
+     "waiting": 17.2663,
+     "delay": 0.0002
     },
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       0,
       1,
@@ -634,52 +614,12 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.5182,
-     "objective_hw": 0.4022,
-     "waiting": 21.5124,
-     "delay": 0.0019
-    },
-    {
-     "plan": [
-      5,
-      7,
-      3,
-      1,
-      0,
-      1,
-      1,
-      0,
-      0,
-      0,
-      0,
-      1
-     ],
-     "objective": 157.4319,
-     "objective_hw": 0.4435,
-     "waiting": 23.426,
-     "delay": 0.002
-    },
-    {
-     "plan": [
-      5,
-      6,
-      3,
-      0,
-      1,
-      1,
-      0,
-      1,
-      0,
-      0,
-      1,
-      1
-     ],
-     "objective": 158.2933,
-     "objective_hw": 0.5073,
-     "waiting": 26.7859,
-     "delay": 0.0025
+     "objective": 158.3078,
+     "objective_hw": 0.4019,
+     "waiting": 20.807,
+     "delay": 0.0003
     }
    ],
    "reps": 5000,
@@ -689,7 +629,7 @@
    "plan": [
     6,
     7,
-    3,
+    4,
     0,
     1,
     0,
@@ -698,16 +638,16 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 154.2331,
-   "objective_hw": 0.4053,
+   "objective": 158.0304,
+   "objective_hw": 0.4047,
    "candidates": [
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       1,
       0,
@@ -716,18 +656,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.2331,
-     "objective_hw": 0.4053,
-     "waiting": 21.2271,
-     "delay": 0.002
+     "objective": 158.0304,
+     "objective_hw": 0.4047,
+     "waiting": 20.5296,
+     "delay": 0.0003
     },
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -736,18 +676,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.4406,
-     "objective_hw": 0.3558,
-     "waiting": 17.9346,
-     "delay": 0.002
+     "objective": 158.2337,
+     "objective_hw": 0.3546,
+     "waiting": 17.2329,
+     "delay": 0.0003
     },
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       0,
       1,
@@ -756,32 +696,12 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.4654,
-     "objective_hw": 0.4028,
-     "waiting": 21.4593,
-     "delay": 0.002
-    },
-    {
-     "plan": [
-      7,
-      7,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 154.6914,
-     "objective_hw": 0.2632,
-     "waiting": 13.6888,
-     "delay": 0.0009
+     "objective": 158.2607,
+     "objective_hw": 0.4019,
+     "waiting": 20.7599,
+     "delay": 0.0003
     }
    ],
    "reps": 5000,
@@ -791,7 +711,7 @@
    "plan": [
     6,
     7,
-    3,
+    4,
     0,
     1,
     0,
@@ -800,16 +720,16 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 154.1302,
-   "objective_hw": 0.403,
+   "objective": 157.9359,
+   "objective_hw": 0.4021,
    "candidates": [
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       1,
       0,
@@ -818,18 +738,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.1302,
-     "objective_hw": 0.403,
-     "waiting": 21.1246,
-     "delay": 0.0019
+     "objective": 157.9359,
+     "objective_hw": 0.4021,
+     "waiting": 20.4352,
+     "delay": 0.0002
     },
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -838,92 +758,12 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.3474,
-     "objective_hw": 0.3542,
-     "waiting": 17.8414,
-     "delay": 0.002
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1
-     ],
-     "objective": 154.3557,
-     "objective_hw": 0.4002,
-     "waiting": 21.35,
-     "delay": 0.0019
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 154.3984,
-     "objective_hw": 0.3252,
-     "waiting": 16.8963,
-     "delay": 0.0007
-    },
-    {
-     "plan": [
-      7,
-      6,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 155.1128,
-     "objective_hw": 0.4276,
-     "waiting": 21.11,
-     "delay": 0.0009
-    },
-    {
-     "plan": [
-      6,
-      6,
-      3,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      2
-     ],
-     "objective": 155.6778,
-     "objective_hw": 0.3881,
-     "waiting": 20.6753,
-     "delay": 0.0008
+     "objective": 158.1525,
+     "objective_hw": 0.3534,
+     "waiting": 17.1517,
+     "delay": 0.0002
     }
    ],
    "reps": 5000,
@@ -933,7 +773,7 @@
    "plan": [
     6,
     7,
-    3,
+    4,
     0,
     1,
     0,
@@ -942,16 +782,16 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 154.1696,
-   "objective_hw": 0.403,
+   "objective": 157.9618,
+   "objective_hw": 0.4022,
    "candidates": [
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       1,
       0,
@@ -960,18 +800,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.1696,
-     "objective_hw": 0.403,
-     "waiting": 21.1635,
-     "delay": 0.002
+     "objective": 157.9618,
+     "objective_hw": 0.4022,
+     "waiting": 20.461,
+     "delay": 0.0003
     },
     {
      "plan": [
       7,
       7,
-      3,
+      4,
       0,
       0,
       0,
@@ -980,38 +820,18 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 154.3916,
-     "objective_hw": 0.3546,
-     "waiting": 17.8856,
-     "delay": 0.002
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 154.4357,
-     "objective_hw": 0.3251,
-     "waiting": 16.9334,
-     "delay": 0.0008
+     "objective": 158.179,
+     "objective_hw": 0.3534,
+     "waiting": 17.1782,
+     "delay": 0.0003
     },
     {
      "plan": [
       6,
       7,
-      3,
+      4,
       0,
       0,
       1,
@@ -1020,12 +840,12 @@
       0,
       0,
       0,
-      2
+      0
      ],
-     "objective": 154.6834,
-     "objective_hw": 0.3215,
-     "waiting": 17.1811,
-     "delay": 0.0008
+     "objective": 158.21,
+     "objective_hw": 0.3996,
+     "waiting": 20.7092,
+     "delay": 0.0003
     }
    ],
    "reps": 5000,
@@ -1044,10 +864,10 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 150.1968,
-   "objective_hw": 0.3348,
+   "objective": 154.0255,
+   "objective_hw": 0.5029,
    "candidates": [
     {
      "plan": [
@@ -1062,92 +882,12 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 150.1968,
-     "objective_hw": 0.3348,
-     "waiting": 17.1931,
-     "delay": 0.0012
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1
-     ],
-     "objective": 150.6593,
-     "objective_hw": 0.4316,
-     "waiting": 22.1555,
-     "delay": 0.0013
-    },
-    {
-     "plan": [
-      7,
-      6,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 150.8866,
-     "objective_hw": 0.3391,
-     "waiting": 16.8853,
-     "delay": 0.0004
-    },
-    {
-     "plan": [
-      6,
-      6,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1
-     ],
-     "objective": 152.254,
-     "objective_hw": 0.4318,
-     "waiting": 21.7492,
-     "delay": 0.0016
-    },
-    {
-     "plan": [
-      5,
-      6,
-      3,
-      0,
-      0,
-      2,
-      0,
-      1,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 152.9775,
-     "objective_hw": 0.3963,
-     "waiting": 21.4764,
-     "delay": 0.0004
+     "objective": 154.0255,
+     "objective_hw": 0.5029,
+     "waiting": 25.5031,
+     "delay": 0.0075
     },
     {
      "plan": [
@@ -1168,6 +908,66 @@
      "objective_hw": 0.3344,
      "waiting": 16.6041,
      "delay": 0.0003
+    },
+    {
+     "plan": [
+      6,
+      7,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "objective": 154.2325,
+     "objective_hw": 0.3976,
+     "waiting": 21.2218,
+     "delay": 0.0036
+    },
+    {
+     "plan": [
+      6,
+      7,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "objective": 154.4907,
+     "objective_hw": 0.5718,
+     "waiting": 30.4683,
+     "delay": 0.0074
+    },
+    {
+     "plan": [
+      6,
+      7,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "objective": 154.5694,
+     "objective_hw": 0.4308,
+     "waiting": 21.5686,
+     "delay": 0.0003
     }
    ],
    "reps": 5000,
@@ -1186,10 +986,10 @@
     0,
     0,
     0,
-    1
+    0
    ],
-   "objective": 150.1066,
-   "objective_hw": 0.3323,
+   "objective": 153.8697,
+   "objective_hw": 0.4999,
    "candidates": [
     {
      "plan": [
@@ -1204,52 +1004,12 @@
       0,
       0,
       0,
-      1
+      0
      ],
-     "objective": 150.1066,
-     "objective_hw": 0.3323,
-     "waiting": 17.1028,
-     "delay": 0.0013
-    },
-    {
-     "plan": [
-      6,
-      7,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1
-     ],
-     "objective": 150.5171,
-     "objective_hw": 0.4265,
-     "waiting": 22.0132,
-     "delay": 0.0013
-    },
-    {
-     "plan": [
-      6,
-      6,
-      3,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-     ],
-     "objective": 150.5701,
-     "objective_hw": 0.4091,
-     "waiting": 20.0689,
-     "delay": 0.0004
+     "objective": 153.8697,
+     "objective_hw": 0.4999,
+     "waiting": 25.3485,
+     "delay": 0.007
     },
     {
      "plan": [
@@ -1270,6 +1030,46 @@
      "objective_hw": 0.332,
      "waiting": 16.5206,
      "delay": 0.0002
+    },
+    {
+     "plan": [
+      6,
+      7,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "objective": 154.1071,
+     "objective_hw": 0.395,
+     "waiting": 21.0963,
+     "delay": 0.0036
+    },
+    {
+     "plan": [
+      6,
+      7,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "objective": 154.2836,
+     "objective_hw": 0.5667,
+     "waiting": 30.2625,
+     "delay": 0.007
     }
    ],
    "reps": 5000,

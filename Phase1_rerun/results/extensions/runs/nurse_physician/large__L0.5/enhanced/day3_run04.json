@@ -19,25 +19,25 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   4,
+   5,
    5,
    2,
    0,
-   1,
    0,
    0,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0
   ],
   [
-   3,
+   4,
    4,
    2,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -47,22 +47,22 @@
    0
   ]
  ],
- "best_objective_crn": 175.95536003298207,
+ "best_objective_crn": 178.45068704221435,
  "best_elements_crn": [
-  70.0,
-  3.0,
-  85.0,
-  6.0,
-  26.138107587032255,
-  0.03908414864994286
+  78.0,
+  0.0,
+  93.0,
+  0.0,
+  25.685101021721454,
+  0.1218620068309637
  ],
  "ga_best_chromosome": [
   [
-   4,
+   5,
    5,
    3,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -72,11 +72,11 @@
    0
   ],
   [
-   3,
+   4,
    4,
    3,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -86,14 +86,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 183.45776446387887,
+ "ga_best_objective_crn": 183.75973063293367,
  "sa_iterations": 90,
- "unique_evaluations": 339,
- "cache_hits": 326,
+ "unique_evaluations": 257,
+ "cache_hits": 369,
  "seeded": 10,
- "sa_best_objective_crn": 180.51313783249282,
- "polish_passes": 4,
- "polish_moves": 3,
+ "sa_best_objective_crn": 183.75973063293367,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1372.3134526000067,
- "simulation_s": 1372.1713215001218,
+ "runtime_s": 1266.157882300031,
+ "simulation_s": 1265.9775355997263,
  "reevaluation": {
-  "objective": 175.03711632388732,
-  "objective_hw": 1.0761983055168571,
-  "waiting": 25.210321134248005,
-  "waiting_hw": 1.0572173754464578,
-  "waiting_sd": 17.03686618528224,
-  "delay": 0.04226506321310752,
-  "delay_hw": 0.014563711906417495,
-  "staffing_cost": 149.7,
+  "objective": 177.0806388183172,
+  "objective_hw": 1.194227965422767,
+  "waiting": 24.3993638638264,
+  "waiting_hw": 1.1511562417836527,
+  "waiting_sd": 18.550673972170014,
+  "delay": 0.09375831816360508,
+  "delay_hw": 0.025551096241645078,
+  "staffing_cost": 152.4,
   "hours": [
-   70.0,
-   3.0,
-   85.0,
-   6.0
+   78.0,
+   0.0,
+   93.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 3926191756652062673
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 4,
  "day_name": "Thursday",
- "finished_at": "2026-11-24 13:18:03"
+ "finished_at": "2026-12-11 23:13:35"
 }

@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 296.6741381150579,
+ "best_objective_crn": 301.8992203069386,
  "best_elements_crn": [
   124.0,
-  3.0,
+  0.0,
   163.0,
-  3.0,
-  34.15934383693668,
-  0.004931426040400213
+  0.0,
+  47.4336419560652,
+  0.021859450291139722
  ],
  "ga_best_chromosome": [
   [
@@ -86,30 +86,48 @@
    1
   ]
  ],
- "ga_best_objective_crn": 306.5124210544675,
+ "ga_best_objective_crn": 307.29081340398767,
  "sa_iterations": 90,
- "unique_evaluations": 332,
- "cache_hits": 332,
+ "unique_evaluations": 293,
+ "cache_hits": 337,
  "seeded": 10,
- "sa_best_objective_crn": 306.5124210544675,
- "polish_passes": 4,
- "polish_moves": 3,
- "runtime_s": 1725.6295014999341,
- "simulation_s": 1725.535184398992,
+ "sa_best_objective_crn": 305.62542760609773,
+ "polish_passes": 3,
+ "polish_moves": 2,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 2092.762491100002,
+ "simulation_s": 2092.616636499879,
  "reevaluation": {
-  "objective": 296.0564268191139,
-  "objective_hw": 1.4468221865607858,
-  "waiting": 33.54620357682387,
-  "waiting_hw": 1.4462478438700093,
-  "waiting_sd": 23.306021598785346,
-  "delay": 0.003407747430011373,
-  "delay_hw": 0.002121687083534639,
-  "staffing_cost": 262.5,
+  "objective": 301.0847646761586,
+  "objective_hw": 1.9612438938118875,
+  "waiting": 46.59808448704091,
+  "waiting_hw": 1.9482844686393717,
+  "waiting_sd": 31.39625071812274,
+  "delay": 0.028893396372564426,
+  "delay_hw": 0.013293705680168386,
+  "staffing_cost": 254.4,
   "hours": [
    124.0,
-   3.0,
+   0.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 471316327928127485
@@ -117,5 +135,5 @@
  "tag": "enhanced",
  "run": 3,
  "day_name": "Sunday",
- "finished_at": "2026-11-09 16:05:03"
+ "finished_at": "2026-12-11 16:36:01"
 }

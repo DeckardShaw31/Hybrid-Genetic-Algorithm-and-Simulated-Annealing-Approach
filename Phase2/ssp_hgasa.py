@@ -1,4 +1,4 @@
-"""HGASA for the Phase-2 staff scheduling problem (manuscript Section 4.2.2).
+"""HGASA for the Phase-2 staff scheduling problem (manuscript Section 5.3 and Appendix B.3 of the online supplement).
 
 Re-implementation of the thesis appendix code ("HGASA Heuristics Algorithm for Staff Scheduling Problem")
 with these corrections:

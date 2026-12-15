@@ -20,23 +20,23 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
    9,
-   4,
-   0,
-   1,
-   0,
+   9,
+   5,
    0,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0,
+   0,
+   0
   ],
   [
    6,
    7,
-   3,
+   4,
    0,
    0,
    1,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 306.56154135655083,
+ "best_objective_crn": 313.9544331116407,
  "best_elements_crn": [
-  124.0,
-  6.0,
-  163.0,
-  6.0,
-  35.84093167327136,
-  0.020101613879904296
+  133.0,
+  3.0,
+  180.0,
+  0.0,
+  32.44051666483128,
+  0.0023194078015650065
  ],
  "ga_best_chromosome": [
   [
@@ -89,12 +89,12 @@
  ],
  "ga_best_objective_crn": 318.65055542122013,
  "sa_iterations": 90,
- "unique_evaluations": 403,
- "cache_hits": 358,
+ "unique_evaluations": 310,
+ "cache_hits": 351,
  "seeded": 10,
- "sa_best_objective_crn": 317.8997618310933,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 318.65055542122013,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3380.1051308999886,
- "simulation_s": 3379.818008599861,
+ "runtime_s": 2045.6487162000267,
+ "simulation_s": 2045.535119300359,
  "reevaluation": {
-  "objective": 304.0921054078917,
-  "objective_hw": 1.473070428565436,
-  "waiting": 33.465590805745805,
-  "waiting_hw": 1.4687668111755112,
-  "waiting_sd": 23.66891067110368,
-  "delay": 0.004419100357645115,
-  "delay_hw": 0.0028400925573103834,
-  "staffing_cost": 270.6,
+  "objective": 311.9466892694163,
+  "objective_hw": 1.3567739720396912,
+  "waiting": 30.429476148979774,
+  "waiting_hw": 1.3527809334336633,
+  "waiting_sd": 21.799819295608746,
+  "delay": 0.0028688534060873306,
+  "delay_hw": 0.0031636979381889927,
+  "staffing_cost": 281.5,
   "hours": [
-   124.0,
-   6.0,
-   163.0,
-   6.0
+   133.0,
+   3.0,
+   180.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 3926191756652062673
@@ -136,5 +136,5 @@
  "tag": "w_delta6",
  "run": 4,
  "day_name": "Thursday",
- "finished_at": "2026-11-25 04:17:40"
+ "finished_at": "2026-12-12 08:27:42"
 }

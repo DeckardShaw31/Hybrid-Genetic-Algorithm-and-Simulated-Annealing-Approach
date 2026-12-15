@@ -33,28 +33,28 @@
    1
   ],
   [
-   8,
-   8,
+   7,
+   9,
    4,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 360.16902652604244,
+ "best_objective_crn": 365.69205839694735,
  "best_elements_crn": [
-  156.0,
+  155.0,
   3.0,
   202.0,
   3.0,
-  34.460585539613625,
-  0.0028136621429141256
+  40.967012031249276,
+  0.008348788566012942
  ],
  "ga_best_chromosome": [
   [
@@ -67,33 +67,33 @@
    0,
    0,
    0,
-   1,
-   1,
-   0
+   0,
+   0,
+   1
   ],
   [
    7,
    8,
    4,
    0,
-   0,
-   1,
    1,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0,
+   0
   ]
  ],
- "ga_best_objective_crn": 369.1128109055796,
+ "ga_best_objective_crn": 370.9420928018546,
  "sa_iterations": 90,
- "unique_evaluations": 416,
- "cache_hits": 310,
+ "unique_evaluations": 296,
+ "cache_hits": 340,
  "seeded": 10,
- "sa_best_objective_crn": 367.42825943260834,
- "polish_passes": 6,
- "polish_moves": 5,
+ "sa_best_objective_crn": 370.9420928018546,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,24 +107,24 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 4257.110667700006,
- "simulation_s": 4256.942802800419,
+ "runtime_s": 2393.764409700001,
+ "simulation_s": 2393.602070400142,
  "reevaluation": {
-  "objective": 358.6671736944237,
-  "objective_hw": 1.353059010290683,
-  "waiting": 32.96210282339513,
-  "waiting_hw": 1.3524860336268523,
-  "waiting_sd": 21.79506703872819,
-  "delay": 0.001690290342832011,
-  "delay_hw": 0.0009633842498270302,
-  "staffing_cost": 325.70000000000005,
+  "objective": 364.2475134458811,
+  "objective_hw": 1.5430294530947086,
+  "waiting": 39.52717045017177,
+  "waiting_hw": 1.5402944438696087,
+  "waiting_sd": 24.821565494095733,
+  "delay": 0.006780998569775482,
+  "delay_hw": 0.0036565712074641435,
+  "staffing_cost": 324.70000000000005,
   "hours": [
-   156.0,
+   155.0,
    3.0,
    202.0,
    3.0
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 3,
  "day_name": "Sunday",
- "finished_at": "2026-11-24 11:21:32"
+ "finished_at": "2026-12-11 22:18:47"
 }

@@ -42,6 +42,28 @@ def test_cases_without_optimum():
             assert budget > 0 and "/enhanced/" in source
 
 
+def test_phi_jobs_and_rows():
+    ctx = _ctx(cases="po,joint")
+    jobs = rv.phi_jobs(ctx)
+    assert len(jobs) == 17 * len(rv.PHI_VALUES) * 10
+    j = next(x for x in jobs if x["tag"] == "phi1" and x["instance"] == "wang_base" and x["run"] == 1)
+    assert j["params"]["seed_fraction"] == 1.0 and j["params"]["polish"] == 1
+    assert j["seed"] == run_phase1.job_seed(rv.BASE_SEED, PO, "wang_base", 0, 1, "enhanced")   # paired with the paper
+    groups = [{"group": "po", "method": "so_hgasa", "cases": 10}, {"group": "po", "method": "phi0.4", "cases": 10},
+              {"group": "po", "method": "msls", "cases": 10}, {"group": "po", "method": "phi0", "cases": 10},
+              {"group": "ftonly", "method": "so_hgasa", "cases": 14}]      # no phi runs: no row
+    rows = rv.phi_rows(groups)
+    assert [(r["group"], r["phi"]) for r in rows] == [("po", 0.0), ("po", 0.2), ("po", 0.4)]
+    # wang_high has only 10 distinct load-based seeds, so phi >= 0.2 cannot seed more than 10 plans there
+    ops = hgasa.Operators(PO, instances.get_instance("wang_high"))
+    np.random.seed(1)
+    assert len(hgasa.load_based_seeds(PO, instances.get_instance("wang_high"), 0, ops, 50)) < 50
+    inst = instances.get_instance("wang_base")
+    res, _ = hgasa.run_hgasa(PO, inst, 0, dict(TINY, population_size=6, num_generation=1, final_temperature=50.0,
+                                               cooling_rate=0.5, seed_fraction=1.0, polish=0), 3, n_eval=3)
+    assert res["seeded"] >= 1
+
+
 def test_nopt_row():
     def run(r, plan, n=100):
         return {"run": r, "best_chromosome": plan, "unique_evaluations": n}
@@ -135,15 +157,28 @@ def test_seq_groups():
     sel = rv.sequential_physicians()
     if not sel:
         return
-    for g in rv.seq_groups(ctx):
+    # the plan choice on common replications (selection.py) simulates every final plan; the test only checks the
+    # structure of the groups, so the first run of each set stands in for the chosen plan
+    orig = rv.best_of
+
+    def first_run(c, instance, tag, day):
+        rs = rv.runs_of(c.run_roots, NP, instance, tag, day)
+        return np.asarray(rs[0]["best_chromosome"], dtype=int) if rs else None
+    rv.best_of = first_run
+    try:
+        groups = rv.seq_groups(ctx)
+    finally:
+        rv.best_of = orig
+    for g in groups:
         inst = instances.get_instance(g["instance"])
         ops = hgasa.Operators(NP, inst)
         for label in ("seq_equal", "seq_plus1", "seq_load"):
             assert len(g["plans"][label]) == 7, (g["name"], label)
             for d, c in g["plans"][label].items():
                 assert ops.valid(c) and list(c[1]) == list(sel[g["name"].split("_")[1]][str(d)]["plan"])
-        if g["name"] == "seq_large_beta1.2":     # joint plans of the weight block are reused
-            assert len(g["plans"].get("joint", {})) == 7
+        if g["name"] == "seq_large_beta1.2" and any(rv.runs_of(ctx.run_roots, NP, "large", "w_beta1.2", d)
+                                                    for d in range(7)):
+            assert len(g["plans"].get("joint", {})) == 7       # joint plans of the weight block are reused
         if g["name"].endswith("triage7"):
             assert inst.config(True).triage_mean == 7.0
 

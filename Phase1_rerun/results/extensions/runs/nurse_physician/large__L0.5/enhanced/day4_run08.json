@@ -21,7 +21,7 @@
   [
    5,
    5,
-   3,
+   2,
    0,
    0,
    0,
@@ -33,28 +33,28 @@
    0
   ],
   [
-   3,
-   3,
+   4,
+   4,
    2,
    0,
    0,
-   1,
-   0,
-   1,
    0,
    0,
    0,
-   1
+   0,
+   0,
+   0,
+   0
   ]
  ],
- "best_objective_crn": 180.65753766540772,
+ "best_objective_crn": 177.4483290711468,
  "best_elements_crn": [
-  63.0,
-  9.0,
-  102.0,
+  78.0,
   0.0,
-  22.513145641394967,
-  0.014797341337571619
+  93.0,
+  0.0,
+  24.68217255646922,
+  0.12205217155918614
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 180.8871619435143,
  "sa_iterations": 90,
- "unique_evaluations": 235,
- "cache_hits": 335,
+ "unique_evaluations": 282,
+ "cache_hits": 346,
  "seeded": 10,
- "sa_best_objective_crn": 180.65753766540772,
- "polish_passes": 1,
- "polish_moves": 0,
+ "sa_best_objective_crn": 180.8871619435143,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,26 +107,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 917.8147964000236,
- "simulation_s": 917.7097054001351,
+ "runtime_s": 1039.3819401999936,
+ "simulation_s": 1039.252652400115,
  "reevaluation": {
-  "objective": 180.957549503838,
-  "objective_hw": 1.1051135310500069,
-  "waiting": 22.82885851155392,
-  "waiting_hw": 1.099390961323415,
-  "waiting_sd": 17.716485869773148,
-  "delay": 0.009563664094688536,
-  "delay_hw": 0.0043447555951942685,
-  "staffing_cost": 158.10000000000002,
+  "objective": 176.68341969443364,
+  "objective_hw": 1.206956200865138,
+  "waiting": 23.9951720042366,
+  "waiting_hw": 1.157632795417214,
+  "waiting_sd": 18.655042458878054,
+  "delay": 0.09608256339900308,
+  "delay_hw": 0.03210893344190342,
+  "staffing_cost": 152.4,
   "hours": [
-   63.0,
-   9.0,
-   102.0,
+   78.0,
+   0.0,
+   93.0,
    0.0
   ],
   "n_reps": 1000,
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 8,
  "day_name": "Friday",
- "finished_at": "2026-11-24 13:12:08"
+ "finished_at": "2026-12-11 23:13:09"
 }

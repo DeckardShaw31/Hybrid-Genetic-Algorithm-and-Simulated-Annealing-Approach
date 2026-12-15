@@ -30,12 +30,12 @@
    0,
    0,
    0,
-   1,
-   0
+   0,
+   1
   ],
   [
    6,
-   6,
+   7,
    3,
    0,
    0,
@@ -44,24 +44,24 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  ],
- "best_objective_crn": 276.93555367328224,
+ "best_objective_crn": 277.2136035674557,
  "best_elements_crn": [
-  117.0,
-  3.0,
+  124.0,
+  0.0,
   156.0,
   3.0,
-  53.92285506839604,
-  0.02470871302808329
+  49.52365883061857,
+  0.017258050715472435
  ],
  "ga_best_chromosome": [
   [
-   9,
-   9,
-   5,
+   8,
+   10,
+   4,
    0,
    0,
    0,
@@ -73,8 +73,8 @@
    0
   ],
   [
-   7,
-   7,
+   6,
+   8,
    4,
    0,
    0,
@@ -87,14 +87,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 296.062319593074,
+ "ga_best_objective_crn": 291.5077580915544,
  "sa_iterations": 90,
- "unique_evaluations": 411,
- "cache_hits": 361,
+ "unique_evaluations": 236,
+ "cache_hits": 335,
  "seeded": 10,
- "sa_best_objective_crn": 294.21808252286166,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 277.2136035674557,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,25 +108,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3376.750515200023,
- "simulation_s": 3376.589896099642,
+ "runtime_s": 2075.14523980004,
+ "simulation_s": 2074.9876254001283,
  "reevaluation": {
-  "objective": 277.27037741539505,
-  "objective_hw": 1.1428293182487304,
-  "waiting": 54.5540653997362,
-  "waiting_hw": 2.2595474396786157,
-  "waiting_sd": 36.41219702130336,
-  "delay": 0.03111490517564797,
-  "delay_hw": 0.013063962500399758,
-  "staffing_cost": 249.9,
+  "objective": 277.6132061610097,
+  "objective_hw": 1.036105704068828,
+  "waiting": 50.271151211558205,
+  "waiting_hw": 2.0507250559718764,
+  "waiting_sd": 33.047062196309604,
+  "delay": 0.025876851743527,
+  "delay_hw": 0.011547080537350983,
+  "staffing_cost": 252.4,
   "hours": [
-   117.0,
-   3.0,
+   124.0,
+   0.0,
    156.0,
    3.0
   ],
@@ -136,5 +136,5 @@
  "tag": "w_gamma0.5",
  "run": 6,
  "day_name": "Saturday",
- "finished_at": "2026-11-24 23:37:57"
+ "finished_at": "2026-12-12 06:30:48"
 }

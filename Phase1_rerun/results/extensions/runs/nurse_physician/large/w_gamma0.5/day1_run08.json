@@ -21,7 +21,7 @@
  "best_chromosome": [
   [
    8,
-   8,
+   9,
    4,
    0,
    0,
@@ -31,11 +31,11 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
-   6,
+   7,
    3,
    0,
    0,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 284.8187304992731,
+ "best_objective_crn": 285.71977872303944,
  "best_elements_crn": [
-  117.0,
-  3.0,
-  156.0,
-  3.0,
-  69.6230276335132,
-  0.035738894172155554
+  124.0,
+  0.0,
+  163.0,
+  0.0,
+  62.42078272752796,
+  0.03646245309182006
  ],
  "ga_best_chromosome": [
   [
@@ -87,14 +87,14 @@
    1
   ]
  ],
- "ga_best_objective_crn": 290.65946891117187,
+ "ga_best_objective_crn": 292.6113790211425,
  "sa_iterations": 90,
- "unique_evaluations": 318,
- "cache_hits": 318,
+ "unique_evaluations": 271,
+ "cache_hits": 329,
  "seeded": 10,
- "sa_best_objective_crn": 290.65946891117187,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 288.3033152684828,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2735.417983899999,
- "simulation_s": 2735.2807506996905,
+ "runtime_s": 1834.0187813999946,
+ "simulation_s": 1833.9035774995573,
  "reevaluation": {
-  "objective": 282.6993370774332,
-  "objective_hw": 1.5428042210613924,
-  "waiting": 65.38988637883396,
-  "waiting_hw": 3.04401583624473,
-  "waiting_sd": 49.05376289912095,
-  "delay": 0.03479796267206749,
-  "delay_hw": 0.01849038966599407,
-  "staffing_cost": 249.9,
+  "objective": 283.85565496358345,
+  "objective_hw": 1.2499324935206015,
+  "waiting": 58.57242050211006,
+  "waiting_hw": 2.4393168731469697,
+  "waiting_sd": 39.30914882453208,
+  "delay": 0.05648157084280288,
+  "delay_hw": 0.024116547722604003,
+  "staffing_cost": 254.4,
   "hours": [
-   117.0,
-   3.0,
-   156.0,
-   3.0
+   124.0,
+   0.0,
+   163.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 382574620834537049
@@ -136,5 +136,5 @@
  "tag": "w_gamma0.5",
  "run": 8,
  "day_name": "Tuesday",
- "finished_at": "2026-11-24 23:04:40"
+ "finished_at": "2026-12-12 06:00:01"
 }

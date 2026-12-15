@@ -61,6 +61,10 @@ class ModelConfig:
     day_start_hour: int = 6
     nurses: bool = False
     triage_mean: float = 5.0              # minutes (nurse extension only)
+    nurse_share: float = 1.0              # share of each consultation for which the nurse is needed (from its start);
+                                          # 1 = the whole consultation (Assumption 2a); below 1 the nurse leaves earlier
+    calendar_rates: bool = False          # True: hour h of simulated day d uses the rates of its calendar day
+                                          # (after midnight: the next day), as in a continuous weekly run
 
 
 def truncated_scale(mean, cap):
@@ -80,7 +84,8 @@ def truncated_scale(mean, cap):
 
 class Patient:
     __slots__ = ("pid", "cat", "arrival", "need_exam", "tests", "t_consult", "t_revisit", "t_triage",
-                 "queue_entry", "first_wait", "revisit_wait", "triage_wait", "event", "kind", "exit")
+                 "queue_entry", "first_wait", "revisit_wait", "triage_wait", "event", "kind", "exit",
+                 "triage_start", "consult_start", "revisit_start")
 
     def __init__(self, pid):
         self.pid = pid
@@ -88,11 +93,14 @@ class Patient:
         self.revisit_wait = None
         self.triage_wait = 0.0
         self.exit = None
+        self.triage_start = self.consult_start = self.revisit_start = None
 
 
 class EDModel:
     """One simulation run. `rates[d][h]`: arrivals per hour on day d at clock hour h.
-    `phys[h]` and `nurse[h]`: staff on duty at clock hour h (repeated every day)."""
+    `phys[h]` and `nurse[h]`: staff on duty at clock hour h (repeated every day). They may also be given per
+    calendar day, `phys[D][h]` (D = 0 for the calendar day on which the run starts, repeated cyclically), which
+    is used by the continuous weekly check of the day decomposition."""
 
     def __init__(self, cfg, rates, phys, nurse=None, rng=None, days=1, occupancy_hours=None):
         self.cfg, self.rates, self.phys, self.nurse, self.days = cfg, rates, phys, nurse, days
@@ -117,6 +125,17 @@ class EDModel:
     # ------------------------------------------------------------------ helpers
     def clock_hour(self, t):
         return int(self.cfg.day_start_hour + math.floor(t + 1e-9)) % 24
+
+    def calendar_day(self, t):
+        """Calendar day of simulation time t (0 = the day on which the run starts at day_start_hour)."""
+        return int(self.cfg.day_start_hour + math.floor(t + 1e-9)) // 24
+
+    def level(self, levels, t):
+        """Staff on duty at time t from 24 hourly values or from per-calendar-day lists of 24 values."""
+        h = self.clock_hour(t)
+        if levels is not None and len(levels) and hasattr(levels[0], "__len__"):
+            return levels[self.calendar_day(t) % len(levels)][h]
+        return levels[h]
 
     def draw_consult(self, which):
         mean = self.cfg.consult_means[which]
@@ -198,9 +217,8 @@ class EDModel:
     def staffing(self):
         t = 0
         while True:
-            h = self.clock_hour(t)
-            self.cap_p = int(self.phys[h])
-            self.cap_n = int(self.nurse[h]) if self.cfg.nurses else 0
+            self.cap_p = int(self.level(self.phys, t))
+            self.cap_n = int(self.level(self.nurse, t)) if self.cfg.nurses else 0
             self.dispatch()
             if self.arrivals_done and self.active == 0:
                 return
@@ -215,10 +233,21 @@ class EDModel:
         yield p.event
         wait = env.now - p.queue_entry
         if kind == "TP":
-            p.first_wait = wait
+            p.first_wait, p.consult_start = wait, env.now
         else:
-            p.revisit_wait = wait
-        yield env.timeout(p.t_consult if kind == "TP" else p.t_revisit)
+            p.revisit_wait, p.revisit_start = wait, env.now
+        duration = p.t_consult if kind == "TP" else p.t_revisit
+        share = self.cfg.nurse_share
+        if self.cfg.nurses and share < 1.0:
+            # the nurse is released after the first share of the consultation; the physician finishes alone
+            yield env.timeout(share * duration)
+            self.busy_n -= 1
+            self.dispatch()
+            yield env.timeout((1.0 - share) * duration)
+            self.busy_p -= 1
+            self.dispatch()
+            return
+        yield env.timeout(duration)
         self.busy_p -= 1
         if self.cfg.nurses:
             self.busy_n -= 1
@@ -231,7 +260,7 @@ class EDModel:
             self.triage_q.append(p)
             self.dispatch()
             yield p.event
-            p.triage_wait = env.now - t0
+            p.triage_wait, p.triage_start = env.now - t0, env.now
             yield env.timeout(p.t_triage)
             self.busy_n -= 1
             self.dispatch()
@@ -254,10 +283,11 @@ class EDModel:
     def arrivals(self):
         env, pid = self.env, 0
         for d in range(self.days):
-            day_rates = self.rates[d % len(self.rates)]
             for i in range(24):
                 h_start = 24 * d + i
-                rate = day_rates[(self.cfg.day_start_hour + i) % 24]
+                hour = self.cfg.day_start_hour + i
+                day_index = d + hour // 24 if self.cfg.calendar_rates else d
+                rate = self.rates[day_index % len(self.rates)][hour % 24]
                 t = h_start
                 while rate > 0:
                     t += self.arr_rng.exponential(1.0 / rate)
@@ -308,6 +338,47 @@ def summarize(model, wait_includes_revisit=True, delay_on="first"):
         basis = first if delay_on == "first" else total
         d += max(basis - wtt[p.cat], 0.0)
     return w, d
+
+
+def service_levels(model, horizon=24.0):
+    """Service measures of one run (not part of the objective).
+
+    Per category (3 = III, 4 = IV): patients, share whose wait for the first consultation (triage wait included) is
+    within the waiting-time target, and mean first and total waits (minutes). Utilization of physicians and nurses:
+    busy time within [0, horizon) divided by the staffed time in that period (staff on duty, hour by hour)."""
+    cfg = model.cfg
+    out = {}
+    for cat, target in ((3, cfg.wtt[0] / 60), (4, cfg.wtt[1] / 60)):
+        ps = [p for p in model.patients if p.cat == cat and p.first_wait is not None]
+        first = [p.triage_wait + p.first_wait for p in ps]
+        total = [f + (p.revisit_wait or 0.0) for f, p in zip(first, ps)]
+        out[f"n_cat{cat}"] = len(ps)
+        out[f"within_target_cat{cat}"] = sum(f <= target + 1e-12 for f in first)
+        out[f"first_wait_min_cat{cat}"] = 60 * sum(first)
+        out[f"total_wait_min_cat{cat}"] = 60 * sum(total)
+
+    def clip(start, length):
+        if start is None:
+            return 0.0
+        return max(0.0, min(start + length, horizon) - min(start, horizon))
+
+    busy_p = busy_n = 0.0
+    for p in model.patients:
+        c1 = clip(p.consult_start, p.t_consult)
+        c2 = clip(p.revisit_start, p.t_revisit)
+        busy_p += c1 + c2
+        if cfg.nurses:
+            share = cfg.nurse_share
+            busy_n += clip(p.consult_start, share * p.t_consult) + clip(p.revisit_start, share * p.t_revisit) \
+                + clip(p.triage_start, p.t_triage)
+    hours = range(int(horizon))
+    cap_p = sum(model.level(model.phys, t) for t in hours)
+    cap_n = sum(model.level(model.nurse, t) for t in hours) if cfg.nurses else 0
+    out["util_physicians"] = busy_p / cap_p if cap_p else 0.0
+    out["util_nurses"] = busy_n / cap_n if cap_n else 0.0
+    out["busy_physician_h"], out["staffed_physician_h"] = busy_p, cap_p
+    out["busy_nurse_h"], out["staffed_nurse_h"] = busy_n, cap_n
+    return out
 
 
 # ---------------------------------------------------------------------- shifts and staffing plans

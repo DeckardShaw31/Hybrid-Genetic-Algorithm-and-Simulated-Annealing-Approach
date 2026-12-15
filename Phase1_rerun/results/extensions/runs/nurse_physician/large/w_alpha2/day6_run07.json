@@ -59,8 +59,8 @@
  ],
  "ga_best_chromosome": [
   [
-   9,
    8,
+   9,
    5,
    0,
    0,
@@ -70,11 +70,11 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
-   7,
    6,
+   7,
    4,
    0,
    0,
@@ -84,17 +84,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 310.98875987433,
+ "ga_best_objective_crn": 304.88527357488664,
  "sa_iterations": 90,
- "unique_evaluations": 278,
- "cache_hits": 352,
+ "unique_evaluations": 219,
+ "cache_hits": 351,
  "seeded": 10,
- "sa_best_objective_crn": 308.13976204875235,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 304.88527357488664,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 2.0,
   "beta": 0.8,
@@ -108,13 +108,13 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2683.959859800001,
- "simulation_s": 2683.800648700155,
+ "runtime_s": 1496.5317684000474,
+ "simulation_s": 1496.4127820002614,
  "reevaluation": {
   "objective": 303.9909326157324,
   "objective_hw": 1.5569346894473068,
@@ -136,5 +136,5 @@
  "tag": "w_alpha2",
  "run": 7,
  "day_name": "Sunday",
- "finished_at": "2026-11-24 16:35:34"
+ "finished_at": "2026-12-12 01:56:06"
 }

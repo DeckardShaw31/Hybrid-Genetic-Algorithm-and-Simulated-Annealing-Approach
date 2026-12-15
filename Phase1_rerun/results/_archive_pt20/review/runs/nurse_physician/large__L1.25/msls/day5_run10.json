@@ -1,0 +1,122 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L1.25",
+ "day": 5,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3723816054083944785,
+ "model": "wang_aligned_v1",
+ "method": "msls",
+ "starts": "seeded",
+ "budget": 258,
+ "best_chromosome": [
+  [
+   10,
+   11,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "best_objective_crn": 360.3439875319282,
+ "best_elements_crn": [
+  156.0,
+  3.0,
+  202.0,
+  3.0,
+  34.63953395284135,
+  0.0014845263622603041
+ ],
+ "unique_evaluations": 258,
+ "cache_hits": 15,
+ "local_searches": 1,
+ "seeded_starts": 1,
+ "seeds_available": 100,
+ "trace": [
+  {
+   "start": 1,
+   "seeded": true,
+   "start_objective": 384.4549,
+   "local_objective": 360.344,
+   "passes": 10,
+   "moves": 9,
+   "new_plans": 258,
+   "budget_exhausted": true
+  }
+ ],
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2082.5232308999402,
+ "simulation_s": 2082.4642818003194,
+ "reevaluation": {
+  "objective": 359.43006578193035,
+  "objective_hw": 1.3560107697208696,
+  "waiting": 33.72507947081801,
+  "waiting_hw": 1.354351198655217,
+  "waiting_sd": 21.825123834747362,
+  "delay": 0.0016621037041001968,
+  "delay_hw": 0.002571482857248738,
+  "staffing_cost": 325.70000000000005,
+  "hours": [
+   156.0,
+   3.0,
+   202.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 3723816054084944788
+ },
+ "tag": "msls",
+ "run": 10,
+ "day_name": "Saturday",
+ "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.25/enhanced/day5_run10.json",
+ "finished_at": "2026-12-02 12:45:56"
+}

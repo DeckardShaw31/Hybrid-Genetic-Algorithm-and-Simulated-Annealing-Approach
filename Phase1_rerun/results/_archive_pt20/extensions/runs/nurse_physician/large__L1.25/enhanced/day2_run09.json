@@ -1,0 +1,139 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L1.25",
+ "day": 2,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 1490995884519672931,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   10,
+   11,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
+ ],
+ "best_objective_crn": 368.94490174185404,
+ "best_elements_crn": [
+  156.0,
+  6.0,
+  202.0,
+  9.0,
+  31.543365183631476,
+  0.0005121860742061628
+ ],
+ "ga_best_chromosome": [
+  [
+   10,
+   10,
+   7,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  [
+   8,
+   8,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 383.4809295474743,
+ "sa_iterations": 90,
+ "unique_evaluations": 530,
+ "cache_hits": 351,
+ "seeded": 10,
+ "sa_best_objective_crn": 383.2001062838998,
+ "polish_passes": 11,
+ "polish_moves": 10,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 5423.489397700003,
+ "simulation_s": 5423.30142770044,
+ "reevaluation": {
+  "objective": 367.58909669573126,
+  "objective_hw": 1.2662105158670693,
+  "waiting": 30.18875196234071,
+  "waiting_hw": 1.2661619287144323,
+  "waiting_sd": 20.403969750589035,
+  "delay": 0.00011491113019519971,
+  "delay_hw": 0.0001611300266025504,
+  "staffing_cost": 337.4,
+  "hours": [
+   156.0,
+   6.0,
+   202.0,
+   9.0
+  ],
+  "n_reps": 1000,
+  "seed": 1490995884520672934
+ },
+ "tag": "enhanced",
+ "run": 9,
+ "day_name": "Wednesday",
+ "finished_at": "2026-11-24 10:52:22"
+}

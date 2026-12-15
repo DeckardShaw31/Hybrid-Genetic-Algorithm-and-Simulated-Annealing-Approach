@@ -20,12 +20,12 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
+   7,
    9,
    4,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -48,23 +48,23 @@
    0
   ]
  ],
- "best_objective_crn": 283.65793999389126,
+ "best_objective_crn": 284.84372560575235,
  "best_elements_crn": [
   124.0,
   0.0,
-  163.0,
-  0.0,
-  58.232924410484294,
-  0.0471592628830392
+  155.0,
+  3.0,
+  66.185454709998,
+  0.050332750251103446
  ],
  "ga_best_chromosome": [
   [
-   8,
+   7,
    9,
-   4,
+   3,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -75,7 +75,7 @@
   [
    6,
    7,
-   4,
+   3,
    0,
    0,
    0,
@@ -84,17 +84,17 @@
    0,
    0,
    0,
-   0
+   1
   ]
  ],
- "ga_best_objective_crn": 288.4209958664106,
+ "ga_best_objective_crn": 291.73965033455767,
  "sa_iterations": 90,
- "unique_evaluations": 272,
- "cache_hits": 325,
+ "unique_evaluations": 326,
+ "cache_hits": 307,
  "seeded": 10,
- "sa_best_objective_crn": 288.4209958664106,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 291.73965033455767,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2262.728581400006,
- "simulation_s": 2262.5948682004237,
+ "runtime_s": 2160.978286700032,
+ "simulation_s": 2160.858696700074,
  "reevaluation": {
-  "objective": 284.40572156860446,
-  "objective_hw": 1.2182302097107722,
-  "waiting": 59.81546543491077,
-  "waiting_hw": 2.4014107939122913,
-  "waiting_sd": 38.698299235291074,
-  "delay": 0.03266295038302899,
-  "delay_hw": 0.013445169819351961,
-  "staffing_cost": 254.4,
+  "objective": 285.4340020509799,
+  "objective_hw": 1.3631137587968183,
+  "waiting": 67.45504721381442,
+  "waiting_hw": 2.6842855050326477,
+  "waiting_sd": 43.256773880604875,
+  "delay": 0.03549281469090664,
+  "delay_hw": 0.01817895842116581,
+  "staffing_cost": 251.60000000000002,
   "hours": [
    124.0,
    0.0,
-   163.0,
-   0.0
+   155.0,
+   3.0
   ],
   "n_reps": 1000,
   "seed": 3958107424575399407
@@ -136,5 +136,5 @@
  "tag": "w_gamma0.5",
  "run": 10,
  "day_name": "Tuesday",
- "finished_at": "2026-11-24 22:57:01"
+ "finished_at": "2026-12-12 06:10:58"
 }

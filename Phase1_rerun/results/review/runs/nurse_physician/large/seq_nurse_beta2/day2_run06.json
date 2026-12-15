@@ -17,7 +17,7 @@
   "fixed_physicians": [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   "beta": 2.0
  },
@@ -50,7 +50,7 @@
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -59,17 +59,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 503.43895632334653,
+ "best_objective_crn": 509.2384701442626,
  "best_elements_crn": [
-  124.0,
-  6.0,
+  133.0,
+  3.0,
   148.0,
   6.0,
-  56.375789182855556,
-  0.021055713496994678
+  57.67605831950667,
+  0.02080394158529691
  ],
  "ga_best_chromosome": [
   [
@@ -89,7 +89,7 @@
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -98,15 +98,15 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 503.43895632334653,
+ "ga_best_objective_crn": 509.2384701442626,
  "sa_iterations": 90,
- "unique_evaluations": 235,
- "cache_hits": 322,
+ "unique_evaluations": 199,
+ "cache_hits": 357,
  "seeded": 10,
- "sa_best_objective_crn": 503.43895632334653,
+ "sa_best_objective_crn": 509.2384701442626,
  "polish_passes": 1,
  "polish_moves": 0,
  "weights": {
@@ -122,25 +122,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1489.7121647000313,
- "simulation_s": 1489.6192457000725,
+ "runtime_s": 1670.387961099972,
+ "simulation_s": 1670.254919999279,
  "reevaluation": {
-  "objective": 503.3329959284806,
-  "objective_hw": 2.613998516392654,
-  "waiting": 56.290852656135876,
-  "waiting_hw": 2.6075356931719864,
-  "waiting_sd": 42.01996458784851,
-  "delay": 0.01404775744827181,
-  "delay_hw": 0.007543427446351163,
-  "staffing_cost": 447.0,
+  "objective": 508.96296062069973,
+  "objective_hw": 2.533725775408242,
+  "waiting": 57.37488901178531,
+  "waiting_hw": 2.52173700085289,
+  "waiting_sd": 40.63733422832064,
+  "delay": 0.02935720297146817,
+  "delay_hw": 0.013993881424100909,
+  "staffing_cost": 451.5,
   "hours": [
-   124.0,
-   6.0,
+   133.0,
+   3.0,
    148.0,
    6.0
   ],
@@ -150,5 +150,5 @@
  "tag": "seq_nurse_beta2",
  "run": 6,
  "day_name": "Wednesday",
- "finished_at": "2026-11-30 17:27:23"
+ "finished_at": "2026-12-12 11:56:12"
 }

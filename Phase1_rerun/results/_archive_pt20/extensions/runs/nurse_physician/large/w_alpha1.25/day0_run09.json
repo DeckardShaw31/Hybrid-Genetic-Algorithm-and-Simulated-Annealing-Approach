@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 0,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "alpha": 1.25
+ },
+ "job_seed": 2790537924613873425,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   9,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   6,
+   7,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ]
+ ],
+ "best_objective_crn": 304.3091185017269,
+ "best_elements_crn": [
+  124.0,
+  9.0,
+  163.0,
+  9.0,
+  29.654738545445223,
+  0.001459985427222655
+ ],
+ "ga_best_chromosome": [
+  [
+   9,
+   9,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 312.8697130755698,
+ "sa_iterations": 90,
+ "unique_evaluations": 395,
+ "cache_hits": 344,
+ "seeded": 10,
+ "sa_best_objective_crn": 312.60712463322375,
+ "polish_passes": 6,
+ "polish_moves": 5,
+ "weights": {
+  "alpha": 1.25,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 3901.2884075000184,
+ "simulation_s": 3901.108703299891,
+ "reevaluation": {
+  "objective": 305.0506575912564,
+  "objective_hw": 1.3534137829953246,
+  "waiting": 30.38779413660218,
+  "waiting_hw": 1.351586487009136,
+  "waiting_sd": 21.78057100819617,
+  "delay": 0.004287818218075323,
+  "delay_hw": 0.002906601376058078,
+  "staffing_cost": 274.65,
+  "hours": [
+   124.0,
+   9.0,
+   163.0,
+   9.0
+  ],
+  "n_reps": 1000,
+  "seed": 2790537924614873428
+ },
+ "tag": "w_alpha1.25",
+ "run": 9,
+ "day_name": "Monday",
+ "finished_at": "2026-11-24 14:41:27"
+}

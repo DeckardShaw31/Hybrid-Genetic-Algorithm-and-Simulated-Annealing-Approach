@@ -20,47 +20,8 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
+   8,
    9,
-   9,
-   5,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   7,
-   7,
-   4,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- ],
- "best_objective_crn": 313.15997791017105,
- "best_elements_crn": [
-  141.0,
-  0.0,
-  180.0,
-  0.0,
-  28.15221349167877,
-  0.0025881394974331686
- ],
- "ga_best_chromosome": [
-  [
-   9,
-   10,
    5,
    0,
    0,
@@ -87,12 +48,51 @@
    0
   ]
  ],
- "ga_best_objective_crn": 315.5698200841321,
+ "best_objective_crn": 313.29316508099635,
+ "best_elements_crn": [
+  133.0,
+  0.0,
+  172.0,
+  0.0,
+  42.68540066250403,
+  0.0025881394974331686
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   8,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   7,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "ga_best_objective_crn": 319.28107113912137,
  "sa_iterations": 90,
- "unique_evaluations": 297,
- "cache_hits": 333,
+ "unique_evaluations": 267,
+ "cache_hits": 359,
  "seeded": 10,
- "sa_best_objective_crn": 315.5698200841321,
+ "sa_best_objective_crn": 315.1985344398234,
  "polish_passes": 3,
  "polish_moves": 2,
  "weights": {
@@ -108,26 +108,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2891.036801499984,
- "simulation_s": 2890.8507943002624,
+ "runtime_s": 2727.141187499976,
+ "simulation_s": 2726.95226279943,
  "reevaluation": {
-  "objective": 312.4884089269473,
-  "objective_hw": 1.2764839400019343,
-  "waiting": 27.483593348338868,
-  "waiting_hw": 1.2757609572177313,
-  "waiting_sd": 20.558656353285432,
-  "delay": 0.0016051928694692395,
-  "delay_hw": 0.0013745592002076053,
-  "staffing_cost": 285.0,
+  "objective": 312.00828709508255,
+  "objective_hw": 1.8601683075597872,
+  "waiting": 41.402497529122904,
+  "waiting_hw": 1.8596965296980836,
+  "waiting_sd": 29.968672155355243,
+  "delay": 0.0019298553198855784,
+  "delay_hw": 0.0014033562741351973,
+  "staffing_cost": 270.6,
   "hours": [
-   141.0,
+   133.0,
    0.0,
-   180.0,
+   172.0,
    0.0
   ],
   "n_reps": 1000,
@@ -136,5 +136,5 @@
  "tag": "w_alpha2",
  "run": 5,
  "day_name": "Friday",
- "finished_at": "2026-11-24 16:19:41"
+ "finished_at": "2026-12-12 02:00:40"
 }

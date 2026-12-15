@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    4,
@@ -47,14 +47,14 @@
    0
   ]
  ],
- "best_objective_crn": 175.71671833890764,
+ "best_objective_crn": 177.8551775345966,
  "best_elements_crn": [
   78.0,
   0.0,
   93.0,
-  3.0,
-  19.591078548005317,
-  0.0418799303007671
+  0.0,
+  25.1042564020785,
+  0.11697371083936306
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 182.65501477403694,
  "sa_iterations": 90,
- "unique_evaluations": 221,
- "cache_hits": 348,
+ "unique_evaluations": 280,
+ "cache_hits": 344,
  "seeded": 10,
- "sa_best_objective_crn": 175.71671833890764,
- "polish_passes": 1,
- "polish_moves": 0,
+ "sa_best_objective_crn": 182.65501477403694,
+ "polish_passes": 3,
+ "polish_moves": 2,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 918.3660518999968,
- "simulation_s": 918.2384345999453,
+ "runtime_s": 911.3268247999949,
+ "simulation_s": 911.2253076003399,
  "reevaluation": {
-  "objective": 176.4284613997178,
-  "objective_hw": 0.9989405253221904,
-  "waiting": 20.286668804494685,
-  "waiting_hw": 0.9716142926986063,
-  "waiting_sd": 15.657388038503854,
-  "delay": 0.04726419840771256,
-  "delay_hw": 0.018069129127660337,
-  "staffing_cost": 156.0,
+  "objective": 178.69780031519343,
+  "objective_hw": 1.3799964641353795,
+  "waiting": 25.854107747811934,
+  "waiting_hw": 1.2857559900852176,
+  "waiting_sd": 20.71972449446023,
+  "delay": 0.14789752246049603,
+  "delay_hw": 0.055577020787459575,
+  "staffing_cost": 152.4,
   "hours": [
    78.0,
    0.0,
    93.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 1467763654525775035
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 6,
  "day_name": "Tuesday",
- "finished_at": "2026-11-24 13:01:08"
+ "finished_at": "2026-12-11 22:59:16"
 }

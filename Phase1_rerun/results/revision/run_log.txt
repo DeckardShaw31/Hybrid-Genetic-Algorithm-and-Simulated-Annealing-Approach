@@ -1,0 +1,280 @@
+[14:35:16] 1/280 nurse_physician medium enhanced day0 run8: Z=179.67 (+/-1.07), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.4 min; ETA 58.7 h
+[14:35:44] 2/280 nurse_physician medium baseline day0 run3: Z=186.80 (+/-1.71), plan=[[5, 4, 2, 0, 0, 0, 1, 1, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.9 min; ETA 30.3 h
+[14:35:56] 3/280 nurse_physician medium enhanced day0 run2: Z=180.53 (+/-1.31), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.1 min; ETA 20.5 h
+[14:35:59] 4/280 nurse_physician medium enhanced day0 run3: Z=180.82 (+/-1.22), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.1 min; ETA 15.3 h
+[14:36:16] 5/280 nurse_physician medium enhanced day0 run7: Z=179.90 (+/-0.99), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.4 min; ETA 12.5 h
+[14:36:29] 6/280 nurse_physician medium enhanced day0 run6: Z=180.91 (+/-1.08), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.6 min; ETA 10.5 h
+[14:36:46] 7/280 nurse_physician medium baseline day1 run3: Z=182.36 (+/-1.23), plan=[[5, 5, 2, 0, 0, 1, 0, 0, 1], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.9 min; ETA 9.2 h
+[14:36:51] 8/280 nurse_physician medium enhanced day1 run3: Z=178.76 (+/-1.17), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 14.0 min; ETA 8.1 h
+[14:36:54] 9/280 nurse_physician medium enhanced day0 run1: Z=179.95 (+/-1.22), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 14.1 min; ETA 7.2 h
+[14:37:05] 10/280 nurse_physician medium baseline day0 run7: Z=188.44 (+/-0.91), plan=[[5, 6, 2, 0, 0, 0, 0, 0, 0], [4, 5, 2, 0, 0, 0, 0, 0, 1]], 14.2 min; ETA 6.5 h
+[14:37:18] 11/280 nurse_physician medium baseline day0 run10: Z=183.06 (+/-0.98), plan=[[5, 6, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 1]], 14.5 min; ETA 6.0 h
+[14:37:37] 12/280 nurse_physician medium enhanced day1 run5: Z=178.05 (+/-1.31), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.8 min; ETA 5.6 h
+[14:40:16] 13/280 nurse_physician medium enhanced day1 run4: Z=177.88 (+/-1.32), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 17.4 min; ETA 6.0 h
+[14:41:22] 14/280 nurse_physician medium baseline day0 run5: Z=186.77 (+/-0.76), plan=[[4, 6, 3, 0, 1, 1, 0, 0, 0], [3, 5, 2, 0, 1, 0, 0, 0, 0]], 18.5 min; ETA 5.9 h
+[14:41:23] 15/280 nurse_physician medium baseline day1 run5: Z=194.16 (+/-1.08), plan=[[4, 6, 3, 1, 0, 1, 0, 0, 0], [3, 5, 3, 0, 0, 0, 0, 0, 0]], 18.4 min; ETA 5.5 h
+[14:41:25] 16/280 nurse_physician medium baseline day0 run8: Z=180.04 (+/-1.54), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 18.5 min; ETA 5.2 h
+[14:41:31] 17/280 nurse_physician medium baseline day0 run1: Z=183.97 (+/-0.91), plan=[[5, 5, 3, 0, 0, 1, 0, 0, 1], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 18.6 min; ETA 4.9 h
+[14:41:35] 18/280 nurse_physician medium baseline day0 run4: Z=186.12 (+/-1.48), plan=[[5, 5, 2, 1, 0, 0, 0, 0, 0], [4, 3, 2, 0, 0, 0, 0, 1, 1]], 18.6 min; ETA 4.6 h
+[14:42:35] 19/280 nurse_physician medium enhanced day0 run9: Z=180.61 (+/-1.00), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.7 min; ETA 4.6 h
+[14:43:09] 20/280 nurse_physician medium baseline day0 run6: Z=183.34 (+/-1.45), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 20.2 min; ETA 4.4 h
+[14:43:11] 21/280 nurse_physician medium baseline day1 run2: Z=185.84 (+/-0.92), plan=[[4, 7, 2, 0, 1, 0, 0, 0, 0], [3, 5, 2, 0, 0, 1, 0, 0, 0]], 20.2 min; ETA 4.2 h
+[14:43:42] 22/280 nurse_physician medium enhanced day1 run2: Z=176.45 (+/-1.35), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 20.8 min; ETA 4.1 h
+[14:43:54] 23/280 nurse_physician medium baseline day1 run4: Z=181.49 (+/-1.30), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 1, 0, 0, 0]], 21.0 min; ETA 4.0 h
+[14:43:55] 24/280 nurse_physician medium enhanced day0 run4: Z=179.86 (+/-1.22), plan=[[4, 5, 3, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 21.0 min; ETA 3.8 h
+[14:44:16] 25/280 nurse_physician medium baseline day0 run2: Z=186.99 (+/-0.80), plan=[[4, 6, 3, 1, 0, 1, 0, 0, 0], [3, 5, 2, 0, 0, 1, 0, 0, 0]], 21.4 min; ETA 3.7 h
+[14:44:41] 26/280 nurse_physician medium baseline day1 run1: Z=184.33 (+/-1.27), plan=[[4, 5, 3, 0, 1, 0, 0, 0, 0], [3, 3, 2, 0, 1, 0, 1, 1, 1]], 21.7 min; ETA 3.6 h
+[14:44:59] 27/280 nurse_physician medium enhanced day1 run1: Z=178.67 (+/-1.61), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 22.1 min; ETA 3.5 h
+[14:46:06] 28/280 nurse_physician medium enhanced day0 run10: Z=180.23 (+/-1.10), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 23.2 min; ETA 3.5 h
+[14:46:25] 29/280 nurse_physician medium enhanced day0 run5: Z=181.32 (+/-1.28), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 23.5 min; ETA 3.4 h
+[14:48:55] 30/280 nurse_physician large baseline day0 run5: Z=341.21 (+/-1.39), plan=[[10, 9, 7, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 26.0 min; ETA 3.6 h
+[14:49:54] 31/280 nurse_physician medium baseline day0 run9: Z=181.42 (+/-0.82), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 27.0 min; ETA 3.6 h
+[14:50:01] 32/280 nurse_physician medium baseline day1 run6: Z=182.48 (+/-1.27), plan=[[4, 6, 2, 0, 0, 1, 1, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 14.2 min; ETA 3.5 h
+[14:50:10] 33/280 nurse_physician large baseline day0 run10: Z=319.29 (+/-1.56), plan=[[8, 8, 5, 0, 1, 0, 0, 1, 0, 0, 1, 1], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 27.2 min; ETA 3.4 h
+[14:50:22] 34/280 nurse_physician medium baseline day1 run8: Z=180.89 (+/-1.07), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 1], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 13.2 min; ETA 3.3 h
+[14:50:40] 35/280 nurse_physician medium enhanced day1 run6: Z=178.31 (+/-1.35), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.6 min; ETA 3.3 h
+[14:50:55] 36/280 nurse_physician large baseline day1 run3: Z=323.61 (+/-1.49), plan=[[9, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [7, 8, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0]], 27.9 min; ETA 3.2 h
+[14:51:31] 37/280 nurse_physician medium baseline day1 run7: Z=192.01 (+/-0.50), plan=[[6, 6, 3, 0, 0, 0, 0, 0, 1], [4, 5, 2, 0, 0, 0, 0, 0, 0]], 14.9 min; ETA 3.2 h
+[14:51:49] 38/280 nurse_physician large baseline day0 run8: Z=320.80 (+/-2.19), plan=[[7, 8, 4, 0, 1, 1, 1, 0, 0, 0, 1, 1], [6, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1]], 28.9 min; ETA 3.1 h
+[14:52:12] 39/280 nurse_physician large baseline day1 run1: Z=321.00 (+/-1.22), plan=[[8, 9, 6, 1, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 29.2 min; ETA 3.0 h
+[14:52:39] 40/280 nurse_physician medium enhanced day1 run7: Z=177.72 (+/-1.44), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 15.8 min; ETA 3.0 h
+[14:53:09] 41/280 nurse_physician medium enhanced day1 run8: Z=179.15 (+/-1.37), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 15.7 min; ETA 3.0 h
+[14:53:15] 42/280 nurse_physician large enhanced day0 run8: Z=317.31 (+/-1.66), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 30.3 min; ETA 2.9 h
+[14:53:23] 43/280 nurse_physician large baseline day1 run5: Z=319.19 (+/-1.59), plan=[[9, 10, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 8, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0]], 30.4 min; ETA 2.8 h
+[14:53:29] 44/280 nurse_physician large baseline day1 run4: Z=319.97 (+/-1.50), plan=[[8, 10, 5, 0, 1, 0, 0, 0, 0, 1, 0, 0], [6, 8, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 30.5 min; ETA 2.8 h
+[14:54:29] 45/280 nurse_physician large enhanced day0 run7: Z=316.66 (+/-1.43), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 31.5 min; ETA 2.8 h
+[14:55:16] 46/280 nurse_physician large baseline day0 run2: Z=333.52 (+/-1.76), plan=[[7, 10, 4, 0, 1, 1, 0, 1, 1, 0, 0, 1], [5, 9, 3, 1, 1, 1, 0, 0, 0, 0, 0, 0]], 32.3 min; ETA 2.8 h
+[14:57:41] 47/280 nurse_physician large enhanced day1 run2: Z=312.32 (+/-1.44), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 34.7 min; ETA 2.9 h
+[14:57:58] 48/280 nurse_physician medium baseline day1 run9: Z=181.30 (+/-1.00), plan=[[5, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 16.4 min; ETA 2.8 h
+[15:00:33] 49/280 nurse_physician medium enhanced day1 run9: Z=178.24 (+/-1.30), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.0 min; ETA 3.0 h
+[15:01:41] 50/280 nurse_physician medium baseline day2 run1: Z=178.20 (+/-1.25), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 17.8 min; ETA 3.0 h
+[15:01:48] 51/280 nurse_physician large enhanced day0 run10: Z=317.20 (+/-1.71), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 38.7 min; ETA 2.9 h
+[15:02:14] 52/280 nurse_physician medium baseline day1 run10: Z=184.41 (+/-1.45), plan=[[4, 5, 2, 0, 1, 0, 1, 0, 1], [3, 3, 2, 0, 0, 0, 1, 0, 1]], 20.5 min; ETA 2.9 h
+[15:02:31] 53/280 nurse_physician large enhanced day1 run5: Z=313.51 (+/-1.44), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 39.5 min; ETA 2.8 h
+[15:03:06] 54/280 nurse_physician large baseline day1 run7: Z=315.46 (+/-1.51), plan=[[8, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 1, 0, 1, 0, 0, 0, 0, 0, 0]], 26.9 min; ETA 2.8 h
+[15:03:16] 55/280 nurse_physician medium enhanced day2 run1: Z=178.20 (+/-1.25), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.2 min; ETA 2.8 h
+[15:03:55] 56/280 nurse_physician large baseline day1 run2: Z=322.38 (+/-1.76), plan=[[9, 10, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0]], 40.8 min; ETA 2.8 h
+[15:04:14] 57/280 nurse_physician medium baseline day2 run2: Z=178.35 (+/-1.21), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 19.4 min; ETA 2.7 h
+[15:04:39] 58/280 nurse_physician large enhanced day0 run1: Z=316.14 (+/-1.21), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 1], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 41.7 min; ETA 2.7 h
+[15:04:49] 59/280 nurse_physician medium enhanced day1 run10: Z=177.98 (+/-1.11), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 22.1 min; ETA 2.6 h
+[15:05:14] 60/280 nurse_physician medium baseline day2 run3: Z=182.54 (+/-0.86), plan=[[5, 6, 2, 0, 0, 0, 0, 0, 0], [4, 5, 2, 0, 0, 0, 0, 0, 0]], 16.2 min; ETA 2.6 h
+[15:05:14] 61/280 nurse_physician medium enhanced day2 run5: Z=178.10 (+/-1.55), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 12.9 min; ETA 2.5 h
+[15:05:18] 62/280 nurse_physician medium baseline day2 run4: Z=182.76 (+/-1.15), plan=[[4, 5, 2, 0, 1, 0, 1, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 1]], 14.8 min; ETA 2.5 h
+[15:05:20] 63/280 nurse_physician large baseline day1 run9: Z=317.36 (+/-1.91), plan=[[7, 10, 4, 0, 1, 1, 1, 0, 0, 0, 0, 0], [6, 8, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 27.5 min; ETA 2.5 h
+[15:05:40] 64/280 nurse_physician medium baseline day2 run5: Z=178.67 (+/-1.43), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.7 min; ETA 2.4 h
+[15:05:54] 65/280 nurse_physician large enhanced day0 run3: Z=316.46 (+/-1.72), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 42.8 min; ETA 2.4 h
+[15:06:19] 66/280 nurse_physician medium enhanced day2 run2: Z=180.38 (+/-1.62), plan=[[4, 4, 2, 0, 0, 1, 0, 1, 1], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 21.2 min; ETA 2.4 h
+[15:06:25] 67/280 nurse_physician large baseline day0 run7: Z=327.31 (+/-2.06), plan=[[8, 9, 4, 1, 0, 0, 0, 1, 1, 0, 0, 0], [6, 7, 4, 0, 0, 0, 1, 0, 0, 0, 0, 0]], 43.3 min; ETA 2.3 h
+[15:06:44] 68/280 nurse_physician medium enhanced day2 run6: Z=178.55 (+/-1.49), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.3 min; ETA 2.3 h
+[15:06:46] 69/280 nurse_physician large enhanced day0 run6: Z=315.32 (+/-1.55), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 43.7 min; ETA 2.2 h
+[15:07:06] 70/280 nurse_physician large enhanced day0 run2: Z=316.91 (+/-1.84), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 44.0 min; ETA 2.2 h
+[15:07:07] 71/280 nurse_physician medium enhanced day2 run4: Z=183.66 (+/-1.83), plan=[[4, 4, 2, 0, 0, 1, 0, 1, 1], [3, 3, 2, 0, 0, 1, 0, 1, 1]], 16.3 min; ETA 2.2 h
+[15:07:11] 72/280 nurse_physician large baseline day1 run6: Z=316.59 (+/-1.86), plan=[[8, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 44.1 min; ETA 2.1 h
+[15:08:03] 73/280 nurse_physician large enhanced day1 run3: Z=312.73 (+/-1.54), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 44.9 min; ETA 2.1 h
+[15:08:20] 74/280 nurse_physician medium baseline day2 run6: Z=180.84 (+/-1.37), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 1]], 15.0 min; ETA 2.1 h
+[15:08:41] 75/280 nurse_physician large baseline day0 run6: Z=320.68 (+/-2.03), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 45.6 min; ETA 2.1 h
+[15:09:00] 76/280 nurse_physician medium baseline day2 run7: Z=181.15 (+/-1.09), plan=[[5, 5, 2, 0, 1, 0, 0, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.6 min; ETA 2.1 h
+[15:09:15] 77/280 nurse_physician medium enhanced day2 run3: Z=178.30 (+/-1.37), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.2 min; ETA 2.0 h
+[15:09:16] 78/280 nurse_physician large baseline day1 run8: Z=327.41 (+/-1.16), plan=[[8, 8, 5, 0, 1, 0, 0, 0, 2, 0, 1, 1], [6, 7, 5, 0, 0, 1, 0, 0, 0, 1, 0, 0]], 32.2 min; ETA 2.0 h
+[15:09:37] 79/280 nurse_physician large baseline day0 run3: Z=331.71 (+/-2.12), plan=[[9, 8, 4, 0, 1, 0, 0, 0, 0, 0, 3, 0], [7, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 46.5 min; ETA 2.0 h
+[15:09:52] 80/280 nurse_physician large enhanced day1 run8: Z=311.88 (+/-1.48), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 32.8 min; ETA 2.0 h
+[15:10:17] 81/280 nurse_physician large baseline day0 run4: Z=333.36 (+/-1.13), plan=[[9, 10, 5, 0, 0, 0, 0, 0, 1, 0, 0, 0], [6, 7, 5, 1, 0, 2, 0, 0, 0, 0, 0, 0]], 47.2 min; ETA 2.0 h
+[15:10:52] 82/280 nurse_physician large baseline day0 run9: Z=322.74 (+/-1.87), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 1, 0, 1, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 47.8 min; ETA 1.9 h
+[15:12:13] 83/280 nurse_physician medium enhanced day2 run7: Z=177.97 (+/-1.34), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.4 min; ETA 2.0 h
+[15:12:56] 84/280 nurse_physician large baseline day0 run1: Z=318.22 (+/-1.74), plan=[[8, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 49.8 min; ETA 2.0 h
+[15:14:29] 85/280 nurse_physician large enhanced day0 run9: Z=317.59 (+/-1.78), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 8, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 51.4 min; ETA 2.0 h
+[15:14:42] 86/280 nurse_physician large enhanced day1 run6: Z=312.60 (+/-1.62), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1]], 39.2 min; ETA 2.0 h
+[15:15:32] 87/280 nurse_physician large enhanced day1 run4: Z=313.15 (+/-1.60), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 52.5 min; ETA 2.0 h
+[15:16:07] 88/280 nurse_physician large enhanced day0 run5: Z=316.55 (+/-1.21), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 53.0 min; ETA 1.9 h
+[15:17:00] 89/280 nurse_physician large baseline day2 run4: Z=319.00 (+/-1.25), plan=[[8, 10, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0], [6, 8, 4, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 26.8 min; ETA 1.9 h
+[15:17:27] 90/280 nurse_physician large enhanced day1 run1: Z=313.44 (+/-1.57), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 54.4 min; ETA 1.9 h
+[15:18:00] 91/280 nurse_physician medium baseline day2 run9: Z=181.93 (+/-1.59), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 3, 2, 0, 1, 0, 0, 1, 1]], 14.8 min; ETA 1.9 h
+[15:18:42] 92/280 nurse_physician medium enhanced day3 run1: Z=178.69 (+/-1.46), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.3 min; ETA 1.9 h
+[15:18:57] 93/280 nurse_physician large enhanced day2 run1: Z=314.66 (+/-1.43), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 35.4 min; ETA 1.9 h
+[15:19:22] 94/280 nurse_physician large enhanced day0 run4: Z=316.80 (+/-1.42), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 1], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 56.2 min; ETA 1.9 h
+[15:19:25] 95/280 nurse_physician large enhanced day1 run7: Z=311.60 (+/-1.37), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 42.9 min; ETA 1.8 h
+[15:19:38] 96/280 nurse_physician medium baseline day2 run10: Z=178.87 (+/-1.23), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 1], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 14.9 min; ETA 1.8 h
+[15:19:44] 97/280 nurse_physician medium enhanced day3 run3: Z=178.55 (+/-0.99), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.5 min; ETA 1.8 h
+[15:20:10] 98/280 nurse_physician large baseline day2 run1: Z=319.48 (+/-2.18), plan=[[8, 11, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 36.6 min; ETA 1.8 h
+[15:20:18] 99/280 nurse_physician large baseline day1 run10: Z=322.23 (+/-1.17), plan=[[9, 8, 5, 0, 1, 0, 0, 0, 1, 0, 1, 1], [7, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0, 2]], 38.6 min; ETA 1.8 h
+[15:20:41] 100/280 nurse_physician medium baseline day3 run1: Z=183.63 (+/-1.09), plan=[[4, 6, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 1, 0, 1]], 15.2 min; ETA 1.7 h
+[15:21:42] 101/280 nurse_physician medium baseline day2 run8: Z=182.83 (+/-1.47), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 5, 2, 0, 0, 0, 0, 0, 0]], 19.9 min; ETA 1.7 h
+[15:21:49] 102/280 nurse_physician large enhanced day1 run9: Z=314.57 (+/-1.51), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 41.2 min; ETA 1.7 h
+[15:22:30] 103/280 nurse_physician medium enhanced day2 run10: Z=177.86 (+/-1.40), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 17.5 min; ETA 1.7 h
+[15:22:34] 104/280 nurse_physician medium baseline day3 run5: Z=186.76 (+/-0.67), plan=[[5, 6, 3, 0, 1, 0, 0, 0, 0], [3, 5, 2, 0, 1, 0, 0, 0, 0]], 13.2 min; ETA 1.7 h
+[15:22:39] 105/280 nurse_physician large baseline day2 run5: Z=318.27 (+/-1.77), plan=[[8, 8, 4, 0, 0, 1, 0, 0, 0, 1, 0, 1], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 1, 0]], 31.5 min; ETA 1.7 h
+[15:22:48] 106/280 nurse_physician large baseline day2 run7: Z=327.65 (+/-1.19), plan=[[7, 8, 6, 1, 1, 1, 1, 1, 0, 0, 0, 1], [6, 7, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 29.1 min; ETA 1.6 h
+[15:22:58] 107/280 nurse_physician large baseline day2 run6: Z=322.67 (+/-2.34), plan=[[7, 8, 5, 0, 1, 1, 1, 0, 0, 0, 1, 0], [5, 7, 3, 0, 1, 1, 0, 1, 0, 0, 0, 0]], 30.1 min; ETA 1.6 h
+[15:23:07] 108/280 nurse_physician medium baseline day3 run4: Z=182.53 (+/-0.94), plan=[[4, 5, 3, 0, 0, 1, 1, 0, 0], [3, 4, 2, 0, 0, 1, 1, 0, 0]], 14.7 min; ETA 1.6 h
+[15:23:27] 109/280 nurse_physician medium enhanced day2 run8: Z=177.66 (+/-1.24), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 21.5 min; ETA 1.6 h
+[15:23:49] 110/280 nurse_physician large enhanced day2 run7: Z=314.44 (+/-1.65), plan=[[8, 10, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 29.1 min; ETA 1.6 h
+[15:25:46] 111/280 nurse_physician medium enhanced day2 run9: Z=178.31 (+/-1.32), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 22.4 min; ETA 1.6 h
+[15:26:21] 112/280 nurse_physician large enhanced day2 run5: Z=313.02 (+/-1.58), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 34.6 min; ETA 1.6 h
+[15:26:22] 113/280 nurse_physician medium enhanced day3 run6: Z=177.53 (+/-1.30), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 14.1 min; ETA 1.6 h
+[15:27:02] 114/280 nurse_physician large baseline day2 run2: Z=320.84 (+/-1.77), plan=[[8, 10, 4, 0, 0, 0, 0, 0, 1, 1, 0, 0], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 1, 0]], 42.7 min; ETA 1.6 h
+[15:27:16] 115/280 nurse_physician medium baseline day3 run2: Z=178.20 (+/-1.21), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 20.8 min; ETA 1.5 h
+[15:27:48] 116/280 nurse_physician large enhanced day2 run6: Z=312.04 (+/-1.45), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 34.4 min; ETA 1.5 h
+[15:27:53] 117/280 nurse_physician medium baseline day3 run7: Z=178.01 (+/-1.39), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.1 min; ETA 1.5 h
+[15:28:03] 118/280 nurse_physician medium baseline day3 run6: Z=178.04 (+/-1.44), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 17.0 min; ETA 1.5 h
+[15:28:36] 119/280 nurse_physician large enhanced day2 run4: Z=311.06 (+/-1.64), plan=[[8, 9, 4, 0, 1, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 38.2 min; ETA 1.5 h
+[15:28:51] 120/280 nurse_physician medium baseline day3 run3: Z=178.55 (+/-0.99), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 21.6 min; ETA 1.5 h
+[15:29:27] 121/280 nurse_physician medium enhanced day3 run8: Z=178.01 (+/-1.40), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 11.3 min; ETA 1.5 h
+[15:30:01] 122/280 nurse_physician medium enhanced day3 run2: Z=178.97 (+/-1.49), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 23.4 min; ETA 1.5 h
+[15:30:54] 123/280 nurse_physician large baseline day2 run3: Z=318.99 (+/-1.92), plan=[[7, 9, 5, 0, 1, 1, 1, 0, 0, 0, 0, 0], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 44.5 min; ETA 1.5 h
+[15:31:29] 124/280 nurse_physician medium enhanced day3 run5: Z=178.71 (+/-1.41), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 21.7 min; ETA 1.4 h
+[15:32:38] 125/280 nurse_physician large enhanced day2 run3: Z=312.54 (+/-1.62), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 45.9 min; ETA 1.4 h
+[15:33:06] 126/280 nurse_physician large baseline day3 run3: Z=313.96 (+/-1.58), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 1, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 26.1 min; ETA 1.4 h
+[15:33:19] 127/280 nurse_physician medium enhanced day3 run7: Z=178.51 (+/-0.94), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 17.7 min; ETA 1.4 h
+[15:33:32] 128/280 nurse_physician medium enhanced day3 run4: Z=178.57 (+/-1.46), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 24.7 min; ETA 1.4 h
+[15:33:58] 129/280 nurse_physician medium enhanced day3 run9: Z=177.73 (+/-1.32), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.4 min; ETA 1.4 h
+[15:34:20] 130/280 nurse_physician medium baseline day3 run8: Z=180.36 (+/-1.27), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 1]], 16.7 min; ETA 1.4 h
+[15:36:14] 131/280 nurse_physician medium enhanced day4 run2: Z=176.61 (+/-1.15), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.1 min; ETA 1.4 h
+[15:36:39] 132/280 nurse_physician large baseline day3 run1: Z=314.93 (+/-1.43), plan=[[9, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 31.1 min; ETA 1.4 h
+[15:37:02] 133/280 nurse_physician medium baseline day3 run9: Z=178.54 (+/-1.17), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 1], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 17.5 min; ETA 1.4 h
+[15:37:04] 134/280 nurse_physician medium baseline day4 run3: Z=190.90 (+/-1.33), plan=[[4, 7, 3, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 1]], 13.1 min; ETA 1.4 h
+[15:37:42] 135/280 nurse_physician large baseline day3 run5: Z=320.48 (+/-2.18), plan=[[8, 9, 4, 0, 1, 0, 0, 1, 0, 1, 0, 0], [5, 7, 3, 1, 0, 1, 1, 0, 0, 0, 0, 0]], 28.5 min; ETA 1.3 h
+[15:37:43] 136/280 nurse_physician medium baseline day4 run2: Z=184.76 (+/-1.47), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 1], [2, 4, 2, 1, 0, 1, 1, 0, 0]], 14.8 min; ETA 1.3 h
+[15:37:54] 137/280 nurse_physician large baseline day3 run2: Z=319.15 (+/-1.90), plan=[[7, 8, 4, 0, 1, 1, 1, 0, 0, 0, 1, 1], [6, 8, 3, 0, 1, 0, 0, 0, 0, 0, 1, 0]], 32.0 min; ETA 1.3 h
+[15:38:09] 138/280 nurse_physician large enhanced day3 run1: Z=311.76 (+/-1.58), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 32.7 min; ETA 1.3 h
+[15:38:19] 139/280 nurse_physician large baseline day2 run8: Z=316.06 (+/-2.07), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 1, 0, 0, 1, 0, 0, 0, 0]], 40.1 min; ETA 1.3 h
+[15:39:03] 140/280 nurse_physician large enhanced day1 run10: Z=311.61 (+/-1.60), plan=[[8, 9, 4, 0, 1, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 57.2 min; ETA 1.3 h
+[15:39:46] 141/280 nurse_physician medium baseline day4 run1: Z=186.84 (+/-1.46), plan=[[4, 4, 3, 0, 0, 1, 1, 1, 1], [3, 3, 2, 0, 0, 0, 1, 0, 1]], 17.8 min; ETA 1.3 h
+[15:39:58] 142/280 nurse_physician medium baseline day3 run10: Z=186.64 (+/-0.66), plan=[[5, 6, 3, 0, 1, 0, 0, 0, 0], [3, 5, 2, 0, 0, 1, 0, 0, 0]], 19.6 min; ETA 1.3 h
+[15:40:02] 143/280 nurse_physician medium enhanced day3 run10: Z=178.81 (+/-1.44), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.6 min; ETA 1.2 h
+[15:41:04] 144/280 nurse_physician large enhanced day2 run2: Z=312.70 (+/-1.50), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 56.4 min; ETA 1.2 h
+[15:41:31] 145/280 nurse_physician medium enhanced day4 run1: Z=177.97 (+/-0.88), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 18.9 min; ETA 1.2 h
+[15:42:12] 146/280 nurse_physician large baseline day2 run9: Z=314.95 (+/-2.20), plan=[[8, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 39.6 min; ETA 1.2 h
+[15:42:13] 147/280 nurse_physician large baseline day3 run6: Z=326.97 (+/-2.41), plan=[[6, 9, 5, 0, 1, 1, 1, 0, 0, 0, 0, 0], [5, 8, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 32.1 min; ETA 1.2 h
+[15:43:39] 148/280 nurse_physician large baseline day2 run10: Z=325.30 (+/-1.05), plan=[[8, 9, 6, 1, 1, 0, 0, 0, 0, 0, 1, 0], [6, 7, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 39.4 min; ETA 1.2 h
+[15:45:02] 149/280 nurse_physician medium enhanced day4 run5: Z=177.72 (+/-1.57), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 16.3 min; ETA 1.2 h
+[15:45:08] 150/280 nurse_physician medium enhanced day4 run3: Z=178.42 (+/-1.33), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 19.2 min; ETA 1.2 h
+[15:46:11] 151/280 nurse_physician large baseline day3 run10: Z=315.62 (+/-1.86), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 8, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 26.3 min; ETA 1.2 h
+[15:46:29] 152/280 nurse_physician medium baseline day4 run4: Z=184.89 (+/-0.69), plan=[[4, 6, 3, 0, 1, 1, 1, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.3 min; ETA 1.2 h
+[15:46:36] 153/280 nurse_physician medium baseline day4 run7: Z=179.68 (+/-1.30), plan=[[4, 6, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.4 min; ETA 1.2 h
+[15:46:44] 154/280 nurse_physician large baseline day3 run4: Z=317.82 (+/-1.85), plan=[[8, 9, 4, 0, 0, 1, 1, 0, 0, 0, 0, 0], [7, 6, 3, 0, 0, 0, 0, 0, 1, 0, 0, 2]], 39.2 min; ETA 1.1 h
+[15:47:49] 155/280 nurse_physician medium baseline day4 run5: Z=179.92 (+/-1.82), plan=[[4, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 19.6 min; ETA 1.1 h
+[15:48:13] 156/280 nurse_physician large baseline day4 run3: Z=330.99 (+/-1.84), plan=[[7, 9, 4, 1, 0, 2, 1, 0, 1, 1, 0, 1], [5, 7, 3, 1, 0, 1, 0, 1, 1, 0, 1, 0]], 24.9 min; ETA 1.1 h
+[15:48:53] 157/280 nurse_physician large enhanced day3 run8: Z=313.61 (+/-1.52), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 31.7 min; ETA 1.1 h
+[15:48:57] 158/280 nurse_physician large enhanced day2 run9: Z=313.31 (+/-1.65), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 46.2 min; ETA 1.1 h
+[15:49:27] 159/280 nurse_physician large enhanced day4 run2: Z=311.89 (+/-1.58), plan=[[9, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 26.6 min; ETA 1.1 h
+[15:49:38] 160/280 nurse_physician medium baseline day4 run6: Z=180.71 (+/-0.97), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.5 min; ETA 1.1 h
+[15:49:41] 161/280 nurse_physician medium baseline day4 run9: Z=180.09 (+/-1.14), plan=[[4, 6, 2, 0, 1, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.5 min; ETA 1.1 h
+[15:49:46] 162/280 nurse_physician medium enhanced day4 run8: Z=178.65 (+/-1.40), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.4 min; ETA 1.1 h
+[15:50:37] 163/280 nurse_physician medium enhanced day4 run4: Z=177.07 (+/-1.19), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 23.2 min; ETA 1.1 h
+[15:51:11] 164/280 nurse_physician large enhanced day2 run10: Z=311.39 (+/-1.80), plan=[[8, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 46.7 min; ETA 1.0 h
+[15:51:23] 165/280 nurse_physician large baseline day3 run9: Z=333.97 (+/-1.32), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 1, 1, 2, 1], [6, 7, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]], 32.5 min; ETA 1.0 h
+[15:51:33] 166/280 nurse_physician medium enhanced day4 run6: Z=177.70 (+/-1.53), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 20.5 min; ETA 1.0 h
+[15:51:41] 167/280 nurse_physician medium baseline day4 run10: Z=184.34 (+/-1.11), plan=[[4, 5, 4, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.4 min; ETA 1.0 h
+[15:51:45] 168/280 nurse_physician medium enhanced day4 run9: Z=177.49 (+/-1.28), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 13.9 min; ETA 1.0 h
+[15:52:28] 169/280 nurse_physician large baseline day4 run2: Z=312.01 (+/-1.34), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 1], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 29.7 min; ETA 1.0 h
+[15:53:15] 170/280 nurse_physician large baseline day4 run1: Z=323.19 (+/-2.14), plan=[[6, 9, 5, 1, 1, 1, 1, 0, 0, 0, 1, 0], [5, 7, 3, 1, 0, 1, 1, 0, 0, 0, 0, 0]], 32.4 min; ETA 1.0 h
+[15:53:48] 171/280 nurse_physician large baseline day4 run4: Z=323.17 (+/-1.69), plan=[[8, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [7, 8, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1]], 27.2 min; ETA 1.0 h
+[15:53:52] 172/280 nurse_physician medium enhanced day4 run7: Z=178.66 (+/-0.94), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 20.4 min; ETA 1.0 h
+[15:54:18] 173/280 nurse_physician medium baseline day4 run8: Z=183.86 (+/-1.34), plan=[[5, 6, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 1]], 19.9 min; ETA 0.9 h
+[15:55:08] 174/280 nurse_physician medium enhanced day5 run2: Z=172.31 (+/-1.04), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.8 min; ETA 0.9 h
+[15:55:34] 175/280 nurse_physician large enhanced day4 run5: Z=312.10 (+/-1.35), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 27.5 min; ETA 0.9 h
+[15:56:24] 176/280 nurse_physician large enhanced day3 run3: Z=312.91 (+/-1.87), plan=[[8, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 49.3 min; ETA 0.9 h
+[15:56:25] 177/280 nurse_physician large enhanced day4 run4: Z=313.92 (+/-1.53), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 29.8 min; ETA 0.9 h
+[15:56:48] 178/280 nurse_physician large baseline day3 run8: Z=320.54 (+/-1.62), plan=[[7, 9, 5, 1, 1, 1, 1, 0, 0, 1, 0, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 40.3 min; ETA 0.9 h
+[15:57:23] 179/280 nurse_physician large baseline day4 run5: Z=313.41 (+/-1.47), plan=[[8, 8, 5, 0, 1, 0, 0, 0, 0, 0, 1, 1], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 29.4 min; ETA 0.9 h
+[15:57:31] 180/280 nurse_physician medium enhanced day4 run10: Z=177.77 (+/-1.38), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 19.1 min; ETA 0.9 h
+[15:58:16] 181/280 nurse_physician large enhanced day3 run10: Z=312.80 (+/-1.52), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 38.3 min; ETA 0.9 h
+[15:58:17] 182/280 nurse_physician large enhanced day3 run5: Z=313.08 (+/-1.40), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 48.8 min; ETA 0.9 h
+[15:58:28] 183/280 nurse_physician large enhanced day3 run4: Z=311.94 (+/-1.35), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 50.1 min; ETA 0.8 h
+[15:58:35] 184/280 nurse_physician large enhanced day4 run6: Z=312.49 (+/-1.38), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 28.9 min; ETA 0.8 h
+[15:59:07] 185/280 nurse_physician medium enhanced day5 run3: Z=172.86 (+/-1.63), plan=[[4, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 0]], 12.8 min; ETA 0.8 h
+[16:00:10] 186/280 nurse_physician large enhanced day3 run6: Z=313.01 (+/-1.54), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 49.6 min; ETA 0.8 h
+[16:00:24] 187/280 nurse_physician medium baseline day5 run1: Z=184.67 (+/-0.75), plan=[[5, 7, 2, 0, 0, 0, 0, 0, 0], [4, 5, 2, 0, 0, 0, 0, 0, 0]], 20.2 min; ETA 0.8 h
+[16:00:30] 188/280 nurse_physician large baseline day3 run7: Z=325.77 (+/-1.12), plan=[[8, 9, 6, 0, 0, 1, 0, 1, 0, 0, 0, 1], [6, 6, 4, 0, 1, 1, 0, 0, 1, 0, 0, 1]], 47.3 min; ETA 0.8 h
+[16:00:59] 189/280 nurse_physician large enhanced day3 run7: Z=312.86 (+/-1.49), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 46.2 min; ETA 0.8 h
+[16:02:20] 190/280 nurse_physician medium enhanced day5 run1: Z=176.71 (+/-1.50), plan=[[5, 4, 2, 0, 0, 0, 0, 0, 1], [4, 3, 2, 0, 0, 0, 0, 0, 1]], 22.1 min; ETA 0.8 h
+[16:04:23] 191/280 nurse_physician medium baseline day5 run6: Z=174.16 (+/-1.22), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.5 min; ETA 0.8 h
+[16:04:26] 192/280 nurse_physician medium baseline day5 run4: Z=183.00 (+/-0.85), plan=[[4, 4, 3, 0, 1, 0, 0, 1, 1], [4, 4, 3, 0, 0, 0, 0, 0, 0]], 17.6 min; ETA 0.8 h
+[16:04:30] 193/280 nurse_physician medium baseline day5 run3: Z=178.37 (+/-1.01), plan=[[4, 6, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 1, 0]], 19.3 min; ETA 0.8 h
+[16:04:33] 194/280 nurse_physician medium enhanced day5 run5: Z=173.50 (+/-1.07), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 15.0 min; ETA 0.8 h
+[16:04:38] 195/280 nurse_physician medium baseline day5 run2: Z=174.81 (+/-1.11), plan=[[4, 5, 2, 1, 0, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 1]], 22.2 min; ETA 0.7 h
+[16:04:50] 196/280 nurse_physician large baseline day4 run9: Z=325.84 (+/-1.32), plan=[[9, 9, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 5, 0, 0, 0, 1, 0, 0, 0, 0, 0]], 28.0 min; ETA 0.7 h
+[16:05:23] 197/280 nurse_physician large baseline day4 run6: Z=319.06 (+/-1.88), plan=[[8, 8, 4, 0, 1, 0, 1, 0, 0, 1, 0, 1], [6, 6, 4, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 36.2 min; ETA 0.7 h
+[16:05:34] 198/280 nurse_physician medium baseline day5 run8: Z=182.50 (+/-1.39), plan=[[4, 5, 4, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 12.2 min; ETA 0.7 h
+[16:06:27] 199/280 nurse_physician large enhanced day3 run2: Z=312.63 (+/-1.65), plan=[[8, 10, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 8, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 60.2 min; ETA 0.7 h
+[16:07:19] 200/280 nurse_physician medium enhanced day5 run7: Z=173.19 (+/-1.34), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 15.5 min; ETA 0.7 h
+[16:07:21] 201/280 nurse_physician medium baseline day5 run5: Z=174.92 (+/-1.03), plan=[[4, 6, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 18.3 min; ETA 0.7 h
+[16:07:27] 202/280 nurse_physician medium enhanced day5 run8: Z=173.09 (+/-1.42), plan=[[4, 5, 2, 0, 0, 1, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 13.6 min; ETA 0.7 h
+[16:07:46] 203/280 nurse_physician medium baseline day5 run9: Z=180.39 (+/-1.45), plan=[[4, 4, 3, 0, 0, 1, 0, 0, 1], [3, 3, 2, 0, 0, 1, 1, 0, 1]], 12.5 min; ETA 0.7 h
+[16:08:22] 204/280 nurse_physician large baseline day4 run10: Z=324.64 (+/-1.61), plan=[[9, 8, 4, 0, 0, 0, 1, 0, 0, 2, 0, 1], [7, 6, 4, 0, 0, 0, 0, 0, 0, 0, 1, 1]], 30.4 min; ETA 0.7 h
+[16:08:27] 205/280 nurse_physician large enhanced day4 run1: Z=312.55 (+/-1.64), plan=[[8, 10, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 1]], 46.4 min; ETA 0.6 h
+[16:08:32] 206/280 nurse_physician large enhanced day4 run8: Z=312.02 (+/-1.48), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 34.3 min; ETA 0.6 h
+[16:08:56] 207/280 nurse_physician medium enhanced day5 run6: Z=174.12 (+/-1.14), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 18.2 min; ETA 0.6 h
+[16:09:08] 208/280 nurse_physician medium enhanced day5 run4: Z=173.29 (+/-1.20), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 21.2 min; ETA 0.6 h
+[16:09:51] 209/280 nurse_physician medium enhanced day5 run10: Z=172.38 (+/-1.54), plan=[[4, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 0]], 12.4 min; ETA 0.6 h
+[16:10:10] 210/280 nurse_physician medium enhanced day5 run9: Z=175.05 (+/-1.30), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.5 min; ETA 0.6 h
+[16:10:52] 211/280 nurse_physician medium baseline day5 run7: Z=180.73 (+/-0.82), plan=[[4, 5, 3, 0, 0, 1, 0, 0, 0], [4, 5, 2, 0, 0, 0, 0, 0, 0]], 19.2 min; ETA 0.6 h
+[16:12:42] 212/280 nurse_physician large enhanced day4 run10: Z=311.93 (+/-1.47), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 34.6 min; ETA 0.6 h
+[16:12:49] 213/280 nurse_physician large enhanced day3 run9: Z=312.34 (+/-1.60), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 53.7 min; ETA 0.6 h
+[16:13:24] 214/280 nurse_physician large enhanced day4 run3: Z=313.91 (+/-2.05), plan=[[8, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 49.6 min; ETA 0.6 h
+[16:13:30] 215/280 nurse_physician medium baseline day5 run10: Z=172.38 (+/-1.54), plan=[[4, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 0]], 16.5 min; ETA 0.6 h
+[16:13:44] 216/280 nurse_physician large baseline day4 run7: Z=322.85 (+/-1.42), plan=[[7, 9, 5, 0, 1, 1, 0, 1, 0, 0, 0, 1], [6, 7, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 42.0 min; ETA 0.5 h
+[16:15:00] 217/280 nurse_physician medium enhanced day6 run1: Z=173.42 (+/-1.17), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 16.3 min; ETA 0.5 h
+[16:15:01] 218/280 nurse_physician large baseline day5 run5: Z=316.36 (+/-0.86), plan=[[9, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 1], [7, 7, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 26.6 min; ETA 0.5 h
+[16:15:33] 219/280 nurse_physician medium baseline day6 run1: Z=178.62 (+/-0.99), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 1], [3, 4, 2, 0, 1, 0, 0, 1, 0]], 17.2 min; ETA 0.5 h
+[16:15:53] 220/280 nurse_physician large baseline day5 run2: Z=307.38 (+/-1.36), plan=[[8, 9, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 6, 4, 0, 0, 1, 0, 0, 1, 0, 0, 1]], 34.5 min; ETA 0.5 h
+[16:16:19] 221/280 nurse_physician medium baseline day6 run4: Z=173.91 (+/-1.15), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 11.7 min; ETA 0.5 h
+[16:17:01] 222/280 nurse_physician large enhanced day5 run8: Z=301.88 (+/-2.15), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 24.3 min; ETA 0.5 h
+[16:17:17] 223/280 nurse_physician medium enhanced day6 run3: Z=173.53 (+/-1.19), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 12.8 min; ETA 0.5 h
+[16:17:53] 224/280 nurse_physician large baseline day5 run8: Z=309.76 (+/-1.30), plan=[[8, 9, 4, 0, 1, 1, 0, 0, 0, 0, 1, 1], [6, 8, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 26.0 min; ETA 0.5 h
+[16:18:19] 225/280 nurse_physician medium baseline day6 run5: Z=174.10 (+/-1.13), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.7 min; ETA 0.5 h
+[16:19:16] 226/280 nurse_physician large baseline day4 run8: Z=318.28 (+/-1.75), plan=[[8, 9, 4, 0, 1, 0, 1, 0, 0, 0, 1, 1], [6, 7, 3, 0, 0, 0, 1, 0, 0, 0, 0, 1]], 45.4 min; ETA 0.5 h
+[16:19:16] 227/280 nurse_physician large enhanced day4 run7: Z=314.42 (+/-1.51), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [7, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 46.4 min; ETA 0.5 h
+[16:19:31] 228/280 nurse_physician large enhanced day2 run8: Z=311.96 (+/-1.49), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 78.6 min; ETA 0.4 h
+[16:19:42] 229/280 nurse_physician medium baseline day6 run3: Z=173.46 (+/-1.48), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 0]], 17.3 min; ETA 0.4 h
+[16:19:59] 230/280 nurse_physician medium baseline day6 run7: Z=175.49 (+/-1.37), plan=[[4, 5, 2, 0, 0, 0, 1, 0, 0], [3, 4, 2, 0, 0, 1, 0, 0, 0]], 11.4 min; ETA 0.4 h
+[16:20:09] 231/280 nurse_physician medium enhanced day6 run2: Z=173.12 (+/-1.55), plan=[[4, 5, 2, 0, 0, 0, 0, 0, 0], [3, 4, 2, 0, 0, 0, 0, 0, 0]], 19.6 min; ETA 0.4 h
+[16:20:12] 232/280 nurse_physician medium baseline day6 run6: Z=184.00 (+/-1.42), plan=[[4, 5, 2, 0, 0, 3, 0, 0, 0], [3, 4, 2, 0, 0, 0, 1, 0, 0]], 12.7 min; ETA 0.4 h
+[16:20:28] 233/280 nurse_physician medium enhanced day6 run6: Z=174.27 (+/-1.17), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.6 min; ETA 0.4 h
+[16:20:53] 234/280 nurse_physician large enhanced day5 run5: Z=302.66 (+/-2.06), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 31.8 min; ETA 0.4 h
+[16:21:39] 235/280 nurse_physician medium baseline day6 run2: Z=181.99 (+/-0.89), plan=[[5, 5, 3, 0, 0, 0, 0, 0, 1], [2, 4, 2, 0, 1, 1, 1, 0, 0]], 21.3 min; ETA 0.4 h
+[16:22:13] 236/280 nurse_physician large enhanced day5 run3: Z=303.44 (+/-1.73), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 37.0 min; ETA 0.4 h
+[16:22:18] 237/280 nurse_physician large baseline day5 run3: Z=313.10 (+/-1.11), plan=[[8, 9, 5, 0, 1, 1, 0, 0, 0, 0, 0, 1], [5, 7, 4, 0, 2, 1, 0, 0, 0, 0, 0, 0]], 38.4 min; ETA 0.4 h
+[16:22:32] 238/280 nurse_physician large enhanced day5 run6: Z=301.83 (+/-1.95), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 32.7 min; ETA 0.4 h
+[16:22:45] 239/280 nurse_physician medium baseline day6 run8: Z=178.10 (+/-0.76), plan=[[4, 6, 3, 0, 1, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.5 min; ETA 0.3 h
+[16:23:13] 240/280 nurse_physician medium enhanced day6 run5: Z=174.10 (+/-1.13), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 16.7 min; ETA 0.3 h
+[16:23:15] 241/280 nurse_physician large enhanced day5 run4: Z=302.72 (+/-2.11), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 36.5 min; ETA 0.3 h
+[16:23:20] 242/280 nurse_physician large baseline day5 run1: Z=310.57 (+/-1.05), plan=[[8, 9, 5, 0, 0, 1, 1, 0, 0, 0, 0, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 44.0 min; ETA 0.3 h
+[16:23:34] 243/280 nurse_physician large enhanced day4 run9: Z=313.16 (+/-1.62), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]], 46.2 min; ETA 0.3 h
+[16:23:50] 244/280 nurse_physician large enhanced day5 run1: Z=301.85 (+/-1.96), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 43.7 min; ETA 0.3 h
+[16:23:51] 245/280 nurse_physician large baseline day5 run6: Z=307.27 (+/-2.21), plan=[[7, 8, 4, 0, 1, 1, 0, 1, 0, 0, 0, 1], [6, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 34.0 min; ETA 0.3 h
+[16:24:04] 246/280 nurse_physician large enhanced day6 run1: Z=302.80 (+/-2.20), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 25.6 min; ETA 0.3 h
+[16:24:39] 247/280 nurse_physician large baseline day6 run2: Z=309.12 (+/-1.52), plan=[[8, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 8, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 25.9 min; ETA 0.3 h
+[16:24:51] 248/280 nurse_physician large enhanced day5 run7: Z=302.97 (+/-2.22), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 33.3 min; ETA 0.3 h
+[16:25:02] 249/280 nurse_physician medium enhanced day6 run7: Z=173.27 (+/-1.03), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 16.0 min; ETA 0.3 h
+[16:25:12] 250/280 nurse_physician large baseline day5 run7: Z=315.45 (+/-1.68), plan=[[10, 9, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], [6, 7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 33.8 min; ETA 0.2 h
+[16:25:29] 251/280 nurse_physician medium enhanced day6 run4: Z=172.67 (+/-1.27), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 20.8 min; ETA 0.2 h
+[16:25:40] 252/280 nurse_physician large enhanced day5 run2: Z=301.60 (+/-2.18), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 44.0 min; ETA 0.2 h
+[16:25:55] 253/280 nurse_physician large enhanced day5 run10: Z=301.73 (+/-2.01), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 29.3 min; ETA 0.2 h
+[16:26:16] 254/280 nurse_physician medium baseline day6 run10: Z=173.73 (+/-1.04), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 11.2 min; ETA 0.2 h
+[16:27:22] 255/280 nurse_physician large baseline day6 run5: Z=318.10 (+/-1.65), plan=[[7, 10, 4, 0, 2, 0, 1, 0, 0, 0, 0, 0], [6, 7, 3, 0, 1, 0, 1, 0, 2, 0, 0, 0]], 22.4 min; ETA 0.2 h
+[16:27:41] 256/280 nurse_physician medium baseline day6 run9: Z=179.09 (+/-0.65), plan=[[4, 5, 3, 0, 0, 1, 1, 0, 1], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 14.2 min; ETA 0.2 h
+[16:27:48] 257/280 nurse_physician medium enhanced day6 run10: Z=173.73 (+/-1.04), plan=[[5, 5, 2, 0, 0, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 12.2 min; ETA 0.2 h
+[16:27:58] 258/280 nurse_physician medium enhanced day6 run8: Z=173.75 (+/-1.30), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [4, 4, 2, 0, 0, 0, 0, 0, 0]], 17.0 min; ETA 0.2 h
+[16:28:18] 259/280 nurse_physician large baseline day5 run4: Z=313.23 (+/-1.45), plan=[[10, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 6, 3, 0, 0, 1, 0, 0, 0, 0, 0, 2]], 41.7 min; ETA 0.2 h
+[16:28:50] 260/280 nurse_physician large baseline day6 run1: Z=302.80 (+/-2.20), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 31.2 min; ETA 0.2 h
+[16:29:04] 261/280 nurse_physician medium enhanced day6 run9: Z=172.16 (+/-1.16), plan=[[4, 5, 2, 0, 1, 0, 0, 0, 0], [3, 4, 2, 0, 1, 0, 0, 0, 0]], 15.5 min; ETA 0.2 h
+[16:29:04] 262/280 nurse_physician large baseline day5 run9: Z=317.50 (+/-1.15), plan=[[9, 9, 4, 0, 1, 0, 0, 0, 0, 0, 1, 1], [6, 6, 4, 0, 0, 1, 0, 1, 0, 0, 1, 1]], 35.0 min; ETA 0.1 h
+[16:29:35] 263/280 nurse_physician large baseline day5 run10: Z=307.01 (+/-1.73), plan=[[9, 9, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]], 33.0 min; ETA 0.1 h
+[16:31:24] 264/280 nurse_physician large baseline day6 run3: Z=312.15 (+/-0.86), plan=[[7, 9, 5, 0, 1, 1, 0, 1, 0, 0, 0, 1], [6, 7, 4, 0, 0, 1, 0, 1, 0, 0, 0, 1]], 30.7 min; ETA 0.1 h
+[16:31:31] 265/280 nurse_physician large baseline day6 run7: Z=303.19 (+/-1.89), plan=[[8, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 23.0 min; ETA 0.1 h
+[16:31:58] 266/280 nurse_physician large baseline day6 run6: Z=316.53 (+/-0.96), plan=[[8, 10, 4, 0, 0, 1, 1, 0, 0, 0, 0, 0], [7, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 24.5 min; ETA 0.1 h
+[16:32:09] 267/280 nurse_physician large enhanced day5 run9: Z=304.70 (+/-2.19), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 37.7 min; ETA 0.1 h
+[16:34:49] 268/280 nurse_physician large baseline day6 run4: Z=307.99 (+/-1.39), plan=[[7, 8, 4, 0, 1, 1, 0, 1, 0, 0, 0, 1], [5, 7, 4, 0, 1, 1, 1, 0, 0, 0, 0, 1]], 30.2 min; ETA 0.1 h
+[16:35:08] 269/280 nurse_physician large baseline day6 run8: Z=305.18 (+/-2.30), plan=[[8, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 25.9 min; ETA 0.1 h
+[16:35:49] 270/280 nurse_physician large baseline day6 run9: Z=310.52 (+/-1.24), plan=[[8, 8, 5, 0, 1, 0, 1, 0, 0, 0, 1, 1], [7, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 22.9 min; ETA 0.1 h
+[16:36:01] 271/280 nurse_physician large enhanced day6 run3: Z=301.08 (+/-1.96), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 34.9 min; ETA 0.1 h
+[16:36:28] 272/280 nurse_physician large enhanced day6 run4: Z=300.17 (+/-1.95), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 31.8 min; ETA 0.1 h
+[16:37:02] 273/280 nurse_physician large enhanced day6 run2: Z=303.66 (+/-1.76), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 37.7 min; ETA 0.1 h
+[16:38:45] 274/280 nurse_physician large enhanced day6 run8: Z=303.87 (+/-2.13), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 28.7 min; ETA 0.0 h
+[16:39:56] 275/280 nurse_physician large enhanced day6 run9: Z=301.37 (+/-2.07), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 27.0 min; ETA 0.0 h
+[16:40:08] 276/280 nurse_physician large enhanced day6 run5: Z=303.45 (+/-1.92), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 34.6 min; ETA 0.0 h
+[16:40:16] 277/280 nurse_physician large baseline day6 run10: Z=310.85 (+/-0.80), plan=[[8, 9, 5, 0, 1, 0, 0, 0, 0, 0, 0, 1], [7, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 26.4 min; ETA 0.0 h
+[16:41:28] 278/280 nurse_physician large enhanced day6 run6: Z=301.72 (+/-1.58), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 1], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1]], 34.0 min; ETA 0.0 h
+[16:43:57] 279/280 nurse_physician large enhanced day6 run10: Z=302.30 (+/-1.99), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 28.8 min; ETA 0.0 h
+[16:44:12] 280/280 nurse_physician large enhanced day6 run7: Z=301.81 (+/-2.13), plan=[[8, 9, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0], [6, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]], 35.6 min; ETA 0.0 h

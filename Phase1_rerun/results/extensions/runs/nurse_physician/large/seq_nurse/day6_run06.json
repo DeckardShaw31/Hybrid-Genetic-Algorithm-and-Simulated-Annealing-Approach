@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  "job_seed": 4114393306209166220,
@@ -58,17 +58,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 298.6888127193842,
+ "best_objective_crn": 304.2978569064964,
  "best_elements_crn": [
   124.0,
-  6.0,
+  3.0,
   163.0,
   6.0,
-  28.073244946283797,
-  0.0051892577001282835
+  38.135464718501765,
+  0.020797395998200737
  ],
  "ga_best_chromosome": [
   [
@@ -83,7 +83,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -97,17 +97,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 298.6888127193842,
+ "ga_best_objective_crn": 304.39663614356476,
  "sa_iterations": 90,
- "unique_evaluations": 210,
- "cache_hits": 347,
+ "unique_evaluations": 205,
+ "cache_hits": 368,
  "seeded": 10,
- "sa_best_objective_crn": 298.6888127193842,
- "polish_passes": 1,
- "polish_moves": 0,
+ "sa_best_objective_crn": 304.39663614356476,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -121,25 +121,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1919.8006602000096,
- "simulation_s": 1919.673176700133,
+ "runtime_s": 1230.4438747999957,
+ "simulation_s": 1230.2799481000984,
  "reevaluation": {
-  "objective": 297.2876810309432,
-  "objective_hw": 1.2047866648720547,
-  "waiting": 26.67963735458153,
-  "waiting_hw": 1.203869966270797,
-  "waiting_sd": 19.400146077976125,
-  "delay": 0.0026812254538767987,
-  "delay_hw": 0.0014715534132132575,
-  "staffing_cost": 270.6,
+  "objective": 302.6149172671714,
+  "objective_hw": 1.5840012328355755,
+  "waiting": 36.46422665416162,
+  "waiting_hw": 1.57687944368345,
+  "waiting_sd": 25.411126128164742,
+  "delay": 0.016896871003255702,
+  "delay_hw": 0.007017369630688599,
+  "staffing_cost": 266.1,
   "hours": [
    124.0,
-   6.0,
+   3.0,
    163.0,
    6.0
   ],
@@ -149,5 +149,5 @@
  "tag": "seq_nurse",
  "run": 6,
  "day_name": "Sunday",
- "finished_at": "2026-11-23 12:44:21"
+ "finished_at": "2026-12-11 19:28:40"
 }

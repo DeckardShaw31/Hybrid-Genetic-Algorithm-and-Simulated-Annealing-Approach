@@ -31,7 +31,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 298.1192560934415,
+ "best_objective_crn": 300.10879280810036,
  "best_elements_crn": [
   124.0,
-  3.0,
+  0.0,
   163.0,
-  3.0,
-  32.91117453567122,
-  0.002693852590087445
+  0.0,
+  45.655204876974146,
+  0.01786264370873902
  ],
  "ga_best_chromosome": [
   [
@@ -70,7 +70,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -84,15 +84,15 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 309.15048950321545,
+ "ga_best_objective_crn": 311.4353667231667,
  "sa_iterations": 90,
- "unique_evaluations": 285,
- "cache_hits": 348,
+ "unique_evaluations": 275,
+ "cache_hits": 355,
  "seeded": 10,
- "sa_best_objective_crn": 300.10879280810036,
+ "sa_best_objective_crn": 305.4289261799066,
  "polish_passes": 3,
  "polish_moves": 2,
  "weights": {
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1826.3958399000112,
- "simulation_s": 1826.245206800144,
+ "runtime_s": 1838.9658386000083,
+ "simulation_s": 1838.7981026995694,
  "reevaluation": {
-  "objective": 299.8017478826994,
-  "objective_hw": 1.4865896423550322,
-  "waiting": 34.57367347372864,
-  "waiting_hw": 1.4799781741847673,
-  "waiting_sd": 23.849579751823867,
-  "delay": 0.009358136323541155,
-  "delay_hw": 0.010016776779654308,
-  "staffing_cost": 265.20000000000005,
+  "objective": 302.29685310043163,
+  "objective_hw": 1.9855506424577816,
+  "waiting": 47.81995745764159,
+  "waiting_hw": 1.9726282909773312,
+  "waiting_sd": 31.788546998189982,
+  "delay": 0.025631880930015442,
+  "delay_hw": 0.013152014139985038,
+  "staffing_cost": 254.4,
   "hours": [
    124.0,
-   3.0,
+   0.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 4524012039271375763
@@ -136,5 +136,5 @@
  "tag": "w_alpha2",
  "run": 10,
  "day_name": "Sunday",
- "finished_at": "2026-11-24 16:22:13"
+ "finished_at": "2026-12-12 02:03:59"
 }

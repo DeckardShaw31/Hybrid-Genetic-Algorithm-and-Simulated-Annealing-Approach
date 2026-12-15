@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 297.5934153746063,
+ "best_objective_crn": 302.6690442987496,
  "best_elements_crn": [
   124.0,
-  3.0,
+  0.0,
   163.0,
-  3.0,
-  35.085462436174595,
-  0.0026509794772504344
+  0.0,
+  48.19017909510001,
+  0.02628840121655137
  ],
  "ga_best_chromosome": [
   [
@@ -69,7 +69,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -83,33 +83,51 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 302.1715020921247,
+ "ga_best_objective_crn": 305.83556945834255,
  "sa_iterations": 90,
- "unique_evaluations": 266,
- "cache_hits": 338,
+ "unique_evaluations": 283,
+ "cache_hits": 317,
  "seeded": 10,
- "sa_best_objective_crn": 302.1715020921247,
+ "sa_best_objective_crn": 305.83556945834255,
  "polish_passes": 2,
  "polish_moves": 1,
- "runtime_s": 1389.1890194001608,
- "simulation_s": 1389.0729944983032,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 1908.9386140000424,
+ "simulation_s": 1908.8161603999906,
  "reevaluation": {
-  "objective": 296.0603514580632,
-  "objective_hw": 1.5066038467368754,
-  "waiting": 33.546133173057065,
-  "waiting_hw": 1.5043852319990774,
-  "waiting_sd": 24.242895060119135,
-  "delay": 0.004739428335394084,
-  "delay_hw": 0.0030016966624908208,
-  "staffing_cost": 262.5,
+  "objective": 300.17209002915786,
+  "objective_hw": 1.9487109898690442,
+  "waiting": 45.720041391255016,
+  "waiting_hw": 1.9410295155571864,
+  "waiting_sd": 31.279338465531833,
+  "delay": 0.017349545967612918,
+  "delay_hw": 0.007396001533418357,
+  "staffing_cost": 254.4,
   "hours": [
    124.0,
-   3.0,
+   0.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 606177034028480953
@@ -117,5 +135,5 @@
  "tag": "enhanced",
  "run": 4,
  "day_name": "Sunday",
- "finished_at": "2026-11-09 16:00:00"
+ "finished_at": "2026-12-11 16:36:28"
 }

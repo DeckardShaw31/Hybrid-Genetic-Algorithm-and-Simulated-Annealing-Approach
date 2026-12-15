@@ -1,0 +1,1 @@
+{"mode": "nurse_physician", "instance": "medium__ft", "day": 4, "plan": [[5, 5, 3], [4, 4, 2]], "pt_starts": [], "reps": 2000, "seed": 20261212, "waiting": 19.00871477609255, "delay": 0.02723058443544155, "waiting_sd": 16.037648891260943, "delay_sd": 0.25926808694082853}

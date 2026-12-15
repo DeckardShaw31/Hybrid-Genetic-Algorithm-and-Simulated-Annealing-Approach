@@ -1,0 +1,140 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large",
+ "day": 4,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "alpha": 3.0
+ },
+ "job_seed": 734571782513836569,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   8,
+   10,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 314.83351945194113,
+ "best_elements_crn": [
+  131.0,
+  0.0,
+  170.0,
+  0.0,
+  47.77951235462814,
+  0.01800236577099151
+ ],
+ "ga_best_chromosome": [
+  [
+   8,
+   10,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   8,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 315.5165932887424,
+ "sa_iterations": 90,
+ "unique_evaluations": 239,
+ "cache_hits": 361,
+ "seeded": 10,
+ "sa_best_objective_crn": 315.5165932887424,
+ "polish_passes": 2,
+ "polish_moves": 1,
+ "weights": {
+  "alpha": 3.0,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 2333.062085999991,
+ "simulation_s": 2332.76058859966,
+ "reevaluation": {
+  "objective": 315.279840937954,
+  "objective_hw": 1.9987241258132158,
+  "waiting": 48.202429258310076,
+  "waiting_hw": 1.9865928061152682,
+  "waiting_sd": 32.013582625935804,
+  "delay": 0.025803893214649598,
+  "delay_hw": 0.010190100428157645,
+  "staffing_cost": 267.0,
+  "hours": [
+   131.0,
+   0.0,
+   170.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 734571782514836572
+ },
+ "tag": "w_alpha3",
+ "run": 4,
+ "day_name": "Friday",
+ "finished_at": "2026-11-24 17:39:34"
+}

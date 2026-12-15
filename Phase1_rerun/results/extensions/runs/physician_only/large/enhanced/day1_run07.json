@@ -18,27 +18,27 @@
  "job_seed": 844255803162943894,
  "model": "wang_aligned_v1",
  "best_chromosome": [
-  6,
   7,
-  3,
-  0,
-  1,
-  0,
+  7,
+  4,
   0,
   0,
   0,
   0,
   0,
-  1
+  0,
+  0,
+  0,
+  0
  ],
- "best_objective_crn": 154.0495749072,
+ "best_objective_crn": 157.66027411072264,
  "best_elements_crn": [
-  124.0,
-  6.0,
+  141.0,
   0.0,
   0.0,
-  21.040707048232058,
-  0.00295595298931152
+  0.0,
+  16.659508458299708,
+  0.00025521747430511257
  ],
  "ga_best_chromosome": [
   7,
@@ -52,16 +52,16 @@
   0,
   0,
   0,
-  1
+  0
  ],
- "ga_best_objective_crn": 157.07716087825284,
+ "ga_best_objective_crn": 157.66027411072264,
  "sa_iterations": 90,
- "unique_evaluations": 194,
- "cache_hits": 379,
+ "unique_evaluations": 180,
+ "cache_hits": 375,
  "seeded": 10,
- "sa_best_objective_crn": 155.16924376059987,
- "polish_passes": 2,
- "polish_moves": 1,
+ "sa_best_objective_crn": 157.66027411072264,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "wait": 1.0,
@@ -74,25 +74,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1973.7060615999799,
- "simulation_s": 1973.6031971999619,
+ "runtime_s": 1494.9572159999516,
+ "simulation_s": 1494.8718799002236,
  "reevaluation": {
-  "objective": 154.15211358343032,
-  "objective_hw": 0.969535405676184,
-  "waiting": 21.146769839065193,
-  "waiting_hw": 0.9684306163708922,
-  "waiting_sd": 15.606083672124509,
-  "delay": 0.0017812481217097246,
-  "delay_hw": 0.0013251245083605694,
-  "staffing_cost": 133.0,
+  "objective": 158.18320536697,
+  "objective_hw": 0.867449962219456,
+  "waiting": 17.181083134487036,
+  "waiting_hw": 0.8668830729924711,
+  "waiting_sd": 13.969663435225062,
+  "delay": 0.0007074108276457078,
+  "delay_hw": 0.0005959046272992691,
+  "staffing_cost": 141.0,
   "hours": [
-   124.0,
-   6.0,
+   141.0,
+   0.0,
    0.0,
    0.0
   ],
@@ -102,5 +102,5 @@
  "tag": "enhanced",
  "run": 7,
  "day_name": "Tuesday",
- "finished_at": "2026-11-23 11:01:38"
+ "finished_at": "2026-12-11 18:34:30"
 }

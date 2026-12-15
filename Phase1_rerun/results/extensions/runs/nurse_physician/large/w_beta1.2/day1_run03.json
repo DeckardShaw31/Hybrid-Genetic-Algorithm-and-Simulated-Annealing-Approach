@@ -31,7 +31,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    6,
@@ -45,23 +45,23 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 372.9066622254567,
+ "best_objective_crn": 379.06936391363837,
  "best_elements_crn": [
   124.0,
-  6.0,
-  163.0,
   3.0,
-  38.864919037351676,
-  0.013914396035023383
+  163.0,
+  0.0,
+  54.83260246949704,
+  0.04558714804711372
  ],
  "ga_best_chromosome": [
   [
    8,
-   10,
-   4,
+   9,
+   5,
    0,
    0,
    0,
@@ -73,8 +73,8 @@
    0
   ],
   [
-   7,
-   7,
+   6,
+   8,
    4,
    0,
    0,
@@ -87,14 +87,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 384.0385477084289,
+ "ga_best_objective_crn": 384.2771255318854,
  "sa_iterations": 90,
- "unique_evaluations": 367,
- "cache_hits": 349,
+ "unique_evaluations": 248,
+ "cache_hits": 353,
  "seeded": 10,
- "sa_best_objective_crn": 383.266752206885,
- "polish_passes": 6,
- "polish_moves": 5,
+ "sa_best_objective_crn": 379.38129923918825,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 1.2,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3451.4037546000036,
- "simulation_s": 3451.223600499914,
+ "runtime_s": 2333.4028865,
+ "simulation_s": 2333.113174399943,
  "reevaluation": {
-  "objective": 374.17127214615664,
-  "objective_hw": 1.765356680638714,
-  "waiting": 40.14450043394517,
-  "waiting_hw": 1.7610358452772292,
-  "waiting_sd": 28.378773126769346,
-  "delay": 0.008923904070490821,
-  "delay_hw": 0.00610929170444326,
-  "staffing_cost": 334.0,
+  "objective": 380.6026193168211,
+  "objective_hw": 2.4625778234591764,
+  "waiting": 56.320343555847685,
+  "waiting_hw": 2.434065795005473,
+  "waiting_sd": 39.22452865303011,
+  "delay": 0.06075858699112295,
+  "delay_hw": 0.02208235852431475,
+  "staffing_cost": 324.1,
   "hours": [
    124.0,
-   6.0,
+   3.0,
    163.0,
-   3.0
+   0.0
   ],
   "n_reps": 1000,
   "seed": 3041059012559172430
@@ -136,5 +136,5 @@
  "tag": "w_beta1.2",
  "run": 3,
  "day_name": "Tuesday",
- "finished_at": "2026-11-24 21:39:04"
+ "finished_at": "2026-12-12 05:20:41"
 }

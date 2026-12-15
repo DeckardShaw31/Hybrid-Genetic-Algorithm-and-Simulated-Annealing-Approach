@@ -20,22 +20,22 @@
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   8,
    9,
+   10,
    4,
    0,
    0,
-   1,
    0,
    0,
    0,
    0,
    0,
-   2
+   0,
+   0
   ],
   [
    6,
-   7,
+   8,
    3,
    0,
    0,
@@ -45,17 +45,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 273.33316689161836,
+ "best_objective_crn": 281.17363860809337,
  "best_elements_crn": [
-  124.0,
-  6.0,
-  163.0,
-  9.0,
-  34.42824118393555,
-  0.0016419025609470382
+  131.0,
+  3.0,
+  178.0,
+  0.0,
+  38.813434627261934,
+  0.020067993610476394
  ],
  "ga_best_chromosome": [
   [
@@ -89,12 +89,12 @@
  ],
  "ga_best_objective_crn": 281.8242430816607,
  "sa_iterations": 90,
- "unique_evaluations": 356,
- "cache_hits": 353,
+ "unique_evaluations": 228,
+ "cache_hits": 343,
  "seeded": 10,
- "sa_best_objective_crn": 277.5588468329166,
- "polish_passes": 5,
- "polish_moves": 4,
+ "sa_best_objective_crn": 281.17363860809337,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.6,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2399.1714636999823,
- "simulation_s": 2399.0436609002063,
+ "runtime_s": 2303.7753576000105,
+ "simulation_s": 2303.6307476999355,
  "reevaluation": {
-  "objective": 274.01264425169285,
-  "objective_hw": 1.4038821702735214,
-  "waiting": 35.09116119894904,
-  "waiting_hw": 1.3993284954236085,
-  "waiting_sd": 22.549924811552362,
-  "delay": 0.007161017581285973,
-  "delay_hw": 0.008287510427127113,
-  "staffing_cost": 238.89999999999998,
+  "objective": 283.03581091969306,
+  "objective_hw": 1.7016793222653555,
+  "waiting": 40.65197273363712,
+  "waiting_hw": 1.6887582915959942,
+  "waiting_sd": 27.214033463134182,
+  "delay": 0.027946062018646578,
+  "delay_hw": 0.010129654884860409,
+  "staffing_cost": 242.3,
   "hours": [
-   124.0,
-   6.0,
-   163.0,
-   9.0
+   131.0,
+   3.0,
+   178.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 1556519310055039297
@@ -136,5 +136,5 @@
  "tag": "w_beta0.6",
  "run": 7,
  "day_name": "Monday",
- "finished_at": "2026-11-24 17:59:40"
+ "finished_at": "2026-12-12 03:40:17"
 }

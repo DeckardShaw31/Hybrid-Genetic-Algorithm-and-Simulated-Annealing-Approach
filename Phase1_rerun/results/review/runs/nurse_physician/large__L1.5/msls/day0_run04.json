@@ -19,7 +19,7 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 282,
+ "budget": 323,
  "best_chromosome": [
   [
    12,
@@ -33,7 +33,7 @@
    0,
    0,
    0,
-   0
+   1
   ],
   [
    9,
@@ -50,17 +50,17 @@
    0
   ]
  ],
- "best_objective_crn": 446.41933498430825,
+ "best_objective_crn": 445.50896965471935,
  "best_elements_crn": [
   187.0,
   0.0,
   250.0,
-  0.0,
-  59.41651198278731,
-  0.0009410005069787672
+  3.0,
+  54.906341329150585,
+  0.000876108522926188
  ],
- "unique_evaluations": 282,
- "cache_hits": 27,
+ "unique_evaluations": 323,
+ "cache_hits": 30,
  "local_searches": 1,
  "seeded_starts": 1,
  "seeds_available": 100,
@@ -69,10 +69,10 @@
    "start": 1,
    "seeded": true,
    "start_objective": 520.6942,
-   "local_objective": 446.4193,
-   "passes": 17,
-   "moves": 17,
-   "new_plans": 282,
+   "local_objective": 445.509,
+   "passes": 19,
+   "moves": 18,
+   "new_plans": 323,
    "budget_exhausted": true
   }
  ],
@@ -89,27 +89,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3625.4191322000697,
- "simulation_s": 3625.3284731998574,
+ "runtime_s": 4717.8765910000075,
+ "simulation_s": 4717.770207401714,
  "reevaluation": {
-  "objective": 448.7661119936449,
-  "objective_hw": 2.509642516223589,
-  "waiting": 61.748770343889,
-  "waiting_hw": 2.506035105367096,
-  "waiting_sd": 40.38430103149696,
-  "delay": 0.005780549918640448,
-  "delay_hw": 0.007663893312513488,
-  "staffing_cost": 387.0,
+  "objective": 447.52508797010347,
+  "objective_hw": 2.254685300764608,
+  "waiting": 56.90806571554069,
+  "waiting_hw": 2.2508992089703717,
+  "waiting_sd": 36.27283235256286,
+  "delay": 0.005674084854237831,
+  "delay_hw": 0.00871208871832778,
+  "staffing_cost": 390.6,
   "hours": [
    187.0,
    0.0,
    250.0,
-   0.0
+   3.0
   ],
   "n_reps": 1000,
   "seed": 3342009133613854865
@@ -118,5 +118,5 @@
  "run": 4,
  "day_name": "Monday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day0_run04.json",
- "finished_at": "2026-12-02 12:19:09"
+ "finished_at": "2026-12-12 16:21:58"
 }

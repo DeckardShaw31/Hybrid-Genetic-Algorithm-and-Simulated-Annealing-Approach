@@ -19,11 +19,11 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 325,
+ "budget": 288,
  "best_chromosome": [
   [
    12,
-   13,
+   14,
    6,
    0,
    0,
@@ -33,7 +33,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   [
    9,
@@ -50,17 +50,17 @@
    0
   ]
  ],
- "best_objective_crn": 437.20046772613995,
+ "best_objective_crn": 441.49113374481817,
  "best_elements_crn": [
   187.0,
   0.0,
-  241.0,
-  3.0,
-  53.78068166279106,
-  0.006595354449636123
+  248.0,
+  0.0,
+  56.071338531513426,
+  0.0065984044349185565
  ],
- "unique_evaluations": 325,
- "cache_hits": 23,
+ "unique_evaluations": 288,
+ "cache_hits": 27,
  "local_searches": 2,
  "seeded_starts": 2,
  "seeds_available": 100,
@@ -69,20 +69,20 @@
    "start": 1,
    "seeded": true,
    "start_objective": 460.5381,
-   "local_objective": 437.2005,
-   "passes": 10,
-   "moves": 9,
-   "new_plans": 196,
+   "local_objective": 441.4911,
+   "passes": 8,
+   "moves": 7,
+   "new_plans": 152,
    "budget_exhausted": false
   },
   {
    "start": 2,
    "seeded": true,
    "start_objective": 494.1255,
-   "local_objective": 442.4611,
-   "passes": 5,
+   "local_objective": 441.7004,
+   "passes": 6,
    "moves": 5,
-   "new_plans": 129,
+   "new_plans": 136,
    "budget_exhausted": true
   }
  ],
@@ -99,27 +99,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3414.0542770000175,
- "simulation_s": 3413.969059899915,
+ "runtime_s": 4753.960444100085,
+ "simulation_s": 4753.850286900182,
  "reevaluation": {
-  "objective": 434.5398078966903,
-  "objective_hw": 2.0403902913681726,
-  "waiting": 51.12901157425029,
-  "waiting_hw": 2.038407301386539,
-  "waiting_sd": 32.848563816083,
-  "delay": 0.003598774146674824,
-  "delay_hw": 0.0026740428447373805,
-  "staffing_cost": 383.4,
+  "objective": 439.0744138664725,
+  "objective_hw": 2.0881490377048033,
+  "waiting": 53.66158089330917,
+  "waiting_hw": 2.086340972254418,
+  "waiting_sd": 33.62100622510088,
+  "delay": 0.00427765772114394,
+  "delay_hw": 0.0027270109507914306,
+  "staffing_cost": 385.4,
   "hours": [
    187.0,
    0.0,
-   241.0,
-   3.0
+   248.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 2625188501400014830
@@ -128,5 +128,5 @@
  "run": 3,
  "day_name": "Thursday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L1.5/enhanced/day3_run03.json",
- "finished_at": "2026-12-02 11:06:26"
+ "finished_at": "2026-12-12 16:22:38"
 }

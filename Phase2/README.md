@@ -15,6 +15,7 @@ Phase 2 turns the Phase-1 staffing plan into a weekly roster with the fewest nur
 | `ssp_hgasa.py` | HGASA heuristic: corrected re-implementation of the thesis appendix code, plus the staff-elimination local search with ejection chains (`--set eliminate=1`) |
 | `run_phase2.py` | Parallel, resumable runner |
 | `summarize_phase2.py` | Tables, readable rosters and the scheduling sensitivity CSV |
+| `roster_variants.py` | Exact rosters under stricter rules: 48-h weekly limit, repeating week, or both (`results/roster_variants.csv`) |
 | `tests/test_ssp.py` | Rule checker, model–checker agreement, construction, exact vs. HGASA |
 
 ## Model
@@ -61,6 +62,7 @@ python Phase2/run_phase2.py --instance medium --sensitivity --runs 10
 python Phase2/run_phase2.py --instance large_x2,large_x4,large_x8 --exact --hgasa --runs 10 --time-limit 3600
 python Phase2/run_phase2.py --instance large_x2,large_x4,large_x8 --hgasa --runs 10 --set eliminate=1 --tag enhanced
 python Phase2/summarize_phase2.py --to-manuscript
+python Phase2/roster_variants.py --instance medium,large    # optional rules; about 1 minute
 ```
 
 `python Phase1_rerun/run_all.py --phase improve --workers N` runs all of it on the demand of

@@ -17,8 +17,13 @@ Stages (python Phase1_rerun/extensions.py <stage> [--workers N] [--runs R] [--sm
                full-time-only objective does not depend on alpha), 7 days
   compare      evaluates every plan set on the same 2,000 replications per day (common random numbers), stores the
                per-replication results, and writes daily and weekly tables with paired confidence intervals
+  hospital     the hospital's actual physician staffing (5/5/3, no part-time shift; Wang et al.) on the large
+               instance, with the nurses set by SO-HGASA (physician row fixed), 7 days (revision 2026-12)
   rosters      exact Phase-2 rosters (HiGHS) for every weekly plan set of the comparison
   report       summary tables of all runs and enumerations, and REPORT.md
+
+Revision 2026-12: the final plan of a day is chosen among its runs on common replications (selection.py), and the
+caches of the comparison and of the rosters are keyed by the part-time start times and the rostering rule set.
 
 Exact benchmarks are in enumerate_joint.py (cases ftonly, ftonly_load, joint).
 Results: Phase1_rerun/results/extensions/ (runs/, selection/, enum/, compare/, rosters/, tables/, REPORT.md).
@@ -43,6 +48,7 @@ import common  # noqa: E402
 import hgasa  # noqa: E402
 import instances  # noqa: E402
 import run_phase1  # noqa: E402
+import selection  # noqa: E402
 from ed_model import paid_hours  # noqa: E402
 
 PAPER = os.path.join(common.HERE, "results")
@@ -58,6 +64,7 @@ WEIGHT_GRID = ([("alpha", v, False) for v in (1.25, 1.75, 2.0, 2.5, 3.0)]
                + [("delta", v, True) for v in (1.0, 6.0)]
                + [("triage", v, True) for v in (3.0, 7.0)])
 SELECT_SEED, COMPARE_SEED = 20261124, 20261123
+HOSPITAL_PHYSICIANS = [5, 5, 3]   # day, evening, night: the hospital's staffing reported by Wang et al. (2025)
 SMOKE = dict(population_size=4, num_generation=2, initial_temperature=100.0, final_temperature=50.0,
              cooling_rate=0.5, n_reps=20, polish=0)
 
@@ -120,15 +127,18 @@ def load_runs(root, mode, instance, tag, day):
 
 
 def best_run(root, mode, instance, tag, day):
-    """Run with the lowest independently re-evaluated objective (the paper's 'best of ten runs')."""
+    """Best of the runs of a day: the final plan with the lowest objective on the common selection replications
+    (selection.py). Until 2026-12-11 this was the run with the lowest independent re-evaluation."""
     rs = load_runs(root, mode, instance, tag, day)
-    return min(rs, key=lambda r: r["reevaluation"]["objective"]) if rs else None
+    return selection.select(rs)[0] if rs else None
 
 
 def weight_setting(param, value):
     """(instance suffix, weights dict, tag) of one cost-weight / triage setting."""
     if param == "triage":
         return f"__tri{value:g}", {}, "enhanced"
+    if param == "nurse_share":
+        return f"__ns{value:g}", {}, "enhanced"
     return "", {param: value}, f"w_{param}{value:g}"
 
 
@@ -218,6 +228,18 @@ def sequential_physicians(ctx):
     return json.load(open(path)) if os.path.exists(path) else {}
 
 
+def hospital_physicians(inst):
+    """The hospital's physician row (5/5/3, no part-time shift) in the gene layout of `inst`."""
+    return HOSPITAL_PHYSICIANS + [0] * inst.num_parttime_shifts
+
+
+def stage_hospital(ctx):
+    """Nurses optimized by SO-HGASA for the hospital's physician staffing, large instance, 7 days."""
+    inst = instances.get_instance("large")
+    return execute(ctx, make_jobs(ctx, NP, "large", "hospital_nurse",
+                                  ctx.params(fixed_physicians=hospital_physicians(inst))), "hospital")
+
+
 def stage_seq_nurse(ctx):
     sel = sequential_physicians(ctx)
     if not sel:
@@ -253,7 +275,7 @@ def strip_pt(chrom):
 def sequential_nurse_rules(phys, inst, day):
     """Nurse rows for a given physician row: equal to the physicians, one extra nurse per FT shift, and a
     workload rule (FT nurses = ceil(peak offered nurse load / 0.8), at least the physicians; PT nurses = PT
-    physicians). The last uses the offered load of the seeding procedure (Section 4.2.1)."""
+    physicians). The last uses the offered load of the seeding procedure (Section 5.2)."""
     p = np.asarray(phys, dtype=int)
     equal = p.copy()
     plus1 = p.copy()
@@ -306,6 +328,12 @@ def build_groups(ctx):
                     put(label, day, (chrom, inst.pt_starts))
             put("seq_opt", day, best(ext_runs, NP, name, "seq_nurse", day))
             put("joint_exact", day, enum_opt(f"joint_medium_{day}") if name == "medium" else None)
+            if name == "large":   # the hospital's actual physician staffing, nurses by a rule or by SO-HGASA
+                hp = np.array(hospital_physicians(inst))
+                hn = hp.copy()
+                hn[:3] += 1
+                put("hospital_plus1", day, (np.array([hn, hp]), inst.pt_starts))
+                put("hospital_opt", day, best(ext_runs, NP, name, "hospital_nurse", day))
         groups.append({"name": f"main_{name}", "instance": name, "weights": {}, "reference": "joint",
                        "plans": plans})
 
@@ -348,8 +376,13 @@ def build_groups(ctx):
 
 
 # ================================================================================================== compare
-def _plan_hash(chrom):
-    return hashlib.sha1(np.asarray(chrom, dtype=int).tobytes()).hexdigest()[:12]
+def _plan_hash(chrom, instance=None):
+    """Cache key of a plan. With `instance`, the part-time start times are part of the key (revision 2026-12),
+    so an evaluation made for another set of start times is never reused."""
+    blob = np.asarray(chrom, dtype=int).tobytes()
+    if instance is not None:
+        blob += json.dumps(list(instances.get_instance(instance).pt_starts)).encode()
+    return hashlib.sha1(blob).hexdigest()[:12]
 
 
 def _evaluate(args):
@@ -388,7 +421,8 @@ def stage_compare(ctx):
             for day, chrom in days.items():
                 if not ops.valid(chrom):
                     print(f"  WARNING {g['name']} {label} day{day}: plan {chrom.tolist()} violates (3)-(6)", flush=True)
-                path = os.path.join(cache, f"{g['instance']}__d{day}__{_plan_hash(chrom)}__n{ctx.compare_reps}.npz")
+                path = os.path.join(cache, f"{g['instance']}__d{day}__{_plan_hash(chrom, g['instance'])}"
+                                           f"__n{ctx.compare_reps}.npz")
                 items.append((g, label, day, chrom, path))
                 if not os.path.exists(path) and path not in queued:
                     queued.add(path)
@@ -497,6 +531,14 @@ def write_csv(path, rows):
 
 
 # ================================================================================================== rosters
+def roster_rules_tag():
+    """Rule set of the exact rosters (Phase-2 model version and the repeating-week default)."""
+    sys.path.insert(0, os.path.join(common.ROOT, "Phase2"))
+    import ssp_model
+    from run_phase2 import MODEL_VERSION
+    return f"{MODEL_VERSION}|cyclic={ssp_model.CYCLIC_DEFAULT}"
+
+
 def _solve_roster(args):
     name, demand_path, category, time_limit = args
     sys.path.insert(0, os.path.join(common.ROOT, "Phase2"))
@@ -531,7 +573,8 @@ def stage_rosters(ctx, groups=None):
             name = f"{g['name']}__{label}"
             path = os.path.join(folder, "demand", f"{name}.csv")
             text = ",".join(rows[0]) + "\n" + "\n".join(",".join(str(v) for v in r.values()) for r in rows) + "\n"
-            digest = hashlib.sha1(text.encode()).hexdigest()[:12]
+            # the rostering rule set is part of the key, so rosters solved under other rules are not reused
+            digest = hashlib.sha1((text + roster_rules_tag()).encode()).hexdigest()[:12]
             out = os.path.join(folder, f"{name}.json")
             if os.path.exists(out) and json.load(open(out)).get("demand_hash") == digest:
                 continue
@@ -587,9 +630,10 @@ def runs_summary(ctx):
     for key in sorted(groups):
         rs = groups[key]
         zs = [r["reevaluation"]["objective"] for r in rs]
-        b = min(rs, key=lambda r: r["reevaluation"]["objective"])
+        b, zb = selection.select(rs)
         out.append({"mode": key[0], "instance": key[1], "tag": key[2], "day": common.DAY_NAMES[key[3]],
                     "runs": len(rs), "best_run": b["run"], "best_plan": json.dumps(b["best_chromosome"]),
+                    "best_objective_common": round(zb, 3),
                     "best_objective": round(min(zs), 3), "best_objective_hw": round(b["reevaluation"]["objective_hw"], 3),
                     "mean_objective": round(statistics.mean(zs), 3),
                     "sd_objective": round(statistics.stdev(zs), 3) if len(zs) > 1 else "",
@@ -690,9 +734,9 @@ def stage_check(ctx):
     missing = []
     for inst in ("medium", "large"):
         for d in DAYS:
-            if best_run(PAPER, NP, inst, "enhanced", d) is None:
+            if not load_runs(PAPER, NP, inst, "enhanced", d):
                 missing.append(f"results/{NP}/{inst}/enhanced day{d}")
-            if inst == "medium" and best_run(PAPER, PO, inst, "enhanced", d) is None:
+            if inst == "medium" and not load_runs(PAPER, PO, inst, "enhanced", d):
                 missing.append(f"results/{PO}/medium/enhanced day{d}")
     for d in DAYS:
         if not os.path.exists(os.path.join(PAPER, "enumeration", f"medium_po_{d}.json")):
@@ -705,8 +749,8 @@ def stage_check(ctx):
 
 
 STAGES = {"check": stage_check, "ftonly": stage_ftonly, "seq_po": stage_seq_po, "seq_select": stage_seq_select,
-          "seq_nurse": stage_seq_nurse, "load": stage_load, "weights": stage_weights, "compare": stage_compare,
-          "rosters": stage_rosters, "report": stage_report}
+          "seq_nurse": stage_seq_nurse, "hospital": stage_hospital, "load": stage_load, "weights": stage_weights,
+          "compare": stage_compare, "rosters": stage_rosters, "report": stage_report}
 
 
 def main():

@@ -7,9 +7,12 @@ problem) and the actual rates the "high load".
 Instances for this study (nurses and physicians):
   medium : 0.5 x weekday rates, 6 consultation rooms, part-time shifts at 8, 9, 10, 14, 15, 19
            (Wang et al.'s base problem, per weekday)
-  large  : 1.0 x weekday rates, 10 consultation rooms, part-time shifts at 8, 9, 10, 13, 14, 15, 18, 19, 20
+  large  : 1.0 x weekday rates, 10 consultation rooms, part-time shifts at 8, 9, 10, 13, 14, 15, 17, 18, 19
            (Wang et al.'s real case: actual rates, 10 rooms, 9 candidate part-time shifts; which nine shifts
-           they used is not reported, this set is an assumption)
+           they used is not reported, this set is an assumption). Every shift ends by 22:00, the end of the
+           hospital's part-time window (Wang et al., Section 4.1: part-time shifts from 7:00 a.m. to 10:00 p.m.).
+           Until 2026-12-11 the set ended with 20 (20:00-23:00), which breaks that window; those results are
+           archived in results/_archive_pt20/ (see revision.py).
 Physician-only benchmark instances (one representative day = the "Average" column):
   wang_base     : 0.5 x average, 6 rooms, 6 part-time shifts  -> published optimum 86.656 (Slack-k)
   wang_high     : 1.0 x average, 6 rooms, 6 part-time shifts  -> published optimum 160.502 (Slack-k)
@@ -26,7 +29,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "Data")
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 PT6 = [8, 9, 10, 14, 15, 19]
-PT9 = [8, 9, 10, 13, 14, 15, 18, 19, 20]
+PT9 = [8, 9, 10, 13, 14, 15, 17, 18, 19]
+PT9_UNTIL_2026_12_11 = [8, 9, 10, 13, 14, 15, 18, 19, 20]   # superseded: 20:00-23:00 breaks the 07-22 window
+PT_WINDOW = (7, 22)   # part-time shifts must lie within 07:00-22:00 (Wang et al., 2025, Section 4.1)
 
 # Calibrated, validated settings (see DATA_CHECK.md, Section 10)
 ALIGNED = dict(policy="slack", slack_k=(15.0, 15.0), consult_cap=3.5, consult_mean_is_scale=True)
@@ -75,6 +80,7 @@ def get_instance(name):
       R<n>      n consulting rooms
       pt6, pt9  the part-time start times of the medium (6) or large (9) instance
       tri<x>    mean triage time of x minutes (nurse extension), e.g. tri3
+      ns<x>     the nurse is needed for the share x of each consultation (nurse extension), e.g. ns0.5
     e.g. 'large__ft' (the large instance without part-time shifts) or 'large__L0.5' (half the rates of the large
     instance, still with 10 rooms and 9 part-time shifts)."""
     base, *mods = name.split(VARIANT_SEP)
@@ -89,6 +95,8 @@ def get_instance(name):
             inst.rooms = int(mod[1:])
         elif mod in ("pt6", "pt9"):
             inst.pt_starts = list(PT6 if mod == "pt6" else PT9)
+        elif mod.startswith("ns"):
+            inst.extra["nurse_share"] = float(mod[2:])
         elif mod.startswith("tri"):
             inst.extra["triage_mean"] = float(mod[3:])
         else:

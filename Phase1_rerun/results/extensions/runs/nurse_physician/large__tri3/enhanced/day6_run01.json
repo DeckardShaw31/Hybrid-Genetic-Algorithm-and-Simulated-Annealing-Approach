@@ -21,7 +21,7 @@
   [
    7,
    8,
-   3,
+   4,
    0,
    0,
    0,
@@ -30,7 +30,7 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
    6,
@@ -44,17 +44,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 281.3427631416688,
+ "best_objective_crn": 286.22646025829346,
  "best_elements_crn": [
   124.0,
-  3.0,
-  139.0,
-  6.0,
-  34.41397830050776,
-  0.009594947053673614
+  0.0,
+  148.0,
+  0.0,
+  43.783904848527975,
+  0.014185136588501707
  ],
  "ga_best_chromosome": [
   [
@@ -88,12 +88,12 @@
  ],
  "ga_best_objective_crn": 288.8763706519414,
  "sa_iterations": 90,
- "unique_evaluations": 391,
- "cache_hits": 347,
+ "unique_evaluations": 234,
+ "cache_hits": 366,
  "seeded": 10,
- "sa_best_objective_crn": 288.8763706519414,
- "polish_passes": 7,
- "polish_moves": 6,
+ "sa_best_objective_crn": 287.8561296022657,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,27 +107,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 3119.941536700004,
- "simulation_s": 3119.7549110003165,
+ "runtime_s": 1497.7995214000111,
+ "simulation_s": 1497.6294263002346,
  "reevaluation": {
-  "objective": 281.0158484146099,
-  "objective_hw": 1.596234090469623,
-  "waiting": 34.08141213957309,
-  "waiting_hw": 1.591763195028538,
-  "waiting_sd": 25.650975080603875,
-  "delay": 0.01147875834557947,
-  "delay_hw": 0.005355742066546912,
-  "staffing_cost": 246.9,
+  "objective": 286.37792432087434,
+  "objective_hw": 1.9865396966147262,
+  "waiting": 43.91608959266709,
+  "waiting_hw": 1.9735311623718563,
+  "waiting_sd": 31.803096606897036,
+  "delay": 0.020611576069088047,
+  "delay_hw": 0.009281974542502836,
+  "staffing_cost": 242.4,
   "hours": [
    124.0,
-   3.0,
-   139.0,
-   6.0
+   0.0,
+   148.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 2607768085752725635
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 1,
  "day_name": "Sunday",
- "finished_at": "2026-11-25 06:06:50"
+ "finished_at": "2026-12-12 09:17:57"
 }

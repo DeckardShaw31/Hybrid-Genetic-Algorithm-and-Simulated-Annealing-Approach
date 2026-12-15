@@ -17,7 +17,7 @@
   "fixed_physicians": [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -26,7 +26,7 @@
    0,
    0,
    0,
-   1
+   0
   ],
   "beta": 2.0
  },
@@ -50,7 +50,7 @@
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -59,17 +59,17 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "best_objective_crn": 504.2958232849099,
+ "best_objective_crn": 510.21892810641606,
  "best_elements_crn": [
-  124.0,
-  6.0,
+  133.0,
+  3.0,
   156.0,
   3.0,
-  50.26216599810071,
-  0.011219095603056123
+  51.658322740630894,
+  0.020201788595058147
  ],
  "ga_best_chromosome": [
   [
@@ -89,7 +89,7 @@
   [
    6,
    7,
-   3,
+   4,
    0,
    1,
    0,
@@ -98,15 +98,15 @@
    0,
    0,
    0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 504.2958232849099,
+ "ga_best_objective_crn": 510.21892810641606,
  "sa_iterations": 90,
- "unique_evaluations": 228,
- "cache_hits": 328,
+ "unique_evaluations": 206,
+ "cache_hits": 349,
  "seeded": 10,
- "sa_best_objective_crn": 504.2958232849099,
+ "sa_best_objective_crn": 510.21892810641606,
  "polish_passes": 1,
  "polish_moves": 0,
  "weights": {
@@ -122,25 +122,25 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1405.9834289000137,
- "simulation_s": 1405.893334599561,
+ "runtime_s": 1716.8258318000007,
+ "simulation_s": 1716.6434838005807,
  "reevaluation": {
-  "objective": 504.9855736018749,
-  "objective_hw": 2.4675486551960018,
-  "waiting": 50.92052992776541,
-  "waiting_hw": 2.4548618193859975,
-  "waiting_sd": 39.55965281272077,
-  "delay": 0.021681224703145284,
-  "delay_hw": 0.011274214730591469,
-  "staffing_cost": 454.0,
+  "objective": 510.5905945393854,
+  "objective_hw": 2.383392350932945,
+  "waiting": 52.00644402758892,
+  "waiting_hw": 2.3706880004264432,
+  "waiting_sd": 38.20320699256718,
+  "delay": 0.028050170598801678,
+  "delay_hw": 0.01255956697931676,
+  "staffing_cost": 458.5,
   "hours": [
-   124.0,
-   6.0,
+   133.0,
+   3.0,
    156.0,
    3.0
   ],
@@ -150,5 +150,5 @@
  "tag": "seq_nurse_beta2",
  "run": 4,
  "day_name": "Friday",
- "finished_at": "2026-11-30 17:25:59"
+ "finished_at": "2026-12-12 11:56:53"
 }

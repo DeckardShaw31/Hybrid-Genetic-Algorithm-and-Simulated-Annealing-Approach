@@ -19,12 +19,12 @@
  "model": "wang_aligned_v1",
  "method": "msls",
  "starts": "seeded",
- "budget": 321,
+ "budget": 254,
  "best_chromosome": [
   [
    7,
    7,
-   3,
+   4,
    0,
    0,
    0,
@@ -37,7 +37,7 @@
   ],
   [
    5,
-   5,
+   6,
    3,
    0,
    0,
@@ -50,17 +50,17 @@
    1
   ]
  ],
- "best_objective_crn": 243.58595655269409,
+ "best_objective_crn": 250.2038890714862,
  "best_elements_crn": [
-  102.0,
+  109.0,
   3.0,
-  132.0,
+  141.0,
   3.0,
-  27.838609718878857,
-  0.015782277938415808
+  20.300364356772953,
+  0.001174904904414749
  ],
- "unique_evaluations": 321,
- "cache_hits": 19,
+ "unique_evaluations": 254,
+ "cache_hits": 13,
  "local_searches": 1,
  "seeded_starts": 1,
  "seeds_available": 100,
@@ -68,11 +68,11 @@
   {
    "start": 1,
    "seeded": true,
-   "start_objective": 298.0468,
-   "local_objective": 243.586,
-   "passes": 11,
-   "moves": 11,
-   "new_plans": 321,
+   "start_objective": 298.6456,
+   "local_objective": 250.2039,
+   "passes": 9,
+   "moves": 9,
+   "new_plans": 254,
    "budget_exhausted": true
   }
  ],
@@ -89,26 +89,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2229.231392200105,
- "simulation_s": 2229.141155200661,
+ "runtime_s": 1799.3879970000125,
+ "simulation_s": 1799.3084734012373,
  "reevaluation": {
-  "objective": 242.50303202230646,
-  "objective_hw": 1.2027237001779278,
-  "waiting": 26.77902212863833,
-  "waiting_hw": 1.2000318837445714,
-  "waiting_sd": 19.338296074442308,
-  "delay": 0.00800329788937558,
-  "delay_hw": 0.0037821143821395553,
-  "staffing_cost": 215.7,
+  "objective": 249.55072634047409,
+  "objective_hw": 0.8647095919987431,
+  "waiting": 19.64502175951461,
+  "waiting_hw": 0.8641638689762017,
+  "waiting_sd": 13.925843955871443,
+  "delay": 0.0019015269865042387,
+  "delay_hw": 0.0019074476228728703,
+  "staffing_cost": 229.9,
   "hours": [
-   102.0,
+   109.0,
    3.0,
-   132.0,
+   141.0,
    3.0
   ],
   "n_reps": 1000,
@@ -118,5 +118,5 @@
  "run": 7,
  "day_name": "Tuesday",
  "budget_source": "Phase1_rerun/results/extensions/runs/nurse_physician/large__L0.75/enhanced/day1_run07.json",
- "finished_at": "2026-12-02 13:01:47"
+ "finished_at": "2026-12-12 18:32:35"
 }

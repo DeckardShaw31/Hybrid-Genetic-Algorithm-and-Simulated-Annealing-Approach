@@ -1,0 +1,97 @@
+{
+ "mode": "physician_only",
+ "instance": "wang_base",
+ "day": 0,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 0
+ },
+ "job_seed": 4553038912166932457,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  3,
+  4,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "best_objective_crn": 91.96712689679946,
+ "best_elements_crn": [
+  70.0,
+  0.0,
+  0.0,
+  0.0,
+  21.927048895107742,
+  0.013359333897238344
+ ],
+ "ga_best_chromosome": [
+  3,
+  4,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "ga_best_objective_crn": 91.96712689679946,
+ "sa_iterations": 90,
+ "unique_evaluations": 178,
+ "cache_hits": 362,
+ "seeded": 10,
+ "sa_best_objective_crn": 91.96712689679946,
+ "polish_passes": 0,
+ "polish_moves": 0,
+ "weights": {
+  "alpha": 1.5,
+  "wait": 1.0,
+  "delay": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 608.1887485999614,
+ "simulation_s": 608.1258540004492,
+ "reevaluation": {
+  "objective": 91.0087156154402,
+  "objective_hw": 1.0089363515264402,
+  "waiting": 20.969001564554354,
+  "waiting_hw": 1.0052159872126278,
+  "waiting_sd": 16.198873248953,
+  "delay": 0.013238016961944241,
+  "delay_hw": 0.0043305788409294345,
+  "staffing_cost": 70.0,
+  "hours": [
+   70.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "n_reps": 1000,
+  "seed": 4553038912167932460
+ },
+ "tag": "seedonly",
+ "run": 1,
+ "day_name": "Monday",
+ "finished_at": "2026-12-12 19:33:03"
+}

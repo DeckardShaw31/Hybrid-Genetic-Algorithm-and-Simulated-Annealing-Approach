@@ -21,8 +21,8 @@
  "best_chromosome": [
   [
    8,
-   10,
-   4,
+   9,
+   5,
    0,
    0,
    0,
@@ -35,8 +35,8 @@
   ],
   [
    6,
-   8,
-   3,
+   7,
+   4,
    0,
    0,
    0,
@@ -48,20 +48,20 @@
    0
   ]
  ],
- "best_objective_crn": 315.14805452379204,
+ "best_objective_crn": 314.6494802875498,
  "best_elements_crn": [
-  131.0,
+  133.0,
   0.0,
-  170.0,
+  172.0,
   0.0,
-  48.10111661133515,
-  0.015645970818964922
+  44.04146503556703,
+  0.002671750660901358
  ],
  "ga_best_chromosome": [
   [
    8,
-   10,
-   4,
+   9,
+   5,
    0,
    0,
    0,
@@ -73,7 +73,7 @@
    0
   ],
   [
-   7,
+   6,
    9,
    4,
    0,
@@ -87,14 +87,14 @@
    0
   ]
  ],
- "ga_best_objective_crn": 322.972943767218,
+ "ga_best_objective_crn": 322.97740973983576,
  "sa_iterations": 90,
- "unique_evaluations": 309,
- "cache_hits": 345,
+ "unique_evaluations": 244,
+ "cache_hits": 356,
  "seeded": 10,
- "sa_best_objective_crn": 322.972943767218,
- "polish_passes": 4,
- "polish_moves": 3,
+ "sa_best_objective_crn": 316.99877696065795,
+ "polish_passes": 2,
+ "polish_moves": 1,
  "weights": {
   "alpha": 3.0,
   "beta": 0.8,
@@ -108,26 +108,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2035.1404144999979,
- "simulation_s": 2035.026926800143,
+ "runtime_s": 2286.4586286999984,
+ "simulation_s": 2286.255508299975,
  "reevaluation": {
-  "objective": 313.4032343372769,
-  "objective_hw": 2.0032006719862183,
-  "waiting": 46.33535667796759,
-  "waiting_hw": 1.9914166985349442,
-  "waiting_sd": 32.09131877703861,
-  "delay": 0.022625886436440656,
-  "delay_hw": 0.009881538292531763,
-  "staffing_cost": 267.0,
+  "objective": 313.3650042151747,
+  "objective_hw": 2.0546472104095623,
+  "waiting": 42.75993136496458,
+  "waiting_hw": 2.053398874477818,
+  "waiting_sd": 33.090150296398974,
+  "delay": 0.0016909500700506479,
+  "delay_hw": 0.0012844299291778932,
+  "staffing_cost": 270.6,
   "hours": [
-   131.0,
+   133.0,
    0.0,
-   170.0,
+   172.0,
    0.0
   ],
   "n_reps": 1000,
@@ -136,5 +136,5 @@
  "tag": "w_alpha3",
  "run": 2,
  "day_name": "Thursday",
- "finished_at": "2026-11-24 17:27:32"
+ "finished_at": "2026-12-12 03:12:29"
 }

@@ -21,7 +21,7 @@
  "best_chromosome": [
   [
    9,
-   9,
+   10,
    4,
    0,
    0,
@@ -31,15 +31,15 @@
    0,
    0,
    0,
-   2
+   0
   ],
   [
-   7,
+   6,
    7,
    3,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -48,14 +48,14 @@
    1
   ]
  ],
- "best_objective_crn": 271.1509443041279,
+ "best_objective_crn": 278.4032491303448,
  "best_elements_crn": [
-  132.0,
-  3.0,
-  171.0,
+  124.0,
   6.0,
-  26.624454106830154,
-  0.008830065765911214
+  178.0,
+  0.0,
+  38.52935915817434,
+  0.02462999072349613
  ],
  "ga_best_chromosome": [
   [
@@ -89,12 +89,12 @@
  ],
  "ga_best_objective_crn": 279.95855527396367,
  "sa_iterations": 90,
- "unique_evaluations": 340,
- "cache_hits": 354,
+ "unique_evaluations": 312,
+ "cache_hits": 352,
  "seeded": 10,
  "sa_best_objective_crn": 279.95855527396367,
- "polish_passes": 5,
- "polish_moves": 4,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.6,
@@ -108,27 +108,27 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2180.1231680999917,
- "simulation_s": 2179.9882934001216,
+ "runtime_s": 2163.8427725000074,
+ "simulation_s": 2163.7145327006,
  "reevaluation": {
-  "objective": 270.4755200976613,
-  "objective_hw": 1.209241391658403,
-  "waiting": 25.949399216328313,
-  "waiting_hw": 1.203859787677978,
-  "waiting_sd": 19.399982051799636,
-  "delay": 0.008706960444319789,
-  "delay_hw": 0.0057972448822440235,
-  "staffing_cost": 244.5,
+  "objective": 277.8595613598941,
+  "objective_hw": 1.6398656955046582,
+  "waiting": 37.97888901716034,
+  "waiting_hw": 1.6287641888671265,
+  "waiting_sd": 26.247239382904315,
+  "delay": 0.02689078091124265,
+  "delay_hw": 0.009208633441570765,
+  "staffing_cost": 239.8,
   "hours": [
-   132.0,
-   3.0,
-   171.0,
-   6.0
+   124.0,
+   6.0,
+   178.0,
+   0.0
   ],
   "n_reps": 1000,
   "seed": 4331979337135457033
@@ -136,5 +136,5 @@
  "tag": "w_beta0.6",
  "run": 1,
  "day_name": "Thursday",
- "finished_at": "2026-11-24 18:10:18"
+ "finished_at": "2026-12-12 03:48:49"
 }

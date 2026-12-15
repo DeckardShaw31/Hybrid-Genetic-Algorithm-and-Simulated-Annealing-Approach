@@ -23,8 +23,8 @@
    8,
    4,
    0,
-   1,
    0,
+   1,
    0,
    0,
    0,
@@ -37,8 +37,8 @@
    7,
    3,
    0,
-   1,
    0,
+   1,
    0,
    0,
    0,
@@ -47,14 +47,14 @@
    1
   ]
  ],
- "best_objective_crn": 290.04148501114116,
+ "best_objective_crn": 295.37018913734306,
  "best_elements_crn": [
   124.0,
   6.0,
   148.0,
   6.0,
-  31.42813596482412,
-  0.004449682105683564
+  36.71646974571167,
+  0.01790646387713291
  ],
  "ga_best_chromosome": [
   [
@@ -63,13 +63,13 @@
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ],
   [
    6,
@@ -77,23 +77,23 @@
    4,
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   0
   ]
  ],
- "ga_best_objective_crn": 294.6795270425004,
+ "ga_best_objective_crn": 296.1216291115048,
  "sa_iterations": 90,
- "unique_evaluations": 305,
- "cache_hits": 331,
+ "unique_evaluations": 343,
+ "cache_hits": 325,
  "seeded": 10,
- "sa_best_objective_crn": 294.4520109264779,
- "polish_passes": 3,
- "polish_moves": 2,
+ "sa_best_objective_crn": 296.1216291115048,
+ "polish_passes": 4,
+ "polish_moves": 3,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,21 +107,21 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 2438.1619173000217,
- "simulation_s": 2438.0239332006313,
+ "runtime_s": 2367.136026299966,
+ "simulation_s": 2367.0163540001377,
  "reevaluation": {
-  "objective": 289.6165513651226,
-  "objective_hw": 1.4085222767785743,
-  "waiting": 31.002988942185876,
-  "waiting_hw": 1.406200177722366,
-  "waiting_sd": 22.660660725008448,
-  "delay": 0.004520807645557448,
-  "delay_hw": 0.0020190963405726865,
+  "objective": 294.7724270530777,
+  "objective_hw": 1.4774088894575796,
+  "waiting": 36.14487410627431,
+  "waiting_hw": 1.4726378430900853,
+  "waiting_sd": 23.73129164805244,
+  "delay": 0.009184315601139283,
+  "delay_hw": 0.0044018132396639,
   "staffing_cost": 258.6,
   "hours": [
    124.0,
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 9,
  "day_name": "Thursday",
- "finished_at": "2026-11-25 05:42:50"
+ "finished_at": "2026-12-12 09:20:15"
 }

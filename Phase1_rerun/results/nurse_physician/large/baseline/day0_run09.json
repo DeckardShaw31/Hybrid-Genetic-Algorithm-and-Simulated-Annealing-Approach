@@ -11,48 +11,50 @@
   "initial_temperature": 100.0,
   "final_temperature": 1.0,
   "cooling_rate": 0.95,
-  "n_reps": 500
+  "n_reps": 500,
+  "seed_fraction": 0.0,
+  "polish": 0
  },
  "job_seed": 2790537924613873425,
  "model": "wang_aligned_v1",
  "best_chromosome": [
   [
-   7,
+   8,
    9,
-   5,
-   1,
+   4,
+   0,
+   0,
+   0,
+   0,
    0,
    1,
    0,
-   0,
    1,
-   1,
-   0,
    1
   ],
   [
-   5,
-   8,
-   4,
-   1,
-   0,
-   1,
-   1,
+   7,
+   7,
+   3,
    0,
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  ],
- "best_objective_crn": 326.4856657801232,
+ "best_objective_crn": 322.3277230023197,
  "best_elements_crn": [
   132.0,
+  3.0,
+  163.0,
   9.0,
-  164.0,
-  15.0,
-  31.785590167310506,
-  2.5204270887043023e-05
+  44.56743655038513,
+  0.020095483978173845
  ],
  "ga_best_chromosome": [
   [
@@ -61,21 +63,21 @@
    5,
    1,
    0,
-   1,
-   0,
    0,
    1,
    0,
    0,
-   1
+   0,
+   0,
+   0
   ],
   [
    5,
    8,
    4,
-   1,
    0,
    1,
+   0,
    1,
    0,
    0,
@@ -84,26 +86,48 @@
    0
   ]
  ],
- "ga_best_objective_crn": 327.2902070683338,
+ "ga_best_objective_crn": 327.7828026900876,
  "sa_iterations": 90,
- "unique_evaluations": 271,
- "cache_hits": 269,
- "runtime_s": 2833.661414699978,
- "simulation_s": 2833.486308499472,
+ "unique_evaluations": 280,
+ "cache_hits": 260,
+ "seeded": 0,
+ "sa_best_objective_crn": 322.3277230023197,
+ "polish_passes": 0,
+ "polish_moves": 0,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 2866.881368100003,
+ "simulation_s": 2866.718101499602,
  "reevaluation": {
-  "objective": 326.8024360722092,
-  "objective_hw": 1.4392462129391086,
-  "waiting": 32.10100330606099,
-  "waiting_hw": 1.4391159157659703,
-  "waiting_sd": 23.191091871395788,
-  "delay": 0.0004775887160708274,
-  "delay_hw": 0.00041547904156958996,
-  "staffing_cost": 294.70000000000005,
+  "objective": 322.7356353997198,
+  "objective_hw": 1.8725020108317256,
+  "waiting": 44.91952051548833,
+  "waiting_hw": 1.8543015577632251,
+  "waiting_sd": 29.881733161481137,
+  "delay": 0.03870496141046839,
+  "delay_hw": 0.01672073852901355,
+  "staffing_cost": 277.70000000000005,
   "hours": [
    132.0,
-   9.0,
-   164.0,
-   15.0
+   3.0,
+   163.0,
+   9.0
   ],
   "n_reps": 1000,
   "seed": 2790537924614873428
@@ -111,5 +135,5 @@
  "tag": "baseline",
  "run": 9,
  "day_name": "Monday",
- "finished_at": "2026-11-07 17:47:53"
+ "finished_at": "2026-12-11 15:10:52"
 }

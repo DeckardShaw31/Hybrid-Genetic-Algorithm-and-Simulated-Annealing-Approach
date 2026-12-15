@@ -21,7 +21,7 @@
   [
    7,
    7,
-   3,
+   4,
    0,
    0,
    0,
@@ -47,14 +47,14 @@
    1
   ]
  ],
- "best_objective_crn": 245.4336226736224,
+ "best_objective_crn": 248.95185549447277,
  "best_elements_crn": [
   102.0,
   3.0,
-  132.0,
+  141.0,
   3.0,
-  29.690348743161447,
-  0.014424643486992057
+  26.04650718820726,
+  0.0017827687551609727
  ],
  "ga_best_chromosome": [
   [
@@ -69,7 +69,7 @@
    0,
    0,
    0,
-   0
+   1
   ],
   [
    5,
@@ -83,17 +83,17 @@
    0,
    0,
    0,
-   0
+   1
   ]
  ],
- "ga_best_objective_crn": 250.66746627386104,
+ "ga_best_objective_crn": 248.95185549447277,
  "sa_iterations": 90,
- "unique_evaluations": 290,
- "cache_hits": 368,
+ "unique_evaluations": 238,
+ "cache_hits": 334,
  "seeded": 10,
- "sa_best_objective_crn": 250.66746627386104,
- "polish_passes": 4,
- "polish_moves": 3,
+ "sa_best_objective_crn": 248.95185549447277,
+ "polish_passes": 1,
+ "polish_moves": 0,
  "weights": {
   "alpha": 1.5,
   "beta": 0.8,
@@ -107,26 +107,26 @@
   13,
   14,
   15,
+  17,
   18,
-  19,
-  20
+  19
  ],
  "rooms": 10,
- "runtime_s": 1810.0378968000005,
- "simulation_s": 1809.8622686997987,
+ "runtime_s": 1125.2187090999796,
+ "simulation_s": 1125.1246485998272,
  "reevaluation": {
-  "objective": 246.76613754665732,
-  "objective_hw": 1.33194890041975,
-  "waiting": 31.00767728593645,
-  "waiting_hw": 1.3225961487525215,
-  "waiting_sd": 21.31339696715713,
-  "delay": 0.01948675357362886,
-  "delay_hw": 0.00813655860938381,
-  "staffing_cost": 215.7,
+  "objective": 250.08272585426533,
+  "objective_hw": 1.151123808710739,
+  "waiting": 27.164599904399562,
+  "waiting_hw": 1.1473249736073987,
+  "waiting_sd": 18.488933780649607,
+  "delay": 0.006041983288596265,
+  "delay_hw": 0.005281869899726581,
+  "staffing_cost": 222.9,
   "hours": [
    102.0,
    3.0,
-   132.0,
+   141.0,
    3.0
   ],
   "n_reps": 1000,
@@ -135,5 +135,5 @@
  "tag": "enhanced",
  "run": 10,
  "day_name": "Monday",
- "finished_at": "2026-11-24 12:00:45"
+ "finished_at": "2026-12-11 22:22:00"
 }

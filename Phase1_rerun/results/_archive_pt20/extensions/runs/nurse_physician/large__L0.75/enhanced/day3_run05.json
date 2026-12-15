@@ -1,0 +1,139 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__L0.75",
+ "day": 3,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1
+ },
+ "job_seed": 3042292659283397791,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   7,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   5,
+   6,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 243.13684183318588,
+ "best_elements_crn": [
+  109.0,
+  0.0,
+  132.0,
+  3.0,
+  24.901370153252213,
+  0.011823893311230464
+ ],
+ "ga_best_chromosome": [
+  [
+   7,
+   7,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   6,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 257.64468376399265,
+ "sa_iterations": 90,
+ "unique_evaluations": 316,
+ "cache_hits": 370,
+ "seeded": 10,
+ "sa_best_objective_crn": 257.64468376399265,
+ "polish_passes": 5,
+ "polish_moves": 4,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  18,
+  19,
+  20
+ ],
+ "rooms": 10,
+ "runtime_s": 1856.4552628000092,
+ "simulation_s": 1856.3075047998573,
+ "reevaluation": {
+  "objective": 242.67129316218583,
+  "objective_hw": 1.063723769629663,
+  "waiting": 24.445653805635178,
+  "waiting_hw": 1.0588652739345001,
+  "waiting_sd": 17.063421770424654,
+  "delay": 0.00854645218355827,
+  "delay_hw": 0.004604950012482852,
+  "staffing_cost": 218.2,
+  "hours": [
+   109.0,
+   0.0,
+   132.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 3042292659284397794
+ },
+ "tag": "enhanced",
+ "run": 5,
+ "day_name": "Thursday",
+ "finished_at": "2026-11-24 12:20:08"
+}

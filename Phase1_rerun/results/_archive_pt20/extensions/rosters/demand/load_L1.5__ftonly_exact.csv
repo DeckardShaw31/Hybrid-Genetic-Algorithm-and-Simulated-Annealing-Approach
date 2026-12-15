@@ -1,0 +1,8 @@
+day,nurse_FT_day,nurse_FT_evening,nurse_FT_night,nurse_PT_8,nurse_PT_9,nurse_PT_10,nurse_PT_13,nurse_PT_14,nurse_PT_15,nurse_PT_18,nurse_PT_19,nurse_PT_20,physician_FT_day,physician_FT_evening,physician_FT_night,physician_PT_8,physician_PT_9,physician_PT_10,physician_PT_13,physician_PT_14,physician_PT_15,physician_PT_18,physician_PT_19,physician_PT_20
+Monday,12,14,7,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Tuesday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Wednesday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Thursday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Friday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Saturday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
+Sunday,12,13,6,0,0,0,0,0,0,0,0,0,9,10,5,0,0,0,0,0,0,0,0,0
