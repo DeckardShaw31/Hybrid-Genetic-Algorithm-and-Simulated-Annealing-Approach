@@ -154,6 +154,7 @@ def test_seq_groups():
     ctx = _ctx()
     names = [s[1] for s in rv.seq_settings()]
     assert names.count("beta2") == 2 and names.count("triage7") == 2
+    assert all(names.count(f"nurse_share{x:g}") == 2 for x in rv.NURSE_SHARES)
     sel = rv.sequential_physicians()
     if not sel:
         return

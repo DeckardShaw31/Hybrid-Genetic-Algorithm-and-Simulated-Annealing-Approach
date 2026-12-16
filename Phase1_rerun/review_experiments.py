@@ -116,8 +116,10 @@ NOPT_SEED, NOPT_REPS = 20261203, 5000   # common replications of the A2 comparis
 SEQ_SETTINGS = [("beta", 2.0), ("beta", 1.2), ("triage", 7.0)]
 SEQ_INSTANCES = ("medium", "large")
 # revision 2026-12: the nurse is needed for half of each consultation instead of all of it (Assumption 2a),
-# medium instance only
-SEQ_SETTINGS_EXTRA = {"medium": [("nurse_share", 0.5)]}
+# medium instance only. Supervisor review of 2026-12-16: shares 0.5-0.9 on both instances, to find the share from
+# which joint planning lowers the objective (the medium runs with share 0.5 exist and are skipped).
+NURSE_SHARES = (0.5, 0.6, 0.7, 0.8, 0.9)
+SEQ_SETTINGS_EXTRA = {inst: [("nurse_share", x) for x in NURSE_SHARES] for inst in ("medium", "large")}
 
 
 def seq_tag(param, value):

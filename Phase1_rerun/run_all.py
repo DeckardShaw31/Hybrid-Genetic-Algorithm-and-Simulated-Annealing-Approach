@@ -47,6 +47,11 @@ Stages (default order):
                    block 4: MSLS on the large instance and seeding without polishing (rev2_msls_large,
                    rev2_msls_loadpt, rev_seedonly, rev_msls_eval) | block 5: rev_select, comparisons, rosters,
                    service levels, decomposition check, precision, tables and reports.
+  --phase review4: the supervisor review of 2026-12-16 (RUN_REVIEW4_ON_WS3.md), a bundle after each block:
+                   block 1: rev4_check, rev4_runs (SO-HGASA-SP runs 11-30 on the seven large days), rev4_select,
+                   rev4_compare (best of 10 against best of 30 on the comparison replications), rev4_rosters,
+                   rev4_report | block 2: revision_check, rev_seq_joint, rev_seq_nurse (nurse shares 0.5-0.9 on both
+                   instances), rev_select, rev_seq_compare, rev_seq_rosters, rev_report.
   bundle       zip results + logs into results_bundle_<host>_<time>.zip in the repository root
 
 Finished optimization runs are skipped, so after an interruption simply start the same command again.
@@ -105,15 +110,22 @@ REVISION = (["revision_check", "rev_archive", "rev_timing", "rev_summarize", "ss
             + ["rev_select", "ext_compare", "rev_seq_compare", "rev2_compare", "ext_rosters", "rev_seq_rosters",
                "rev_service", "rev_decomposition", "rev_precision", "rev_tables", "ext_report", "rev_report",
                "bundle"])
+# Supervisor review of 2026-12-16 (review4.py, RUN_REVIEW4_ON_WS3.md). Block 1: runs 11-30 of SO-HGASA-SP on the large
+# days and the best-of-30 comparison. Block 2: nurse shares 0.5-0.9 on both instances (joint and sequential plans).
+REVIEW4 = (["rev4_check", "rev4_runs", "rev4_select", "rev4_compare", "rev4_rosters", "rev4_report", "bundle"]
+           + ["revision_check", "rev_seq_joint", "rev_seq_nurse", "rev_select", "rev_seq_compare", "rev_seq_rosters",
+              "rev_report", "bundle"])
+REV4_STAGES = {"rev4_check": "check", "rev4_runs": "runs", "rev4_select": "select", "rev4_compare": "compare",
+               "rev4_rosters": "rosters", "rev4_report": "report"}
 REVISION_STAGES = {"revision_check": "check", "rev_archive": "archive", "rev_select": "select", "rev_timing": "timing",
                    "rev_service": "service", "rev_decomposition": "decomposition", "rev_precision": "precision",
                    "rev_tables": "tables"}
 STAGES = list(dict.fromkeys(PHASE1 + PHASE2 + IMPROVE + ENUMERATE + EXTEND + REVIEW + REVIEW2 + REVIEW3
-                            + REVISION)) + ["bundle"]
+                            + REVISION + REVIEW4)) + ["bundle"]
 ENH1 = ["--set", "seed_fraction=0.2", "--set", "polish=1", "--tag", "enhanced"]
 ENH2 = ["--set", "eliminate=1", "--tag", "enhanced"]
 GATING = {"check", "validate", "ssp_check", "ext_check", "rev_check", "rev2_check", "rev3_check", "rev_archive",
-          "revision_check"}
+          "revision_check", "rev4_check"}
 REV_STAGES = {"rev_check": "check", "rev_msls": "msls", "rev_msls_random": "msls_random", "rev_msls_eval": "msls_eval",
               "rev_seq_joint": "seq_joint", "rev_seq_nurse": "seq_nurse", "rev_seq_compare": "seq_compare",
               "rev_seq_rosters": "seq_rosters", "rev_report": "report", "rev_seedonly": "seedonly"}
@@ -135,6 +147,9 @@ def default_workers():
 def stage_commands(stage, a):
     r = os.path.join("Phase1_rerun", "run_phase1.py")
     w = ["--workers", str(a.workers)]
+    if stage in REV4_STAGES:
+        cmd = [PY, os.path.join("Phase1_rerun", "review4.py"), REV4_STAGES[stage]] + w
+        return [cmd + (["--smoke"] if a.ext_smoke else [])]
     if stage in REVISION_STAGES:
         cmd = [PY, os.path.join("Phase1_rerun", "revision.py"), REVISION_STAGES[stage]] + w
         return [cmd + (["--smoke"] if a.ext_smoke else [])]
@@ -242,7 +257,7 @@ def main():
     ap.add_argument("--workers", type=int, default=default_workers())
     ap.add_argument("--stages", default=None, help="comma-separated subset of: " + ", ".join(STAGES))
     ap.add_argument("--phase", choices=["1", "2", "all", "improve", "enumerate", "extend", "review", "review2", "review3",
-                                       "revision"], default="all",
+                                       "revision", "review4"], default="all",
                     help="run the stages of one phase (plus bundle); ignored when --stages is given")
     ap.add_argument("--ext-smoke", action="store_true",
                     help="extension and review stages with tiny settings (results in results/extensions_smoke "
@@ -259,7 +274,7 @@ def main():
     if a.stages is None:
         seq = {"1": PHASE1, "2": PHASE2, "all": PHASE1 + PHASE2, "improve": IMPROVE, "enumerate": ENUMERATE,
                "extend": EXTEND, "review": REVIEW, "review2": REVIEW2, "review3": REVIEW3,
-               "revision": REVISION}[a.phase]
+               "revision": REVISION, "review4": REVIEW4}[a.phase]
         a.stages = ",".join(seq + ([] if seq[-1] == "bundle" else ["bundle"]))
     stages = [s.strip() for s in a.stages.split(",") if s.strip()]
     unknown = [s for s in stages if s not in STAGES]

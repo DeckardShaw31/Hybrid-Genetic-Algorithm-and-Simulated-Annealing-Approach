@@ -22,6 +22,7 @@ PATTERNS = [
     "Phase1_rerun/*.py", "Phase1_rerun/tests/*.py", "Phase1_rerun/README.md", "Phase1_rerun/EXTENSIONS.md",
     "Phase1_rerun/REVIEW_EXPERIMENTS.md", "run_review.py", "RUN_REVIEW_ON_WS3.md",
     "run_revision.py", "run_nurse_share.py", "RUN_REVISION_ON_WS3.md", "fix.md",
+    "run_review4.py", "RUN_REVIEW4_ON_WS3.md",
     "Phase2/*.py", "Phase2/tests/*.py", "Phase2/README.md",
     "tools/*.py", "tools/requirements-ws3.txt",
     "Data/table_A1_arrival_rates.csv",
