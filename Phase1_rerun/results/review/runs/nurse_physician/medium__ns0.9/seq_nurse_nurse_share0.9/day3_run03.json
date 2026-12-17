@@ -1,0 +1,135 @@
+{
+ "mode": "nurse_physician",
+ "instance": "medium__ns0.9",
+ "day": 3,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "fixed_physicians": [
+   4,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "job_seed": 2428925126482411496,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   4,
+   5,
+   2,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   4,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 174.53836786534484,
+ "best_elements_crn": [
+  78.0,
+  0.0,
+  85.0,
+  3.0,
+  24.731455903617977,
+  0.06897065390894835
+ ],
+ "ga_best_chromosome": [
+  [
+   4,
+   5,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   4,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 174.62544823740762,
+ "sa_iterations": 90,
+ "unique_evaluations": 176,
+ "cache_hits": 385,
+ "seeded": 10,
+ "sa_best_objective_crn": 174.62544823740762,
+ "polish_passes": 2,
+ "polish_moves": 1,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  14,
+  15,
+  19
+ ],
+ "rooms": 6,
+ "runtime_s": 617.8718769000116,
+ "simulation_s": 617.7317825998471,
+ "reevaluation": {
+  "objective": 173.95932390537368,
+  "objective_hw": 1.2641197821366574,
+  "waiting": 24.098689462001385,
+  "waiting_hw": 1.2175467590353444,
+  "waiting_sd": 19.620545111878716,
+  "delay": 0.0868781477907518,
+  "delay_hw": 0.031174215224882475,
+  "staffing_cost": 149.60000000000002,
+  "hours": [
+   78.0,
+   0.0,
+   85.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 2428925126483411499
+ },
+ "tag": "seq_nurse_nurse_share0.9",
+ "run": 3,
+ "day_name": "Thursday",
+ "finished_at": "2026-12-17 00:30:11"
+}

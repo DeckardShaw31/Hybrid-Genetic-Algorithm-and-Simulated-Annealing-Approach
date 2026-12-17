@@ -1,0 +1,153 @@
+{
+ "mode": "nurse_physician",
+ "instance": "large__ns0.5",
+ "day": 1,
+ "params": {
+  "population_size": 50,
+  "num_generation": 200,
+  "tournament_size": 3,
+  "crossover_probability": 1.0,
+  "mutation_probability": 0.3,
+  "initial_temperature": 100.0,
+  "final_temperature": 1.0,
+  "cooling_rate": 0.95,
+  "n_reps": 500,
+  "seed_fraction": 0.2,
+  "polish": 1,
+  "fixed_physicians": [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "job_seed": 1467763654524775032,
+ "model": "wang_aligned_v1",
+ "best_chromosome": [
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "best_objective_crn": 275.531921854934,
+ "best_elements_crn": [
+  133.0,
+  3.0,
+  133.0,
+  3.0,
+  28.03177317522335,
+  4.9559903556939844e-05
+ ],
+ "ga_best_chromosome": [
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   6,
+   7,
+   4,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ga_best_objective_crn": 275.531921854934,
+ "sa_iterations": 90,
+ "unique_evaluations": 228,
+ "cache_hits": 324,
+ "seeded": 10,
+ "sa_best_objective_crn": 275.531921854934,
+ "polish_passes": 1,
+ "polish_moves": 0,
+ "weights": {
+  "alpha": 1.5,
+  "beta": 0.8,
+  "gamma": 1.0,
+  "delta": 3.0
+ },
+ "pt_starts": [
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19
+ ],
+ "rooms": 10,
+ "runtime_s": 2469.874073500003,
+ "simulation_s": 2469.6827919000207,
+ "reevaluation": {
+  "objective": 276.5717421985214,
+  "objective_hw": 1.2503407874286825,
+  "waiting": 29.071167280277617,
+  "waiting_hw": 1.2502250478151855,
+  "waiting_sd": 20.147149806462984,
+  "delay": 0.0001916394145868736,
+  "delay_hw": 0.00018354941589346143,
+  "staffing_cost": 247.5,
+  "hours": [
+   133.0,
+   3.0,
+   133.0,
+   3.0
+  ],
+  "n_reps": 1000,
+  "seed": 1467763654525775035
+ },
+ "tag": "seq_nurse_nurse_share0.5",
+ "run": 6,
+ "day_name": "Tuesday",
+ "finished_at": "2026-12-16 21:16:41"
+}

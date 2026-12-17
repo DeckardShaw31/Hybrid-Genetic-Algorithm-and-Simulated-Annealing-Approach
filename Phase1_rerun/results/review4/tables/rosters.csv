@@ -1,0 +1,5 @@
+group,label,nurses,physicians,total,lower_bound,proven_optimal,status,runtime_s
+more_large,ftonly_exact,31,24,55,55,True,Optimal / Optimal,81.4
+more_large,joint,30,23,53,53,True,Optimal / Optimal,81.3
+more_large,joint30,30,23,53,53,True,Optimal / Optimal,137.8
+more_large,seq_opt,31,24,55,55,True,Optimal / Optimal,145.6

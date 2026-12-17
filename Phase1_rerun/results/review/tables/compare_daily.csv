@@ -139,6 +139,146 @@ seq_medium_nurse_share0.5,medium__ns0.5,{},seq_opt,Thursday,4/4/2,4/4/2,156,0,14
 seq_medium_nurse_share0.5,medium__ns0.5,{},seq_opt,Friday,4/4/2,4/4/2,156,0,140.4,18.373,0.651,0.029,0.013,158.86,0.669,2000
 seq_medium_nurse_share0.5,medium__ns0.5,{},seq_opt,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,20.932,0.685,0.02,0.008,155.093,0.696,2000
 seq_medium_nurse_share0.5,medium__ns0.5,{},seq_opt,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,20.827,0.684,0.022,0.009,154.992,0.696,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Monday,4/4/2,4/4/2,156,0,140.4,23.24,0.817,0.05,0.019,163.791,0.845,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Tuesday,4/4/2,4/4/2,156,0,140.4,21.108,0.743,0.041,0.017,161.63,0.768,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Wednesday,4/4/2,4/4/2,156,0,140.4,21.065,0.744,0.039,0.016,161.583,0.767,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Thursday,4/4/2,4/4/2,156,0,140.4,20.993,0.739,0.038,0.016,161.508,0.762,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Friday,4/4/2,4/4/2,156,0,140.4,21.053,0.74,0.038,0.015,161.568,0.763,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Saturday,4/4/2,3/4/2 + {10},151,3,136.9,21.063,0.698,0.026,0.01,158.041,0.712,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},joint,Sunday,4/4/2,3/4/2 + {10},151,3,136.9,20.968,0.698,0.027,0.011,157.95,0.714,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Monday,4/4/2,4/4/2,156,0,140.4,23.24,0.817,0.05,0.019,163.791,0.845,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Tuesday,4/4/2,4/4/2,156,0,140.4,21.108,0.743,0.041,0.017,161.63,0.768,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Wednesday,4/4/2,4/4/2,156,0,140.4,21.065,0.744,0.039,0.016,161.583,0.767,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Thursday,4/4/2,4/4/2,156,0,140.4,20.993,0.739,0.038,0.016,161.508,0.762,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Friday,4/4/2,4/4/2,156,0,140.4,21.053,0.74,0.038,0.015,161.568,0.763,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,23.972,0.78,0.028,0.01,158.156,0.793,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_equal,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,23.825,0.776,0.029,0.011,158.013,0.79,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Monday,5/5/3,4/4/2,180,0,159.6,15.218,0.55,0.015,0.007,174.863,0.559,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Tuesday,5/5/3,4/4/2,180,0,159.6,13.914,0.511,0.013,0.007,173.554,0.522,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Wednesday,5/5/3,4/4/2,180,0,159.6,13.884,0.511,0.013,0.007,173.521,0.521,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Thursday,5/5/3,4/4/2,180,0,159.6,13.844,0.507,0.013,0.007,173.482,0.518,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Friday,5/5/3,4/4/2,180,0,159.6,13.891,0.508,0.012,0.007,173.528,0.518,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Saturday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,15.617,0.521,0.008,0.003,168.941,0.525,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_plus1,Sunday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,15.543,0.522,0.008,0.003,168.867,0.525,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Monday,4/4/2,4/4/2,156,0,140.4,23.24,0.817,0.05,0.019,163.791,0.845,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Tuesday,4/4/2,4/4/2,156,0,140.4,21.108,0.743,0.041,0.017,161.63,0.768,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Wednesday,4/4/2,4/4/2,156,0,140.4,21.065,0.744,0.039,0.016,161.583,0.767,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Thursday,4/4/2,4/4/2,156,0,140.4,20.993,0.739,0.038,0.016,161.508,0.762,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Friday,4/4/2,4/4/2,156,0,140.4,21.053,0.74,0.038,0.015,161.568,0.763,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Saturday,4/4/2 + {9},3/4/2 + {9},154,6,140.5,20.24,0.684,0.026,0.01,160.817,0.698,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_load,Sunday,4/4/2 + {9},3/4/2 + {9},154,6,140.5,20.139,0.685,0.027,0.011,160.72,0.701,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Monday,4/4/2,4/4/2,156,0,140.4,23.24,0.817,0.05,0.019,163.791,0.845,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Tuesday,4/4/2,4/4/2,156,0,140.4,21.108,0.743,0.041,0.017,161.63,0.768,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Wednesday,4/4/2,4/4/2,156,0,140.4,21.065,0.744,0.039,0.016,161.583,0.767,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Thursday,4/4/2,4/4/2,156,0,140.4,20.993,0.739,0.038,0.016,161.508,0.762,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Friday,4/4/2,4/4/2,156,0,140.4,21.053,0.74,0.038,0.015,161.568,0.763,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,23.972,0.78,0.028,0.01,158.156,0.793,2000
+seq_medium_nurse_share0.6,medium__ns0.6,{},seq_opt,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,23.825,0.776,0.029,0.011,158.013,0.79,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Monday,4/4/2 + {19},4/4/2,159,3,144.0,23.466,0.774,0.05,0.02,167.615,0.8,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Tuesday,4/4/2 + {19},4/4/2,159,3,144.0,21.266,0.708,0.04,0.015,165.385,0.728,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Wednesday,4/4/2 + {19},4/4/2,159,3,144.0,21.208,0.708,0.038,0.012,165.322,0.725,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Thursday,4/4/2 + {19},4/4/2,159,3,144.0,21.169,0.706,0.037,0.012,165.28,0.723,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Friday,4/4/2 + {19},4/4/2,159,3,144.0,21.227,0.706,0.038,0.012,165.342,0.724,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Saturday,4/4/2,3/4/2 + {10},151,3,136.9,24.106,0.803,0.043,0.013,161.136,0.823,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},joint,Sunday,4/4/2,3/4/2 + {10},151,3,136.9,23.988,0.798,0.043,0.012,161.017,0.818,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Monday,4/4/2,4/4/2,156,0,140.4,27.556,0.958,0.078,0.028,168.191,0.999,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Tuesday,4/4/2,4/4/2,156,0,140.4,25.013,0.875,0.062,0.025,165.599,0.911,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Wednesday,4/4/2,4/4/2,156,0,140.4,24.915,0.873,0.061,0.024,165.498,0.908,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Thursday,4/4/2,4/4/2,156,0,140.4,24.846,0.867,0.058,0.024,165.421,0.902,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Friday,4/4/2,4/4/2,156,0,140.4,24.921,0.87,0.061,0.025,165.505,0.906,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,28.301,0.931,0.047,0.013,162.541,0.949,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_equal,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,28.13,0.925,0.046,0.013,162.369,0.942,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Monday,5/5/3,4/4/2,180,0,159.6,15.952,0.579,0.018,0.009,175.606,0.591,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Tuesday,5/5/3,4/4/2,180,0,159.6,14.591,0.533,0.011,0.006,174.225,0.54,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Wednesday,5/5/3,4/4/2,180,0,159.6,14.554,0.534,0.011,0.005,174.186,0.541,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Thursday,5/5/3,4/4/2,180,0,159.6,14.527,0.532,0.011,0.005,174.159,0.539,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Friday,5/5/3,4/4/2,180,0,159.6,14.573,0.532,0.011,0.005,174.206,0.539,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Saturday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,16.314,0.549,0.01,0.004,169.644,0.553,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_plus1,Sunday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,16.219,0.547,0.01,0.004,169.548,0.551,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Monday,4/4/3,4/4/2,165,0,147.6,23.977,0.834,0.03,0.016,171.667,0.852,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Tuesday,4/4/3,4/4/2,165,0,147.6,21.941,0.77,0.026,0.015,169.619,0.789,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Wednesday,4/4/3,4/4/2,165,0,147.6,21.862,0.769,0.027,0.015,169.541,0.788,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Thursday,4/4/3,4/4/2,165,0,147.6,21.806,0.764,0.026,0.015,169.482,0.783,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Friday,4/4/3,4/4/2,165,0,147.6,21.85,0.764,0.026,0.015,169.528,0.784,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Saturday,4/4/2 + {9},3/4/2 + {9},154,6,140.5,22.817,0.782,0.042,0.012,163.442,0.801,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_load,Sunday,4/4/2 + {9},3/4/2 + {9},154,6,140.5,22.711,0.778,0.042,0.012,163.338,0.797,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Monday,4/4/2 + {19},4/4/2,159,3,144.0,23.466,0.774,0.05,0.02,167.615,0.8,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Tuesday,4/4/2 + {19},4/4/2,159,3,144.0,21.266,0.708,0.04,0.015,165.385,0.728,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Wednesday,4/4/2 + {19},4/4/2,159,3,144.0,21.208,0.708,0.038,0.012,165.322,0.725,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Thursday,4/4/2 + {19},4/4/2,159,3,144.0,21.169,0.706,0.037,0.012,165.28,0.723,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Friday,4/4/2 + {19},4/4/2,159,3,144.0,21.227,0.706,0.038,0.012,165.342,0.724,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Saturday,4/4/2,3/4/2 + {9},151,3,136.9,24.503,0.825,0.042,0.012,161.529,0.843,2000
+seq_medium_nurse_share0.7,medium__ns0.7,{},seq_opt,Sunday,4/4/2,3/4/2 + {9},151,3,136.9,24.356,0.819,0.042,0.012,161.382,0.837,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Monday,4/5/2,4/4/2,163,0,146.0,25.46,0.85,0.071,0.02,171.672,0.882,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Tuesday,4/5/2,4/4/2,163,0,146.0,23.004,0.775,0.058,0.016,169.178,0.8,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Wednesday,4/5/2,3/4/2 + {10},158,3,142.5,26.329,0.855,0.057,0.015,169.0,0.877,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Thursday,4/5/2,3/4/2 + {10},158,3,142.5,26.23,0.851,0.057,0.016,168.901,0.873,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Friday,4/5/2,3/4/2 + {10},158,3,142.5,26.3,0.849,0.057,0.016,168.97,0.871,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Saturday,4/4/2 + {19},3/4/2 + {10},154,6,140.5,24.157,0.777,0.039,0.014,164.774,0.795,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},joint,Sunday,4/4/2 + {19},3/4/2 + {10},154,6,140.5,24.06,0.774,0.038,0.013,164.675,0.792,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Monday,4/4/2,4/4/2,156,0,140.4,34.041,1.172,0.126,0.029,174.818,1.221,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Tuesday,4/4/2,4/4/2,156,0,140.4,30.725,1.066,0.106,0.028,171.443,1.111,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Wednesday,4/4/2,4/4/2,156,0,140.4,30.623,1.063,0.105,0.028,171.337,1.107,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Thursday,4/4/2,4/4/2,156,0,140.4,30.586,1.063,0.105,0.026,171.301,1.106,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Friday,4/4/2,4/4/2,156,0,140.4,30.627,1.058,0.106,0.028,171.345,1.102,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,34.983,1.168,0.091,0.024,169.356,1.203,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_equal,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,34.732,1.161,0.088,0.023,169.097,1.195,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Monday,5/5/3,4/4/2,180,0,159.6,16.947,0.617,0.018,0.008,176.603,0.628,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Tuesday,5/5/3,4/4/2,180,0,159.6,15.507,0.564,0.014,0.007,175.148,0.572,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Wednesday,5/5/3,4/4/2,180,0,159.6,15.466,0.564,0.013,0.007,175.106,0.572,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Thursday,5/5/3,4/4/2,180,0,159.6,15.412,0.56,0.013,0.007,175.05,0.568,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Friday,5/5/3,4/4/2,180,0,159.6,15.459,0.56,0.013,0.007,175.099,0.569,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Saturday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,17.285,0.584,0.014,0.006,170.628,0.591,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_plus1,Sunday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,17.186,0.582,0.013,0.005,170.525,0.589,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Monday,5/5/3,4/4/2,180,0,159.6,16.947,0.617,0.018,0.008,176.603,0.628,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Tuesday,4/5/3,4/4/2,172,0,153.2,19.464,0.661,0.014,0.007,172.706,0.668,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Wednesday,4/5/3,4/4/2,172,0,153.2,19.411,0.66,0.014,0.007,172.652,0.667,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Thursday,4/5/3,4/4/2,172,0,153.2,19.346,0.656,0.013,0.007,172.585,0.663,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Friday,4/5/3,4/4/2,172,0,153.2,19.394,0.657,0.014,0.007,172.634,0.664,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Saturday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,17.285,0.584,0.014,0.006,170.628,0.591,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_load,Sunday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,17.186,0.582,0.013,0.005,170.525,0.589,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Monday,4/5/2,4/4/2,163,0,146.0,25.46,0.85,0.071,0.02,171.672,0.882,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Tuesday,4/5/2,4/4/2,163,0,146.0,23.004,0.775,0.058,0.016,169.178,0.8,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Wednesday,4/5/2,4/4/2,163,0,146.0,22.938,0.775,0.057,0.016,169.11,0.799,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Thursday,4/5/2,4/4/2,163,0,146.0,22.859,0.77,0.054,0.015,169.019,0.793,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Friday,4/5/2,4/4/2,163,0,146.0,22.935,0.772,0.057,0.016,169.107,0.797,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Saturday,4/4/2 + {19},3/4/2 + {9},154,6,140.5,24.644,0.806,0.039,0.014,165.262,0.824,2000
+seq_medium_nurse_share0.8,medium__ns0.8,{},seq_opt,Sunday,4/4/2 + {19},3/4/2 + {9},154,6,140.5,24.524,0.806,0.04,0.014,165.144,0.824,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Monday,4/5/2 + {9},4/4/2,166,3,149.6,26.318,0.903,0.105,0.026,176.234,0.948,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Tuesday,4/5/2 + {10},3/4/2 + {10},161,6,146.1,26.564,0.866,0.085,0.021,172.92,0.9,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Wednesday,4/5/2 + {10},3/4/2 + {10},161,6,146.1,26.484,0.867,0.087,0.022,172.845,0.901,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Thursday,4/5/2 + {10},3/4/2 + {10},161,6,146.1,26.399,0.862,0.084,0.021,172.751,0.896,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Friday,4/5/2 + {10},3/4/2 + {10},161,6,146.1,26.489,0.863,0.084,0.022,172.842,0.897,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Saturday,4/5/2,3/4/2 + {10},158,3,142.5,25.71,0.839,0.062,0.018,168.396,0.864,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},joint,Sunday,4/5/2,3/4/2 + {10},158,3,142.5,25.564,0.837,0.063,0.018,168.253,0.863,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Monday,4/4/2,4/4/2,156,0,140.4,43.874,1.51,0.27,0.052,185.085,1.61,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Tuesday,4/4/2,4/4/2,156,0,140.4,39.535,1.369,0.206,0.042,180.553,1.445,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Wednesday,4/4/2,4/4/2,156,0,140.4,39.407,1.366,0.209,0.041,180.432,1.441,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Thursday,4/4/2,4/4/2,156,0,140.4,39.309,1.364,0.207,0.042,180.328,1.439,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Friday,4/4/2,4/4/2,156,0,140.4,39.423,1.362,0.208,0.042,180.448,1.438,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Saturday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,45.043,1.546,0.171,0.035,179.655,1.602,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_equal,Sunday,3/4/2 + {9},3/4/2 + {9},146,6,134.1,44.82,1.544,0.172,0.036,179.435,1.602,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Monday,5/5/3,4/4/2,180,0,159.6,18.382,0.663,0.022,0.012,178.048,0.676,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Tuesday,5/5/3,4/4/2,180,0,159.6,16.793,0.608,0.017,0.009,176.444,0.62,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Wednesday,5/5/3,4/4/2,180,0,159.6,16.747,0.608,0.018,0.009,176.401,0.62,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Thursday,5/5/3,4/4/2,180,0,159.6,16.684,0.604,0.017,0.009,176.335,0.616,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Friday,5/5/3,4/4/2,180,0,159.6,16.717,0.603,0.017,0.009,176.367,0.615,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Saturday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,18.606,0.629,0.012,0.004,171.941,0.635,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_plus1,Sunday,4/5/3 + {9},3/4/2 + {9},170,6,153.3,18.484,0.627,0.012,0.004,171.819,0.632,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Monday,5/5/3,4/4/2,180,0,159.6,18.382,0.663,0.022,0.012,178.048,0.676,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Tuesday,5/5/3,4/4/2,180,0,159.6,16.793,0.608,0.017,0.009,176.444,0.62,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Wednesday,5/5/3,4/4/2,180,0,159.6,16.747,0.608,0.018,0.009,176.401,0.62,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Thursday,5/5/3,4/4/2,180,0,159.6,16.684,0.604,0.017,0.009,176.335,0.616,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Friday,5/5/3,4/4/2,180,0,159.6,16.717,0.603,0.017,0.009,176.367,0.615,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Saturday,5/5/3 + {9},3/4/2 + {9},178,6,159.7,16.791,0.576,0.011,0.004,176.524,0.582,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_load,Sunday,5/5/3 + {9},3/4/2 + {9},178,6,159.7,16.697,0.574,0.011,0.004,176.431,0.58,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Monday,4/5/2 + {9},4/4/2,166,3,149.6,26.318,0.903,0.105,0.026,176.234,0.948,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Tuesday,4/5/2 + {9},4/4/2,166,3,149.6,23.737,0.821,0.085,0.021,173.594,0.857,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Wednesday,4/5/2 + {9},4/4/2,166,3,149.6,23.653,0.82,0.087,0.022,173.515,0.857,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Thursday,4/5/2 + {9},4/4/2,166,3,149.6,23.564,0.815,0.084,0.021,173.418,0.851,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Friday,4/5/2 + {9},4/4/2,166,3,149.6,23.646,0.816,0.084,0.021,173.497,0.852,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Saturday,4/5/2,3/4/2 + {9},158,3,142.5,26.239,0.867,0.064,0.018,168.929,0.892,2000
+seq_medium_nurse_share0.9,medium__ns0.9,{},seq_opt,Sunday,4/5/2,3/4/2 + {9},158,3,142.5,26.081,0.866,0.065,0.018,168.775,0.892,2000
 seq_large_beta2,large,"{""beta"": 2.0}",joint,Monday,8/8/4 + {19},6/7/4 + {10},295,6,458.5,56.748,1.748,0.047,0.017,515.389,1.769,2000
 seq_large_beta2,large,"{""beta"": 2.0}",joint,Tuesday,8/8/4 + {19},"6/7/3 + {10, 19}",289,9,454.0,54.433,1.609,0.038,0.009,508.549,1.621,2000
 seq_large_beta2,large,"{""beta"": 2.0}",joint,Wednesday,7/9/4 + {10},"6/7/3 + {10, 19}",288,9,452.0,56.908,1.645,0.033,0.008,509.007,1.654,2000
@@ -244,3 +384,178 @@ seq_large_triage7,large__tri7,{},seq_opt,Thursday,9/10/5 + {9},6/7/4 + {9},326,6
 seq_large_triage7,large__tri7,{},seq_opt,Friday,9/10/5 + {9},6/7/4 + {9},326,6,290.7,37.008,1.193,0.011,0.005,327.74,1.197,2000
 seq_large_triage7,large__tri7,{},seq_opt,Saturday,9/10/5,6/7/3 + {9},314,3,278.1,42.423,1.371,0.027,0.01,320.605,1.382,2000
 seq_large_triage7,large__tri7,{},seq_opt,Sunday,9/10/5,6/7/3 + {9},314,3,278.1,42.138,1.358,0.027,0.011,320.318,1.369,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Monday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,32.248,0.999,0.001,0.001,279.751,1.0,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,29.042,0.892,0.001,0.001,276.546,0.893,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Wednesday,6/7/4 + {10},6/7/4 + {10},272,6,247.5,29.247,0.879,0.001,0.001,276.749,0.879,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Thursday,6/7/4 + {10},6/7/4 + {10},272,6,247.5,29.107,0.876,0.001,0.001,276.609,0.876,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.95,0.889,0.001,0.001,276.453,0.889,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Saturday,6/7/3,6/7/3,248,0,223.2,45.135,1.331,0.025,0.011,268.41,1.341,2000
+seq_large_nurse_share0.5,large__ns0.5,{},joint,Sunday,6/7/3,6/7/3,248,0,223.2,44.811,1.32,0.025,0.011,268.087,1.33,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Monday,7/7/4,7/7/4,282,0,253.8,26.763,0.878,0.001,0.001,280.566,0.878,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,29.042,0.892,0.001,0.001,276.546,0.893,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.994,0.892,0.001,0.001,276.496,0.892,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.863,0.888,0.001,0.001,276.365,0.888,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.95,0.889,0.001,0.001,276.453,0.889,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,37.938,1.214,0.024,0.011,269.311,1.224,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_equal,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,37.687,1.206,0.025,0.011,269.061,1.217,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Monday,8/8/5,7/7/4,306,0,273.0,21.553,0.714,0.0,0.0,294.554,0.714,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Tuesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,23.253,0.727,0.0,0.0,289.953,0.727,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Wednesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,23.216,0.725,0.0,0.0,289.917,0.725,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Thursday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,23.077,0.722,0.0,0.0,289.778,0.722,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Friday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,23.162,0.723,0.0,0.0,289.862,0.723,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,29.693,0.976,0.008,0.004,280.216,0.98,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_plus1,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,29.567,0.972,0.006,0.002,280.086,0.974,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Monday,7/7/4,7/7/4,282,0,253.8,26.763,0.878,0.001,0.001,280.566,0.878,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,29.042,0.892,0.001,0.001,276.546,0.893,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.994,0.892,0.001,0.001,276.496,0.892,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.863,0.888,0.001,0.001,276.365,0.888,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.95,0.889,0.001,0.001,276.453,0.889,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Saturday,6/7/4 + {9},6/7/3 + {9},263,6,238.5,33.744,1.093,0.011,0.005,272.277,1.098,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_load,Sunday,6/7/4 + {9},6/7/3 + {9},263,6,238.5,33.526,1.085,0.011,0.005,272.058,1.09,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Monday,7/7/4,7/7/4,282,0,253.8,26.763,0.878,0.001,0.001,280.566,0.878,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,29.042,0.892,0.001,0.001,276.546,0.893,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.994,0.892,0.001,0.001,276.496,0.892,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.863,0.888,0.001,0.001,276.365,0.888,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,28.95,0.889,0.001,0.001,276.453,0.889,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,37.938,1.214,0.024,0.011,269.311,1.224,2000
+seq_large_nurse_share0.5,large__ns0.5,{},seq_opt,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,37.687,1.206,0.025,0.011,269.061,1.217,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Monday,7/7/4 + {19},7/7/4 + {19},288,6,261.9,24.0,0.728,0.001,0.001,285.903,0.728,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Tuesday,7/7/4,6/7/4 + {10},277,3,250.3,32.567,1.004,0.003,0.002,282.875,1.006,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Wednesday,7/7/4,6/7/4 + {10},277,3,250.3,32.495,0.998,0.002,0.002,282.801,1.0,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Thursday,7/7/4,6/7/4 + {10},277,3,250.3,32.237,0.992,0.002,0.002,282.544,0.993,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Friday,7/7/4,6/7/4 + {10},277,3,250.3,32.371,0.995,0.003,0.003,282.68,0.997,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Saturday,7/7/4,6/7/4 + {10},277,3,250.3,26.07,0.832,0.001,0.001,276.373,0.833,2000
+seq_large_nurse_share0.6,large__ns0.6,{},joint,Sunday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,27.893,0.873,0.001,0.001,275.395,0.874,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Monday,7/7/4,7/7/4,282,0,253.8,32.462,1.057,0.003,0.002,286.272,1.058,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.344,1.089,0.003,0.002,282.852,1.09,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.269,1.082,0.002,0.002,282.775,1.083,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.006,1.074,0.002,0.002,282.513,1.075,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.149,1.079,0.003,0.003,282.658,1.08,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,44.797,1.41,0.043,0.013,276.225,1.426,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_equal,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,44.534,1.402,0.04,0.013,275.955,1.417,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Monday,8/8/5,7/7/4,306,0,273.0,23.255,0.771,0.001,0.001,296.258,0.771,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Tuesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,25.099,0.785,0.001,0.001,291.801,0.785,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Wednesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,25.067,0.785,0.001,0.001,291.769,0.785,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Thursday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,24.9,0.781,0.001,0.001,291.602,0.782,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Friday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,25.021,0.784,0.001,0.001,291.724,0.784,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,31.524,1.037,0.009,0.004,282.05,1.04,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_plus1,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,31.345,1.028,0.008,0.004,281.87,1.032,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Monday,7/8/4,7/7/4,289,0,259.4,27.78,0.879,0.001,0.001,287.184,0.879,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Tuesday,7/7/4 + {9},6/7/4 + {9},280,6,253.9,31.141,0.991,0.003,0.002,285.05,0.993,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Wednesday,7/7/4 + {9},6/7/4 + {9},280,6,253.9,31.098,0.988,0.002,0.002,285.004,0.989,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Thursday,7/7/4 + {9},6/7/4 + {9},280,6,253.9,30.81,0.978,0.002,0.002,284.717,0.98,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Friday,7/7/4 + {9},6/7/4 + {9},280,6,253.9,30.992,0.984,0.003,0.003,284.901,0.986,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Saturday,7/7/4 + {9},6/7/3 + {9},271,6,244.9,35.726,1.205,0.017,0.007,280.677,1.212,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_load,Sunday,7/7/4 + {9},6/7/3 + {9},271,6,244.9,35.539,1.199,0.015,0.006,280.486,1.205,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Monday,7/7/4 + {19},7/7/4,285,3,257.4,28.863,0.909,0.001,0.001,286.266,0.91,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.344,1.089,0.003,0.002,282.852,1.09,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.269,1.082,0.002,0.002,282.775,1.083,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.006,1.074,0.002,0.002,282.513,1.075,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,35.149,1.079,0.003,0.003,282.658,1.08,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Saturday,"6/7/3 + {9, 19}",6/7/3 + {9},257,9,234.9,41.137,1.256,0.032,0.009,276.133,1.268,2000
+seq_large_nurse_share0.6,large__ns0.6,{},seq_opt,Sunday,"6/7/3 + {9, 19}",6/7/3 + {9},257,9,234.9,40.891,1.247,0.033,0.01,275.89,1.259,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Monday,7/7/4 + {19},7/7/4 + {19},288,6,261.9,30.967,0.929,0.003,0.002,292.875,0.93,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Tuesday,7/8/4,6/7/4 + {10},284,3,255.9,33.41,1.001,0.004,0.002,289.321,1.003,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Wednesday,7/8/4,6/7/4 + {10},284,3,255.9,33.337,0.999,0.002,0.002,289.244,1.0,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Thursday,7/8/4,6/7/4 + {10},284,3,255.9,33.151,0.995,0.003,0.002,289.061,0.997,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Friday,7/8/4,6/7/4 + {10},284,3,255.9,33.289,1.001,0.003,0.002,289.197,1.002,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Saturday,7/7/4 + {19},6/7/4 + {10},280,6,253.9,28.2,0.859,0.001,0.0,282.103,0.859,2000
+seq_large_nurse_share0.7,large__ns0.7,{},joint,Sunday,7/7/4 + {19},6/7/4 + {10},280,6,253.9,28.004,0.853,0.001,0.0,281.907,0.853,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Monday,7/7/4,7/7/4,282,0,253.8,42.323,1.35,0.007,0.004,296.145,1.353,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,46.407,1.446,0.005,0.003,293.922,1.448,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,46.296,1.441,0.006,0.004,293.812,1.443,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,45.992,1.435,0.008,0.006,293.515,1.438,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,46.158,1.443,0.007,0.005,293.677,1.446,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,56.248,1.737,0.087,0.028,287.809,1.768,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_equal,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,55.886,1.727,0.086,0.026,287.444,1.757,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Monday,8/8/5,7/7/4,306,0,273.0,26.146,0.865,0.001,0.001,299.148,0.865,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Tuesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,28.212,0.887,0.001,0.001,294.915,0.887,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Wednesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,28.181,0.886,0.001,0.001,294.883,0.886,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Thursday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,28.001,0.88,0.0,0.0,294.701,0.88,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Friday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,28.08,0.881,0.0,0.0,294.781,0.881,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,34.464,1.122,0.015,0.007,285.01,1.129,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_plus1,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,34.298,1.12,0.014,0.007,284.841,1.126,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Monday,8/8/5,7/7/4,306,0,273.0,26.146,0.865,0.001,0.001,299.148,0.865,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Tuesday,8/8/5 + {9},6/7/4 + {9},304,6,273.1,25.99,0.832,0.001,0.001,299.093,0.832,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Wednesday,8/8/5 + {9},6/7/4 + {9},304,6,273.1,25.94,0.83,0.001,0.001,299.042,0.831,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Thursday,8/8/5 + {9},6/7/4 + {9},304,6,273.1,25.802,0.828,0.0,0.0,298.903,0.828,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Friday,8/8/5 + {9},6/7/4 + {9},304,6,273.1,25.883,0.829,0.0,0.0,298.984,0.83,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,34.464,1.122,0.015,0.007,285.01,1.129,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_load,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,34.298,1.12,0.014,0.007,284.841,1.126,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Monday,7/8/4,7/7/4,289,0,259.4,33.736,1.046,0.004,0.002,293.148,1.048,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Tuesday,7/8/4,6/7/4 + {9},284,3,255.9,33.789,1.033,0.004,0.002,289.7,1.035,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Wednesday,7/8/4,6/7/4 + {9},284,3,255.9,33.708,1.028,0.002,0.002,289.615,1.029,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Thursday,7/8/4,6/7/4 + {9},284,3,255.9,33.519,1.023,0.003,0.002,289.429,1.024,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Friday,7/8/4,6/7/4 + {9},284,3,255.9,33.646,1.027,0.003,0.002,289.554,1.028,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Saturday,7/7/4 + {19},6/7/3 + {9},271,6,244.9,38.193,1.187,0.017,0.007,283.143,1.194,2000
+seq_large_nurse_share0.7,large__ns0.7,{},seq_opt,Sunday,7/7/4 + {19},6/7/3 + {9},271,6,244.9,37.974,1.182,0.015,0.007,282.918,1.188,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Monday,"7/8/4 + {9, 19}","6/7/4 + {10, 19}",293,12,267.6,33.087,0.972,0.005,0.003,300.701,0.975,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Tuesday,7/8/4 + {9},6/7/4 + {10},287,6,259.5,37.446,1.139,0.006,0.003,296.965,1.141,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Wednesday,8/8/4,6/7/4 + {10},292,3,262.3,35.01,1.082,0.005,0.003,297.326,1.085,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Thursday,7/8/4 + {9},6/7/4 + {10},287,6,259.5,37.111,1.13,0.004,0.002,296.623,1.132,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Friday,7/8/4 + {9},6/7/4 + {10},287,6,259.5,37.264,1.135,0.006,0.003,296.781,1.138,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Saturday,7/8/4,6/7/4,281,0,251.4,37.931,1.148,0.006,0.003,289.348,1.15,2000
+seq_large_nurse_share0.8,large__ns0.8,{},joint,Sunday,7/8/4,6/7/4,281,0,251.4,37.598,1.134,0.005,0.002,289.013,1.135,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Monday,7/7/4,7/7/4,282,0,253.8,59.798,1.908,0.036,0.015,313.706,1.924,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,66.468,2.116,0.025,0.012,314.043,2.125,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,66.272,2.109,0.025,0.013,313.846,2.117,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,65.858,2.107,0.024,0.013,313.43,2.117,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,66.087,2.105,0.024,0.012,313.658,2.113,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,75.944,2.319,0.188,0.046,307.808,2.38,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_equal,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,75.415,2.305,0.194,0.048,307.298,2.369,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Monday,8/8/5,7/7/4,306,0,273.0,31.057,1.018,0.002,0.001,304.062,1.018,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Tuesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,33.447,1.048,0.001,0.001,300.149,1.048,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Wednesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,33.391,1.045,0.001,0.001,300.094,1.045,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Thursday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,33.128,1.038,0.001,0.001,299.83,1.039,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Friday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,33.283,1.043,0.001,0.001,299.985,1.044,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,39.543,1.278,0.027,0.012,290.125,1.29,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_plus1,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,39.309,1.268,0.027,0.012,289.89,1.28,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Monday,9/9/5,7/7/4,321,0,285.0,23.919,0.796,0.001,0.001,308.922,0.797,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Tuesday,8/9/5 + {9},6/7/4 + {9},311,6,278.7,25.416,0.796,0.001,0.001,304.119,0.797,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Wednesday,8/9/5 + {9},6/7/4 + {9},311,6,278.7,25.393,0.795,0.001,0.001,304.095,0.796,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Thursday,8/9/5 + {9},6/7/4 + {9},311,6,278.7,25.22,0.792,0.001,0.001,303.922,0.792,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Friday,8/9/5 + {9},6/7/4 + {9},311,6,278.7,25.339,0.794,0.001,0.001,304.041,0.794,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Saturday,8/9/5 + {9},6/7/3 + {9},302,6,269.7,30.397,1.0,0.009,0.004,300.125,1.003,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_load,Sunday,8/9/5 + {9},6/7/3 + {9},302,6,269.7,30.24,1.0,0.009,0.004,299.968,1.004,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Monday,8/8/4 + {19},7/7/4,300,3,269.4,31.855,1.005,0.008,0.005,301.279,1.009,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Tuesday,7/8/4 + {9},6/7/4 + {9},287,6,259.5,37.531,1.158,0.007,0.003,297.051,1.161,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Wednesday,7/8/4 + {9},6/7/4 + {9},287,6,259.5,37.43,1.154,0.006,0.004,296.949,1.157,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Thursday,7/8/4 + {9},6/7/4 + {9},287,6,259.5,37.171,1.149,0.004,0.002,296.684,1.15,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Friday,7/8/4 + {9},6/7/4 + {9},287,6,259.5,37.327,1.153,0.006,0.003,296.844,1.155,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,39.543,1.278,0.027,0.012,290.125,1.29,2000
+seq_large_nurse_share0.8,large__ns0.8,{},seq_opt,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,39.309,1.268,0.027,0.012,289.89,1.28,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Monday,8/9/4,"6/7/4 + {10, 19}",302,6,272.4,36.177,1.069,0.01,0.004,308.607,1.073,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Tuesday,8/9/4,6/7/4 + {10},299,3,267.9,36.461,1.096,0.008,0.003,304.386,1.098,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Wednesday,8/9/4,6/7/4 + {10},299,3,267.9,36.367,1.093,0.008,0.003,304.291,1.096,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Thursday,8/9/4,6/7/4 + {10},299,3,267.9,36.196,1.089,0.007,0.002,304.118,1.091,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Friday,8/9/4,6/7/4 + {10},299,3,267.9,36.326,1.093,0.007,0.002,304.248,1.095,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Saturday,8/8/4 + {19},6/7/3 + {10},286,6,256.9,38.885,1.212,0.021,0.007,295.847,1.22,2000
+seq_large_nurse_share0.9,large__ns0.9,{},joint,Sunday,8/8/4 + {19},6/7/3,283,3,252.4,42.848,1.288,0.019,0.007,295.305,1.295,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Monday,7/7/4,7/7/4,282,0,253.8,91.816,2.97,0.112,0.033,345.951,3.011,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Tuesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,104.56,3.519,0.101,0.028,352.362,3.552,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Wednesday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,104.275,3.505,0.099,0.028,352.071,3.536,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Thursday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,103.435,3.482,0.099,0.033,351.233,3.515,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Friday,6/7/4 + {9},6/7/4 + {9},272,6,247.5,103.899,3.499,0.108,0.031,351.721,3.535,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Saturday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,111.272,3.463,0.593,0.103,344.352,3.636,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_equal,Sunday,6/7/3 + {9},6/7/3 + {9},254,6,231.3,110.694,3.448,0.591,0.1,343.766,3.623,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Monday,8/8/5,7/7/4,306,0,273.0,39.401,1.283,0.005,0.003,312.415,1.285,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Tuesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,42.52,1.355,0.005,0.003,309.234,1.357,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Wednesday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,42.477,1.347,0.004,0.002,309.188,1.349,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Thursday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,42.2,1.348,0.004,0.004,308.914,1.35,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Friday,7/8/5 + {9},6/7/4 + {9},296,6,266.7,42.39,1.352,0.003,0.001,309.099,1.353,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Saturday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,47.956,1.533,0.042,0.018,298.584,1.551,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_plus1,Sunday,7/8/4 + {9},6/7/3 + {9},278,6,250.5,47.682,1.524,0.041,0.016,298.304,1.54,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Monday,9/10/6,7/7/4,337,0,297.8,22.839,0.743,0.001,0.001,320.641,0.743,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Tuesday,9/10/5 + {9},6/7/4 + {9},326,6,290.7,24.201,0.759,0.001,0.001,314.905,0.76,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Wednesday,9/10/5 + {9},6/7/4 + {9},326,6,290.7,24.162,0.758,0.001,0.001,314.866,0.759,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Thursday,9/10/5 + {9},6/7/4 + {9},326,6,290.7,24.03,0.755,0.001,0.001,314.734,0.756,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Friday,9/10/5 + {9},6/7/4 + {9},326,6,290.7,24.116,0.757,0.001,0.001,314.819,0.758,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Saturday,9/10/5 + {9},6/7/3 + {9},317,6,281.7,29.073,0.959,0.008,0.003,310.797,0.962,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_load,Sunday,9/10/5 + {9},6/7/3 + {9},317,6,281.7,28.925,0.956,0.007,0.002,310.647,0.959,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Monday,8/9/4,7/7/4,304,0,271.4,37.671,1.17,0.014,0.005,309.113,1.175,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Tuesday,8/9/4,6/7/4 + {9},299,3,267.9,36.78,1.119,0.009,0.003,304.706,1.121,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Wednesday,8/9/4,6/7/4 + {9},299,3,267.9,36.711,1.116,0.008,0.003,304.636,1.119,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Thursday,8/9/4,6/7/4 + {9},299,3,267.9,36.522,1.112,0.007,0.002,304.444,1.114,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Friday,8/9/4,6/7/4 + {9},299,3,267.9,36.648,1.113,0.008,0.002,304.571,1.116,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Saturday,8/8/4 + {19},6/7/3 + {9},286,6,256.9,39.103,1.223,0.021,0.007,296.065,1.231,2000
+seq_large_nurse_share0.9,large__ns0.9,{},seq_opt,Sunday,8/8/4 + {19},6/7/3 + {9},286,6,256.9,38.882,1.22,0.019,0.007,295.839,1.227,2000

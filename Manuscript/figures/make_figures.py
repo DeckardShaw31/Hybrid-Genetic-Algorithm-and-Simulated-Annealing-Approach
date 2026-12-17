@@ -323,8 +323,8 @@ def fig_graphical_abstract():
                 va="center", linespacing=1.0)
 
     # right: key results
-    results = ["Best of ten runs\nwithin 0.1% of the\noptimum in 51 of 52",
-               "Part-time shifts in\nthe 07-22 window:\n0.32% below FT optimum",
+    results = ["Best of ten runs\nwithin 0.1% of the best\nenumerated plan, 51 of 52",
+               "Part-time shifts in\nthe 07-22 window: 0.31%\nbelow best FT plan",
                "Repeating rosters\nsolved to proven\noptimality"]
     for k, (y, t) in enumerate(zip([8.25, 5.0, 1.75], results)):
         ax.add_patch(FancyBboxPatch((17.15, y - 1.3), 7.6, 2.6, boxstyle="round,pad=0.0,rounding_size=0.12",

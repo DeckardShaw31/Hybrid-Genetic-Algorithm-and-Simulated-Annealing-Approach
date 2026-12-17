@@ -1,6 +1,6 @@
 # Review experiments: summary
 
-Generated 2026-12-12 23:33 from Phase1_rerun/results/review.
+Generated 2026-12-17 00:46 from Phase1_rerun/results/review.
 
 ## A. Multi-start local search (no GA, no SA) with the budget of the paired SO-HGASA run
 
@@ -361,6 +361,46 @@ Weekly sums, each plan evaluated on the same 2000 replications per day. joint: S
 | seq_load | 1072 | 135.521 | 1106.299 | 4.63 | 0.0 | 0.0 | 0.0 | 1.0 | 2 | 0 | 28 (14+14) |
 | seq_opt | 1072 | 135.521 | 1106.299 | 4.63 | 0.0 | 0.0 | 0.0 | 1.0 | 2 | 0 | 28 (14+14) |
 
+### seq_medium_nurse_share0.6
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1082 | 149.491 | 1126.07 | 5.166 | 0.0 | 0.0 | 0.0 | 1.0 | 2 | 2 | 28 (14+14) |
+| seq_equal | 1072 | 155.257 | 1126.248 | 5.267 | 0.178 | 0.422 | 0.016 | 0.409 | 2 | 0 | 28 (14+14) |
+| seq_plus1 | 1240 | 101.91 | 1206.756 | 3.551 | 80.686 | 1.869 | 7.165 | 0.0 | 2 | 0 | 32 (18+14) |
+| seq_load | 1088 | 147.839 | 1131.616 | 5.129 | 5.546 | 0.246 | 0.493 | 9.87e-299 | 2 | 0 | 28 (14+14) |
+| seq_opt | 1072 | 155.257 | 1126.248 | 5.267 | 0.178 | 0.422 | 0.016 | 0.409 | 2 | 0 | 28 (14+14) |
+
+### seq_medium_nurse_share0.7
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1097 | 156.429 | 1151.098 | 5.144 | 0.0 | 0.0 | 0.0 | 1.0 | 7 | 2 | 28 (14+14) |
+| seq_equal | 1072 | 183.682 | 1155.122 | 6.254 | 4.024 | 1.446 | 0.35 | 5.44e-08 | 2 | 0 | 28 (14+14) |
+| seq_plus1 | 1240 | 106.729 | 1211.574 | 3.709 | 60.477 | 1.701 | 5.254 | 0.0 | 2 | 0 | 32 (18+14) |
+| seq_load | 1133 | 156.964 | 1176.617 | 5.433 | 25.519 | 1.175 | 2.217 | 1.22e-282 | 2 | 0 | 29 (15+14) |
+| seq_opt | 1097 | 157.194 | 1151.856 | 5.176 | 0.758 | 0.218 | 0.066 | 1.1e-11 | 7 | 0 | 28 (14+14) |
+
+### seq_medium_nurse_share0.8
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1108 | 175.541 | 1177.17 | 5.695 | 0.0 | 0.0 | 0.0 | 1.0 | 5 | 5 | 28 (15+13) |
+| seq_equal | 1072 | 226.316 | 1198.696 | 7.721 | 21.527 | 2.8 | 1.829 | 9.71e-49 | 2 | 0 | 28 (14+14) |
+| seq_plus1 | 1240 | 113.262 | 1218.159 | 3.94 | 40.989 | 2.188 | 3.482 | 3.67e-226 | 2 | 0 | 32 (18+14) |
+| seq_load | 1208 | 129.033 | 1208.333 | 4.315 | 31.164 | 1.663 | 2.647 | 2.47e-226 | 2 | 0 | 31 (17+14) |
+| seq_opt | 1123 | 166.365 | 1178.492 | 5.515 | 1.322 | 0.519 | 0.112 | 6.39e-07 | 2 | 0 | 29 (15+14) |
+
+### seq_medium_nurse_share0.9
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1126 | 183.528 | 1204.242 | 6.045 | 0.0 | 0.0 | 0.0 | 1.0 | 7 | 6 | 29 (16+13) |
+| seq_equal | 1072 | 291.41 | 1265.938 | 10.163 | 61.696 | 4.928 | 5.123 | 1.41e-116 | 2 | 0 | 28 (14+14) |
+| seq_plus1 | 1240 | 122.413 | 1227.354 | 4.256 | 23.112 | 2.16 | 1.919 | 1.62e-88 | 2 | 0 | 32 (18+14) |
+| seq_load | 1256 | 118.812 | 1236.549 | 4.172 | 32.307 | 2.267 | 2.683 | 2.28e-145 | 2 | 0 | 33 (19+14) |
+| seq_opt | 1146 | 173.239 | 1207.961 | 5.893 | 3.719 | 0.612 | 0.309 | 1.03e-31 | 7 | 0 | 30 (16+14) |
+
 ### seq_large_beta2
 
 | label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
@@ -390,3 +430,53 @@ Weekly sums, each plan evaluated on the same 2000 replications per day. joint: S
 | seq_plus1 | 2046 | 871.755 | 2717.984 | 30.221 | 438.588 | 23.608 | 19.241 | 2.45e-223 | 6 | 0 | 52 (28+24) |
 | seq_load | 2481 | 185.952 | 2374.804 | 5.95 | 95.407 | 3.18 | 4.186 | 0.0 | 6 | 0 | 63 (39+24) |
 | seq_opt | 2266 | 267.345 | 2284.454 | 8.43 | 5.058 | 1.688 | 0.222 | 4.91e-09 | 7 | 0 | 58 (34+24) |
+
+### seq_large_nurse_share0.5
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1856 | 238.541 | 1922.605 | 6.99 | 0.0 | 0.0 | 0.0 | 1.0 | 5 | 5 | 48 (24+24) |
+| seq_equal | 1878 | 218.237 | 1924.798 | 6.65 | 2.194 | 0.921 | 0.114 | 3.16e-06 | 6 | 0 | 48 (24+24) |
+| seq_plus1 | 2046 | 173.521 | 2014.366 | 5.397 | 91.761 | 1.987 | 4.773 | 0.0 | 6 | 0 | 52 (28+24) |
+| seq_load | 1896 | 209.882 | 1930.762 | 6.435 | 8.157 | 1.008 | 0.424 | 1.63e-53 | 6 | 0 | 48 (24+24) |
+| seq_opt | 1878 | 218.237 | 1924.798 | 6.65 | 2.194 | 0.921 | 0.114 | 3.16e-06 | 6 | 0 | 48 (24+24) |
+
+### seq_large_nurse_share0.6
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1945 | 207.634 | 1968.572 | 6.247 | 0.0 | 0.0 | 0.0 | 1.0 | 7 | 7 | 49 (25+24) |
+| seq_equal | 1878 | 262.56 | 1969.25 | 7.956 | 0.678 | 1.974 | 0.034 | 0.501 | 6 | 0 | 48 (24+24) |
+| seq_plus1 | 2046 | 186.212 | 2027.074 | 5.793 | 58.502 | 1.25 | 2.972 | 0.0 | 6 | 0 | 52 (28+24) |
+| seq_load | 1951 | 223.087 | 1988.017 | 7.047 | 19.446 | 1.348 | 0.988 | 2.11e-148 | 6 | 0 | 50 (26+24) |
+| seq_opt | 1887 | 251.658 | 1969.088 | 7.499 | 0.516 | 1.62 | 0.026 | 0.532 | 7 | 0 | 48 (24+24) |
+
+### seq_large_nurse_share0.7
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 1984 | 220.36 | 2013.708 | 6.472 | 0.0 | 0.0 | 0.0 | 1.0 | 7 | 7 | 50 (26+24) |
+| seq_equal | 1878 | 339.309 | 2046.325 | 10.301 | 32.617 | 4.275 | 1.62 | 4.73e-48 | 6 | 0 | 48 (24+24) |
+| seq_plus1 | 2046 | 207.382 | 2048.28 | 6.455 | 34.572 | 1.383 | 1.717 | 0.0 | 6 | 0 | 52 (28+24) |
+| seq_load | 2078 | 198.523 | 2065.021 | 6.274 | 51.313 | 1.683 | 2.548 | 0.0 | 6 | 0 | 53 (29+24) |
+| seq_opt | 1967 | 244.565 | 2017.507 | 7.345 | 3.799 | 1.181 | 0.189 | 3.52e-10 | 6 | 0 | 51 (27+24) |
+
+### seq_large_nurse_share0.8
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 2008 | 255.447 | 2066.758 | 7.467 | 0.0 | 0.0 | 0.0 | 1.0 | 5 | 7 | 51 (27+24) |
+| seq_equal | 1878 | 475.842 | 2183.788 | 14.692 | 117.031 | 7.812 | 5.663 | 5.09e-158 | 6 | 0 | 48 (24+24) |
+| seq_plus1 | 2046 | 243.157 | 2084.135 | 7.537 | 17.377 | 1.349 | 0.841 | 1.94e-122 | 6 | 0 | 52 (28+24) |
+| seq_load | 2169 | 185.924 | 2125.192 | 5.815 | 58.434 | 2.36 | 2.827 | 0.0 | 6 | 0 | 55 (31+24) |
+| seq_opt | 2004 | 260.167 | 2068.821 | 7.977 | 2.063 | 1.459 | 0.1 | 0.00561 | 7 | 0 | 51 (27+24) |
+
+### seq_large_nurse_share0.9
+
+| label | paid_hours | waiting_h | objective | objective_hw | vs_ref_diff | vs_ref_diff_hw | vs_ref_diff_pct | vs_ref_p_value | pt_days | phys_rows_differ | roster |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| joint | 2067 | 263.259 | 2116.803 | 7.746 | 0.0 | 0.0 | 0.0 | 1.0 | 7 | 7 | 53 (29+24) |
+| seq_equal | 1878 | 729.95 | 2441.457 | 23.769 | 324.654 | 17.503 | 15.337 | 8.81e-223 | 6 | 0 | 48 (24+24) |
+| seq_plus1 | 2046 | 304.626 | 2145.737 | 9.499 | 28.934 | 2.915 | 1.367 | 1.99e-77 | 6 | 0 | 52 (28+24) |
+| seq_load | 2275 | 177.347 | 2201.408 | 5.54 | 84.606 | 2.642 | 3.997 | 0.0 | 6 | 0 | 58 (34+24) |
+| seq_opt | 2072 | 262.317 | 2119.374 | 7.893 | 2.571 | 0.59 | 0.121 | 2.49e-17 | 6 | 0 | 53 (29+24) |

@@ -19,6 +19,26 @@ seq_medium_nurse_share0.5,seq_equal,7,0,,536
 seq_medium_nurse_share0.5,seq_plus1,7,0,,536
 seq_medium_nurse_share0.5,seq_load,7,0,,536
 seq_medium_nurse_share0.5,seq_opt,7,0,,536
+seq_medium_nurse_share0.6,joint,7,2,Sat Sun,536
+seq_medium_nurse_share0.6,seq_equal,7,0,,536
+seq_medium_nurse_share0.6,seq_plus1,7,0,,536
+seq_medium_nurse_share0.6,seq_load,7,0,,536
+seq_medium_nurse_share0.6,seq_opt,7,0,,536
+seq_medium_nurse_share0.7,joint,7,2,Sat Sun,536
+seq_medium_nurse_share0.7,seq_equal,7,0,,536
+seq_medium_nurse_share0.7,seq_plus1,7,0,,536
+seq_medium_nurse_share0.7,seq_load,7,0,,536
+seq_medium_nurse_share0.7,seq_opt,7,0,,536
+seq_medium_nurse_share0.8,joint,7,5,Wed Thu Fri Sat Sun,521
+seq_medium_nurse_share0.8,seq_equal,7,0,,536
+seq_medium_nurse_share0.8,seq_plus1,7,0,,536
+seq_medium_nurse_share0.8,seq_load,7,0,,536
+seq_medium_nurse_share0.8,seq_opt,7,0,,536
+seq_medium_nurse_share0.9,joint,7,6,Tue Wed Thu Fri Sat Sun,516
+seq_medium_nurse_share0.9,seq_equal,7,0,,536
+seq_medium_nurse_share0.9,seq_plus1,7,0,,536
+seq_medium_nurse_share0.9,seq_load,7,0,,536
+seq_medium_nurse_share0.9,seq_opt,7,0,,536
 seq_large_beta2,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,904
 seq_large_beta2,seq_equal,7,0,,939
 seq_large_beta2,seq_plus1,7,0,,939
@@ -34,3 +54,28 @@ seq_large_triage7,seq_equal,7,0,,939
 seq_large_triage7,seq_plus1,7,0,,939
 seq_large_triage7,seq_load,7,0,,939
 seq_large_triage7,seq_opt,7,0,,939
+seq_large_nurse_share0.5,joint,7,5,Mon Wed Thu Sat Sun,928
+seq_large_nurse_share0.5,seq_equal,7,0,,939
+seq_large_nurse_share0.5,seq_plus1,7,0,,939
+seq_large_nurse_share0.5,seq_load,7,0,,939
+seq_large_nurse_share0.5,seq_opt,7,0,,939
+seq_large_nurse_share0.6,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,960
+seq_large_nurse_share0.6,seq_equal,7,0,,939
+seq_large_nurse_share0.6,seq_plus1,7,0,,939
+seq_large_nurse_share0.6,seq_load,7,0,,939
+seq_large_nurse_share0.6,seq_opt,7,0,,939
+seq_large_nurse_share0.7,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,960
+seq_large_nurse_share0.7,seq_equal,7,0,,939
+seq_large_nurse_share0.7,seq_plus1,7,0,,939
+seq_large_nurse_share0.7,seq_load,7,0,,939
+seq_large_nurse_share0.7,seq_opt,7,0,,939
+seq_large_nurse_share0.8,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,949
+seq_large_nurse_share0.8,seq_equal,7,0,,939
+seq_large_nurse_share0.8,seq_plus1,7,0,,939
+seq_large_nurse_share0.8,seq_load,7,0,,939
+seq_large_nurse_share0.8,seq_opt,7,0,,939
+seq_large_nurse_share0.9,joint,7,7,Mon Tue Wed Thu Fri Sat Sun,934
+seq_large_nurse_share0.9,seq_equal,7,0,,939
+seq_large_nurse_share0.9,seq_plus1,7,0,,939
+seq_large_nurse_share0.9,seq_load,7,0,,939
+seq_large_nurse_share0.9,seq_opt,7,0,,939

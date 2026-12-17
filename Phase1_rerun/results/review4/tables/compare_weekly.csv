@@ -1,0 +1,5 @@
+group,label,paid_hours,staffing_cost,waiting_h,waiting_hw,delay_h,objective,objective_hw,pt_days,vs_ref_diff,vs_ref_diff_hw,vs_ref_diff_pct,vs_ref_p_value
+more_large,joint,2105,1886.1,281.03,8.148,0.125,2167.506,8.186,5,0.0,0.0,0.0,1.0
+more_large,ftonly_exact,2115,1876.2,297.869,8.895,0.086,2174.327,8.921,0,6.821,2.117,0.315,3.22e-10
+more_large,seq_opt,2154,1928.4,244.015,7.586,0.084,2172.668,7.616,7,5.162,1.39,0.238,4.68e-13
+more_large,joint30,2084,1873.5,291.561,8.241,0.163,2165.549,8.289,5,-1.957,1.136,-0.09,0.000742
